@@ -1,15 +1,18 @@
 (() => {
   'use strict';
   const root = document.querySelector('#comparison-rows');
+  if (!root) return;
+  const featured = root.dataset.mode === 'featured';
   const search = document.querySelector('#comparison-search');
   const status = document.querySelector('#comparison-status');
   const dialog = document.querySelector('#video-graph-dialog');
   const visible = new Set();
   const manuallyPaused = new WeakSet();
-  let data, matches = [], limit = 0, more;
+  let data;
   let initialAnchorPending = location.hash === '#video-comparisons';
   function revealInitialAnchor() {
-    if (!initialAnchorPending || !data || !document.querySelector('#video-gallery-rows').childElementCount) return;
+    const materials = document.querySelector('#video-gallery-rows');
+    if (!initialAnchorPending || !data || (materials && !materials.childElementCount)) return;
     initialAnchorPending = false;
     if (location.hash === '#video-comparisons') document.querySelector('#video-comparisons').scrollIntoView({ behavior: 'instant' });
   }
@@ -44,6 +47,7 @@
     for (const entry of entries) {
       if (entry.isIntersecting && entry.intersectionRatio >= .1) visible.add(entry.target);
       else visible.delete(entry.target);
+      if (entry.isIntersecting && !entry.target.poster) entry.target.poster = entry.target.dataset.poster;
       sync(entry.target);
     }
   }, { threshold: .1 });
@@ -54,7 +58,7 @@
   function rowCard(row) {
     const article = node('article', 'vg-row');
     article.id = 'comparison-' + row.id;
-    const head = node('div', 'vg-row-head'), title = node('h3', '', row.title);
+    const head = node('div', 'vg-row-head'), title = node(featured ? 'h3' : 'h2', '', row.title);
     title.id = 'comparison-title-' + row.id;
     article.setAttribute('aria-labelledby', title.id);
     head.append(title);
@@ -94,7 +98,7 @@
     labels.append(node('span', '', 'Generated video · VideoNeuMat'), node('span', '', 'MatDuet render'));
     const video = node('video', 'cg-video');
     video.dataset.src = row.video;
-    video.poster = row.poster;
+    video.dataset.poster = row.poster;
     video.preload = 'none';
     video.controls = false;
     video.muted = video.defaultMuted = video.loop = video.playsInline = true;
@@ -129,39 +133,29 @@
     observer.observe(video);
     return article;
   }
-  function appendMore(focus) {
-    const next = matches.slice(limit, limit + 6).map(rowCard);
-    for (const article of next) root.insertBefore(article, more);
-    limit += next.length;
-    if (limit >= matches.length) more.remove();
-    if (focus && next.length) {
-      const heading = next[0].querySelector('h3');
-      heading.tabIndex = -1;
-      heading.focus({ preventScroll: true });
-    }
-  }
   function render() {
     for (const video of root.querySelectorAll('video')) { video.autoplay = false; video.pause(); }
     observer.disconnect();
     visible.clear();
     root.replaceChildren();
-    const query = search.value.trim().toLowerCase();
-    matches = data.items.filter(row => !query || [row.title, row.input.prompt || ''].join(' ').toLowerCase().includes(query));
-    limit = 0;
-    more = node('button', 'vg-more', 'Show more');
-    more.type = 'button';
-    more.setAttribute('aria-label', 'Show more VideoNeuMat comparisons');
-    more.addEventListener('click', () => appendMore(true));
-    root.append(more);
-    appendMore(false);
+    const query = search ? search.value.trim().toLowerCase() : '';
+    const matches = data.items.filter(row => !query || [row.title, row.input.prompt || ''].join(' ').toLowerCase().includes(query));
+    for (const row of matches) root.append(rowCard(row));
     status.textContent = matches.length ? '' : 'No comparisons match your search.';
   }
   async function load() {
     try {
-      const response = await fetch('comparison-gallery.json?v=20260920-webp');
-      if (!response.ok) throw new Error('Comparison gallery unavailable');
-      data = await response.json();
-      search.disabled = false;
+      const urls = ['comparison-gallery.json?v=20260920-webp'];
+      if (featured) urls.push('gallery-highlights.json?v=20260920-pages');
+      const responses = await Promise.all(urls.map(url => fetch(url)));
+      if (responses.some(response => !response.ok)) throw new Error('Comparison gallery unavailable');
+      const [manifest, highlights] = await Promise.all(responses.map(response => response.json()));
+      data = manifest;
+      if (featured) {
+        const byId = new Map(data.items.map(row => [row.id, row]));
+        data.items = highlights.comparisons.map(id => byId.get(id));
+      }
+      if (search) search.disabled = false;
       render();
       revealInitialAnchor();
     } catch {
@@ -171,6 +165,6 @@
       status.append(retry);
     }
   }
-  search.addEventListener('input', () => { if (data) render(); });
+  if (search) search.addEventListener('input', () => { if (data) render(); });
   load();
 })();

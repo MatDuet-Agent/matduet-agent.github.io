@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse MatDuet's selected procedural materials, videos, and editable shader graphs.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#f8f7f4">
+    <base href="../">
+    <title>Material video gallery — MatDuet</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="video-gallery.css?v=20260920-pages">
+    <link rel="stylesheet" href="comparison-gallery.css?v=20260920-pages">
+    <script src="gallery-dialog.js?v=20260920-pages" defer></script>
+    <script src="video-gallery.js?v=20260920-pages" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="gallery/#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="./" aria-label="MatDuet home"><span class="duet-mark" aria-hidden="true"></span>MatDuet</a>
+      <nav aria-label="Main navigation"><a href="./#scene">Explore the scene</a><a href="gallery/" aria-current="page">Material gallery</a><a href="comparisons/">Video comparisons</a></nav>
+    </header>
+    <main id="main">
+      <a class="vg-back" href="./#gallery">← Back to project</a>
+      <section class="gallery-section gallery-page-section video-gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading"><div><p class="eyebrow">Full gallery</p><h1 id="gallery-title">Material video gallery.</h1></div><p>Explore inputs, motion renders, and shader graphs.</p></div>
+        <div class="vg-toolbar">
+          <div class="vg-datasets" id="video-datasets" role="group" aria-label="Choose a dataset"></div>
+          <label class="vg-search"><span class="vg-sr-only">Search materials and prompts</span><input id="video-search" type="search" placeholder="Search materials and prompts" disabled></label>
+        </div>
+        <p class="vg-status" id="video-gallery-status" role="status">Loading materials…</p>
+        <div id="video-gallery-rows"></div>
+        <noscript><style>.vg-toolbar,.vg-status{display:none}</style><p class="noscript-note">Enable JavaScript to browse the video gallery.</p></noscript>
+      </section>
+    </main>
+    <dialog class="vg-dialog" id="video-graph-dialog" aria-labelledby="video-graph-title">
+      <div class="vg-dialog-head"><strong id="video-graph-title">Shader graph</strong><label class="vg-zoom-label">Zoom <input id="video-graph-zoom" type="range" min="1" max="8" step="0.25" value="1"></label><a id="video-graph-original" target="_blank" rel="noopener">Open SVG ↗</a><button id="video-graph-close" type="button" aria-label="Close shader graph">Close</button></div>
+      <div class="vg-graph-viewport" id="video-graph-viewport"><img id="video-graph-image" alt="Shader graph"></div>
+    </dialog>
+    <footer class="site-footer"><a class="wordmark" href="./">MatDuet</a><p>Anonymous project page</p><a href="gallery/#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>

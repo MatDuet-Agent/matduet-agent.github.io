@@ -1,22 +1,21 @@
 (() => {
   'use strict';
   const root = document.querySelector('#video-gallery-rows');
+  if (!root) return;
+  const featured = root.dataset.mode === 'featured';
   const filters = document.querySelector('#video-datasets');
   const search = document.querySelector('#video-search');
   const status = document.querySelector('#video-gallery-status');
   const dialog = document.querySelector('#video-graph-dialog');
-  const graphImage = document.querySelector('#video-graph-image');
-  const viewport = document.querySelector('#video-graph-viewport');
-  const zoom = document.querySelector('#video-graph-zoom');
   let data;
-  let activeGroup = 'videoneumat';
-  let limits = {};
+  let activeGroup = featured ? 'videoneumat' : '';
   const visibleVideos = new Set();
   const manuallyPaused = new WeakSet();
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (entry.isIntersecting && entry.intersectionRatio >= 0.1) visibleVideos.add(entry.target);
       else visibleVideos.delete(entry.target);
+      if (entry.isIntersecting && !entry.target.poster) entry.target.poster = entry.target.dataset.poster;
       syncVideo(entry.target);
     }
   }, { threshold: 0.1 });
@@ -65,26 +64,10 @@
   function pauseVideos() {
     for (const video of root.querySelectorAll('video')) { video.autoplay = false; video.pause(); }
   }
-  function setZoom() {
-    graphImage.style.width = Math.max(200, (viewport.clientWidth - 32) * Number(zoom.value)) + 'px';
-  }
   function openGraph(row) {
-    pauseVideos();
-    document.querySelector('#video-graph-title').textContent = row.title;
-    document.querySelector('#video-graph-original').href = row.graph;
-    graphImage.src = row.graph;
-    graphImage.alt = 'Shader graph for ' + row.title;
-    zoom.value = '1';
-    dialog.showModal();
-    setZoom();
-    viewport.scrollTo(0, 0);
+    document.dispatchEvent(new CustomEvent('matduet:open-graph', { detail: row }));
   }
-  document.addEventListener('matduet:open-graph', event => openGraph(event.detail));
-  zoom.addEventListener('input', setZoom);
-  document.querySelector('#video-graph-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', resumeVisibleVideos);
-  window.addEventListener('resize', () => { if (dialog.open) setZoom(); });
+  new MutationObserver(resumeVisibleVideos).observe(dialog, { attributes: true, attributeFilter: ['open'] });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) pauseVideos();
     else resumeVisibleVideos();
@@ -94,7 +77,7 @@
     const article = node('article', 'vg-row');
     article.id = 'material-' + row.id;
     const heading = node('div', 'vg-row-head');
-    const title = node('h4', '', row.title);
+    const title = node(featured ? 'h4' : 'h3', '', row.title);
     title.id = 'title-' + row.id;
     article.setAttribute('aria-labelledby', title.id);
     heading.append(title);
@@ -125,7 +108,7 @@
     rendered.append(videoCaption);
     const video = node('video', 'vg-media');
     video.dataset.src = videoUrl;
-    video.poster = row.poster + '?v=512-q85';
+    video.dataset.poster = row.poster + '?v=512-q85';
     video.preload = 'none';
     video.controls = false;
     video.muted = true;
@@ -175,35 +158,18 @@
     observer.disconnect();
     visibleVideos.clear();
     root.replaceChildren();
-    const query = search.value.trim().toLowerCase();
+    const query = search ? search.value.trim().toLowerCase() : '';
     for (const group of data.groups) {
       if (activeGroup && activeGroup !== group.id) continue;
       const rows = data.items.filter(row => row.group === group.id &&
         (!query || [row.title, row.input.prompt || '', row.edit || ''].join(' ').toLowerCase().includes(query)));
       if (!rows.length) continue;
       const section = node('section', 'vg-dataset');
-      const title = node('h3', 'vg-dataset-title', group.label);
+      const title = node(featured ? 'h3' : 'h2', 'vg-dataset-title', group.label);
       title.id = 'dataset-' + group.id;
       section.setAttribute('aria-labelledby', title.id);
       section.append(title);
-      let limit = limits[group.id] || 6;
-      for (const row of rows.slice(0, limit)) section.append(rowCard(row));
-      if (rows.length > limit) {
-        const more = node('button', 'vg-more', 'Show more');
-        more.type = 'button';
-        more.setAttribute('aria-label', 'Show more ' + group.label + ' materials');
-        more.addEventListener('click', () => {
-          const next = rows.slice(limit, limit + 6).map(rowCard);
-          for (const article of next) section.insertBefore(article, more);
-          limit += 6;
-          limits[group.id] = limit;
-          if (limit >= rows.length) more.remove();
-          const heading = next[0].querySelector('h4');
-          heading.tabIndex = -1;
-          heading.focus({ preventScroll: true });
-        });
-        section.append(more);
-      }
+      for (const row of rows) section.append(rowCard(row));
       root.append(section);
     }
     for (const button of filters.children) button.setAttribute('aria-pressed', String(button.dataset.group === activeGroup));
@@ -211,10 +177,18 @@
   }
   async function load() {
     try {
-      const response = await fetch('video-gallery.json?v=20260920-webp');
-      if (!response.ok) throw new Error('Gallery unavailable');
-      data = await response.json();
-      for (const group of [{ id: '', label: 'All datasets' }, ...data.groups]) {
+      const urls = ['video-gallery.json?v=20260920-webp'];
+      if (featured) urls.push('gallery-highlights.json?v=20260920-pages');
+      const responses = await Promise.all(urls.map(url => fetch(url)));
+      if (responses.some(response => !response.ok)) throw new Error('Gallery unavailable');
+      const [manifest, highlights] = await Promise.all(responses.map(response => response.json()));
+      data = manifest;
+      if (featured) {
+        const byId = new Map(data.items.map(row => [row.id, row]));
+        data.items = data.groups.flatMap(group => highlights.materials[group.id].map(id => byId.get(id)));
+      }
+      const groups = featured ? data.groups : [{ id: '', label: 'All datasets' }, ...data.groups];
+      for (const group of groups) {
         const button = node('button', 'vg-dataset-button', group.label);
         button.type = 'button';
         button.dataset.group = group.id;
@@ -222,8 +196,10 @@
         button.addEventListener('click', () => { activeGroup = group.id; render(); });
         filters.append(button);
       }
-      search.disabled = false;
-      search.addEventListener('input', () => { limits = {}; render(); });
+      if (search) {
+        search.disabled = false;
+        search.addEventListener('input', render);
+      }
       render();
       document.dispatchEvent(new Event('matduet:gallery-ready'));
     } catch {
