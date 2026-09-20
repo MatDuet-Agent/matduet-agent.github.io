@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore MatDuet's procedural materials in an interactive scene, with flat material renders and editable shader graphs.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#f8f7f4">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MatDuet — Procedural Material Gallery">
+    <meta property="og:description" content="Explore the scene. Discover the materials.">
+    <meta property="og:url" content="https://matduet-agent.github.io/">
+    <meta property="og:image" content="https://matduet-agent.github.io/assets/scene.png?v=26">
+    <meta property="og:image:alt" content="An interior scene featuring MatDuet procedural materials.">
+    <title>MatDuet — Procedural Material Gallery</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="materials.js?v=26" defer></script>
+    <script src="gallery.js?v=20260920" defer></script>
+    <link rel="stylesheet" href="video-gallery.css?v=20260920-autoplay">
+    <script src="video-gallery.js?v=20260920-webp" defer></script>
+    <link rel="stylesheet" href="comparison-gallery.css?v=20260920">
+    <script src="comparison-gallery.js?v=20260920-webp" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="MatDuet home"><span class="duet-mark" aria-hidden="true"></span>MatDuet</a>
+      <nav aria-label="Main navigation"><a href="#scene">Explore the scene</a><a href="#gallery">Material gallery</a><a href="#video-comparisons">Video comparisons</a></nav>
+    </header>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="project-title">
+        <p class="eyebrow">Anonymous research project</p>
+        <h1 id="project-title"><span class="project-name">Mat<span>Duet</span></span><span class="project-title">Agentic Procedural Material Extraction<br class="desktop-break"> from Generative Video Models</span></h1>
+        <p class="authors">Anonymous Authors</p>
+      </section>
+      <section class="scene-section" id="scene" aria-labelledby="scene-title">
+        <div class="section-heading"><div><p class="eyebrow">Interactive showcase</p><h2 id="scene-title">A closer look at every surface.</h2></div><p class="interaction-hint"><span class="desktop-hint">Hover over a material to explore it.</span><span class="touch-hint">Tap a material to explore it.</span></p></div>
+        <div class="scene-frame">
+          <img class="scene-image" src="assets/scene.png?v=26" width="2000" height="900" fetchpriority="high" alt="A warm interior with an ivy wall, knitted textiles, decorative reliefs, a terrazzo table, and other procedural material surfaces.">
+          <svg class="scene-regions" viewBox="0 0 2000 900" aria-hidden="true"></svg>
+          <div class="scene-markers" aria-hidden="true"></div>
+          <div class="scene-caption"><span class="caption-dot" aria-hidden="true"></span><span id="scene-selection">Ivy leaves</span></div>
+        </div>
+        <div class="material-selector" role="group" aria-label="Choose a scene material"></div>
+        <div class="material-detail" id="material-detail" aria-labelledby="material-name">
+          <div class="detail-heading"><div><p class="eyebrow">Selected material</p><h3 id="material-name" aria-live="polite" aria-atomic="true">Ivy leaves</h3></div></div>
+          <div class="preview-pair">
+            <figure class="render-preview"><figcaption>Flat render <span>↗</span></figcaption><a id="render-link" href="assets/ivy/render.png?v=24" target="_blank" rel="noopener" aria-label="Open full-size flat render for Ivy leaves"><img id="material-render" src="assets/ivy/render.png?v=24" width="1024" height="1024" alt="Flat render of the Ivy leaves procedural material."></a></figure>
+            <figure class="graph-preview"><figcaption>Shader graph <span>↗</span></figcaption><a id="graph-link" href="assets/ivy/graph.png?v=24" target="_blank" rel="noopener" aria-label="Open full-size shader graph for Ivy leaves"><img id="material-graph" src="assets/ivy/graph.png?v=24" width="1200" height="1000" alt="Blender shader graph for the Ivy leaves material."></a></figure>
+          </div>
+        </div>
+        <noscript><p class="noscript-note">Enable JavaScript to explore the scene interactively. The selected material remains available below.</p></noscript>
+      </section>
+      <section class="gallery-section video-gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading"><div><p class="eyebrow">Selected results</p><h2 id="gallery-title">Material video gallery.</h2></div><p>Explore inputs, motion renders, and shader graphs.</p></div>
+        <div class="vg-toolbar">
+          <div class="vg-datasets" id="video-datasets" role="group" aria-label="Choose a dataset"></div>
+          <label class="vg-search"><span class="vg-sr-only">Search materials and prompts</span><input id="video-search" type="search" placeholder="Search materials and prompts" disabled></label>
+        </div>
+        <p class="vg-status" id="video-gallery-status" role="status">Loading materials…</p>
+        <div id="video-gallery-rows"></div>
+        <noscript><style>.vg-toolbar,.vg-status{display:none}</style><p class="noscript-note">Enable JavaScript to browse the video gallery.</p></noscript>
+      </section>
+      <section class="gallery-section video-gallery comparison-gallery" id="video-comparisons" aria-labelledby="comparison-title">
+        <div class="section-heading"><div><p class="eyebrow">VideoNeuMat comparisons</p><h2 id="comparison-title">From generated video to material.</h2></div><p>Generated video and MatDuet render, playing side by side.</p></div>
+        <div class="cg-toolbar">
+          <label class="vg-search"><span class="vg-sr-only">Search video comparisons</span><input id="comparison-search" type="search" placeholder="Search materials and prompts" disabled></label>
+          <p class="cg-source">Generated videos from <a href="https://bowenxueai.github.io/VideoNeuMat/supplementary_assets.html" target="_blank" rel="noopener">VideoNeuMat ↗</a></p>
+        </div>
+        <p class="vg-status" id="comparison-status" role="status">Loading comparisons…</p>
+        <div id="comparison-rows"></div>
+        <noscript><style>.cg-toolbar,#comparison-status{display:none}</style><p class="noscript-note">Enable JavaScript to browse the video comparisons.</p></noscript>
+      </section>
+    </main>
+    <dialog class="vg-dialog" id="video-graph-dialog" aria-labelledby="video-graph-title">
+      <div class="vg-dialog-head"><strong id="video-graph-title">Shader graph</strong><label class="vg-zoom-label">Zoom <input id="video-graph-zoom" type="range" min="1" max="8" step="0.25" value="1"></label><a id="video-graph-original" target="_blank" rel="noopener">Open SVG ↗</a><button id="video-graph-close" type="button" aria-label="Close shader graph">Close</button></div>
+      <div class="vg-graph-viewport" id="video-graph-viewport"><img id="video-graph-image" alt="Shader graph"></div>
+    </dialog>
+    <footer class="site-footer"><a class="wordmark" href="#top">MatDuet</a><p>Anonymous project page</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>

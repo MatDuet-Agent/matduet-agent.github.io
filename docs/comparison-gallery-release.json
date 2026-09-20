@@ -1,0 +1,1455 @@
+{
+  "schema": "matduet_public_comparison_release.v1",
+  "source_manifest_sha256": "fb789ac514fbf7f7215de80c31af576e00008f245cd83b383788a21133799609",
+  "selection_sha256": "1e95c2425e229d54117e000ea6a17f89622f149ab8a0c006aab1dac58362d1b1",
+  "selection_created": "2026-09-20T21:59:34.449Z",
+  "source_page": "https://bowenxueai.github.io/VideoNeuMat/supplementary_assets.html",
+  "video_encoding": "H.264 CRF 24, 512 square per half, 1024x512 total, 81 frames, 30 fps, faststart",
+  "items": [
+    {
+      "source_id": "videoneumat/i2v_adobestock_1521938694",
+      "public_id": "1f69297f6b340f3e",
+      "shader_sha256": "e557026566cdd6d5ddf9f03a73061ce6d945c72711c5e26f13842b6e34c02275",
+      "source_pair_sha256": "92c691c0ed93c5f4337a442d8fd810955e22e9262915b6e62eec9cfce69f2c0c",
+      "source_render_sha256": "05134f3879b8bbc97ed87587159bfdb74eae5ce051c8cb61701051c487cdf94c",
+      "source_reference_sha256": "21e55d3b0e268c5ed35363525f4e87b53d0be3157d3ebf88de1020b0db1a70c9",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1f69297f6b340f3e/poster.webp": "6ab4e5afeaafb4baf00d5f3a8dc64dc6df062a6f60ff7d485331a7ba946f5651",
+        "assets/video-gallery/d99fd6419be8f4bd/graph.svg": "b2846a3623dd4d48b9af9e0793a746620ae18ad9c177b6f46142a8a1ddaa99dc",
+        "assets/video-gallery/d99fd6419be8f4bd/material.blend": "956d60d613bd8d205c11c62d603f054dacfe99da01065356fef8de8c5350d10f",
+        "assets/comparison-gallery/1f69297f6b340f3e/comparison.mp4": "aa93d855975030d40026b1c4bafe28524a7e307848a0674a9b285dc7d5892fab",
+        "assets/video-gallery/d99fd6419be8f4bd/input.webp": "2325f947f30a106227e405fa17133410656bc6ea1870e3baa51462734d03dbdf"
+      },
+      "source_input_sha256": "98ba7c71d57a01b2d20e831e2edbd5df99e18d4fa1b58402d609b66c0a293de7"
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_1860915269",
+      "public_id": "e37e34f090e9664d",
+      "shader_sha256": "1d7318255cff8c5da0640398a8304fb9f357414ef4b383efd95991e8e51a9b3f",
+      "source_pair_sha256": "cdd48fa19f3b6c597b27c04c1bea8ae3f517c362ac9ac515a863ebd1d5046075",
+      "source_render_sha256": "e00897bded2edc929104937f6bb99ffb7f42435a968a8167e229fcdb5bc5281c",
+      "source_reference_sha256": "2ffe6bcc9ec472fcc1a00cdb4e233dc971d9851a5b8a89ee9a855b0db99ff467",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/e37e34f090e9664d/poster.webp": "2f86025cabcb5a3e5405876778c0a1e1d972506d9225d6fed7140fbb83ffc369",
+        "assets/video-gallery/0e15cea2548d6302/graph.svg": "d606cc1452d43ca4c3f4fe29a8387e13fe17e160a577f75cb6d6d50cc2277cd6",
+        "assets/video-gallery/0e15cea2548d6302/material.blend": "15613ef53ffb19b8aecf93278c82a0c0e05841ca05d399ee99495648342424aa",
+        "assets/comparison-gallery/e37e34f090e9664d/comparison.mp4": "d8b1d834936204e952d65a022ea796a22cdccb459d4027059749f3477aae0a76",
+        "assets/video-gallery/0e15cea2548d6302/input.webp": "2c3192a7e55dd10257f4296adccf1a90c69d180ca22f2b5c79f692ba06988765"
+      },
+      "source_input_sha256": "596c9010c60343834cf6d8de72bbca2fda741ccec37d92aea16fe74d0ea5d101"
+    },
+    {
+      "source_id": "videoneumat/i2v_cartoon_style_orange_desert_topographic_seed5",
+      "public_id": "c227f6736a048da6",
+      "shader_sha256": "76518d2fa6113a4d0cb7c40cd99301ad27f5a3989ce1167bc0272cdfee22f56c",
+      "source_pair_sha256": "3c4b7a91c479082a4d0fbff43b3c7cebd2ec070486f6999392b6b5e06516ba62",
+      "source_render_sha256": "58a5f4c30708287dcad15b71c263c6c8d23950e62ebbf037ae73d04aa2d7b590",
+      "source_reference_sha256": "23b7b04c31ebfb536861f9f26feabd268d2a2ca3217e46c83943cf78d8c70dcb",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c227f6736a048da6/poster.webp": "50e02b1f13619ce840cac1bedffae7913a8aa9e4d0e96e559ed1ba1e3ddf4ac9",
+        "assets/video-gallery/d61d946633d6a8ab/graph.svg": "2cfdf1202e10b88c0dbb06ef572afb9d824d6d4a89bcea203e6f2f40ce05e79e",
+        "assets/video-gallery/d61d946633d6a8ab/material.blend": "e7e23810f7bc209aa7d9dafda7d307cb79089dc0a873d5cfe396f45014750458",
+        "assets/comparison-gallery/c227f6736a048da6/comparison.mp4": "6b35fd5c65a75cc1ef9dea5075252e8e55fb99d9fc0575007370f80a0b75ce1c",
+        "assets/video-gallery/d61d946633d6a8ab/input.webp": "f5b47bfd1e70f6d9ffc4558d3a186e3612d68e8aa196a81bf9bd83a00521e0b1"
+      },
+      "source_input_sha256": "d9c465f6092b149b9269172dd2f7b79dbe75a375820b9fb2474e4f150ab4a4d3"
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed0_full_10000iter_cfg5_complex",
+      "public_id": "2ef7ee1d2cf69ed8",
+      "shader_sha256": "cda5668f8c589321018787a65f2492bf7624653014539c8e3580e68ee7b31616",
+      "source_pair_sha256": "9f7658dcb77a4f312f7b4de43c56bfd689911b2efd0ceeff5b144d82ba5c59ad",
+      "source_render_sha256": "e3cb6af57982781aed293888bfbd5f36699a0ef7457fea28a9d0a0ad124f2c50",
+      "source_reference_sha256": "bf29d09810192c298f85eb0715bfd89e583ce53c340dc098132c4e0c18bf60d4",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/2ef7ee1d2cf69ed8/poster.webp": "0d8edf47e54cbf1b8dc1db08809200bdf6a599cd459c5495ceb27c5dd23779ed",
+        "assets/video-gallery/649e653037cd160c/graph.svg": "966f592d9b3c8663510400e05da470bfe41080bd935d830b57281d7e546d4b7b",
+        "assets/video-gallery/649e653037cd160c/material.blend": "304126e0993f41e64e87d0c152f398400b3786d616ed3b0f64df52b8d5b81962",
+        "assets/comparison-gallery/2ef7ee1d2cf69ed8/comparison.mp4": "9cc7be6766fce191d28d9438ef7c5d4e83c66864debcec753b4969fda9a7e114"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed1387684638_comparision2unet2k",
+      "public_id": "58218347eaa0230f",
+      "shader_sha256": "aa81340a3a5417b3daf299b749189ef42965c4a055ea9206289243172fb4790c",
+      "source_pair_sha256": "258497d36c8f8e6fd4a31e416e6c7b65520323e837fa368b28787c6768b6225e",
+      "source_render_sha256": "1acef8c576240bb7aa8ac61a09e3f81d22ce6b2d6bdecc06e5d251825ca82004",
+      "source_reference_sha256": "73f8d7afb12b5a4119a64f8e4f437851c089da5fa96ccc42b94267f75739ee77",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/58218347eaa0230f/poster.webp": "e896ec751f6f81e0595167d1cac260c7d5671f70bbab2f7c047dc55cd6cda68d",
+        "assets/video-gallery/283fbfa9972889c1/graph.svg": "974690eea6555af38b6026c2635dbc13f6e5fb7358200d1893e2abef311ae474",
+        "assets/video-gallery/283fbfa9972889c1/material.blend": "f9c066f8a6e2eea5c0e4cc5c61388ea351faf82d6e69f231cb9b1ff6f5236411",
+        "assets/comparison-gallery/58218347eaa0230f/comparison.mp4": "d22b00fd7085958abc163ab79769a1e450fcac4eb403863a54cf3efd24c26908"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed1766823148_comparision2lora10k",
+      "public_id": "c422f376e9938137",
+      "shader_sha256": "3e49b054ba30174f4ff6e6810c8d1416e17851111a589a2fd4493d898522e5cb",
+      "source_pair_sha256": "a0b6bb3e035a11e26cd590cc8a96451ce9b540b9c80d6dd464cbc220ac1fd28f",
+      "source_render_sha256": "b622eec120cff25cea4725b25e0dfb6d6dfbd922aaa8a422de9f0d85004f4849",
+      "source_reference_sha256": "72d037b272e1c501bcb0977560a5cea7268fe7c4a30eaba68bf2e8176a45a098",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c422f376e9938137/poster.webp": "0804cbd9ac3f177842a9a0f185e977c460960d119699665843303d9eb40456dd",
+        "assets/video-gallery/4c0d747d310e19eb/graph.svg": "a388eca30a72f3b6c306cc1cc024d3d98b6b5bfdabb0394c7d65ed3e509c357a",
+        "assets/video-gallery/4c0d747d310e19eb/material.blend": "2604d18c6a893ce13934b2b5b22e10dc8decbd410f01962566fef294a8262959",
+        "assets/comparison-gallery/c422f376e9938137/comparison.mp4": "94c9e576ed4030f717241cb7d2111dfd79fb79c2626279ace5d9b98225a678f3"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed377737925_comparision2lora5k",
+      "public_id": "dcba85edfb525fce",
+      "shader_sha256": "86a53155b6e02b23955792c9a782c81e03727d3a7585c36e9c629b82ae72f799",
+      "source_pair_sha256": "36bc263737c8b7b388da04757d8adb971bc5e1322edcd6efd2d5596bfd456434",
+      "source_render_sha256": "42b545af35b2265bf55afda4c36dee2c08f2ca7f40493f8637f3124ac3618b85",
+      "source_reference_sha256": "115df5ac60359f212b9fd070be5cb72a420cef7c424478c92cb9bfcadd8c011e",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/dcba85edfb525fce/poster.webp": "a75dbe5b277b9547cd2c661574d2c5e5f4e844887839bf9b7e04509747e43aac",
+        "assets/video-gallery/3a5c42447f9f007b/graph.svg": "9c7a9fa24bd124ed9511e3e7904742ce444f89e062c1fdbffc9c7900a59228da",
+        "assets/video-gallery/3a5c42447f9f007b/material.blend": "49a465e8b6ccd495940828afea3390babb3628370b55ac4011f0f5bf9b28b557",
+        "assets/comparison-gallery/dcba85edfb525fce/comparison.mp4": "21e09cb1947029dbddb8014b8903ec46c5c2c3c51a6382beaa7726e78da687bc"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed473850837_comparision2unet9k",
+      "public_id": "2c0d2095777ad2a4",
+      "shader_sha256": "8ce358bbc3814f4edebc94a220d0ddc1304818ca78790e4fc36a132c7c8575b7",
+      "source_pair_sha256": "5d89246154c898e50b308547bca19ca87fe4450420c2446751b9140ef1ccd32c",
+      "source_render_sha256": "9600e134251a30144f704031346496d0891516341714adc0e92d7fadffc8d701",
+      "source_reference_sha256": "d139a0dd4ef55d1ae57e8b2f015a7ca1ee8a91778572144f1bfea8c68bd08922",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/2c0d2095777ad2a4/poster.webp": "1afa8e4ede690cbe56715faa4b5fc9a1f7cc3ea81d624c6851f3731e9fa5ba76",
+        "assets/video-gallery/0f1d61a704dcb268/graph.svg": "0552588ede3b5443403b6a3333b0302d1c496f7b9f696aecf00d286e20eaf145",
+        "assets/video-gallery/0f1d61a704dcb268/material.blend": "c0f9314ac59fbdfe9857f1753fac18c5533fce0ec67bd6d2184d5f05ebf1b2d4",
+        "assets/comparison-gallery/2c0d2095777ad2a4/comparison.mp4": "544c8393784170b67c701eb5aedd8fab4286db3f81ee2adbe85c4d5746ec7c47"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed0_v3",
+      "public_id": "87b31f3ca83e843c",
+      "shader_sha256": "533d4fb99347b20c3dc44eb01047d6c8362973a1089f44a00d553f28479d72eb",
+      "source_pair_sha256": "cc1a153bb700f0e475e4e9a0379613efd1235bc39546c743e6bb8d7834111040",
+      "source_render_sha256": "79217d2394757ee1e6333d30898715621eea9a4d9d15e375167e5951250073f2",
+      "source_reference_sha256": "1e7f89e33190d78c6baadc4d849ad7d911f04578f383a61b0f47a7496f79482c",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/87b31f3ca83e843c/poster.webp": "41e4c125ffe929f12f62abd6282399c778e978a2aa11a7b2194ddcbe14bb67b7",
+        "assets/video-gallery/7ad5e52c495df60c/graph.svg": "390c17895cfb5bcbf17db1246bbe9bcbb6dc3e28e51c116181f4526d8e092da6",
+        "assets/video-gallery/7ad5e52c495df60c/material.blend": "6b3b43f12f08b09856a9b43f9dc27c9f699a9a3893f48e0b00399f7f290e0ed6",
+        "assets/comparison-gallery/87b31f3ca83e843c/comparison.mp4": "5571681456e4264aaf953acda346df9f8b2ae4603f17ffb197d5176670ac8f19"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed324_lora_9000iter_res1024_cfg5_1",
+      "public_id": "ace164e6d6abc3ea",
+      "shader_sha256": "c9193aca616306c1cb1576c1e840d2f70b1d57c6b76427d207b691d783ab2aaa",
+      "source_pair_sha256": "eeb51501781432688f57fca672970e0a39c05b93320a8b74d5d3c647e36f792f",
+      "source_render_sha256": "9b9bc1bd8e1fe58f665df4f9cb880795c7fd936abfd8ab45bacdd067cbcc3922",
+      "source_reference_sha256": "40810b373290817e96acd0deadd09bcddca7ffb0b2465da6ce51940b2478157d",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/ace164e6d6abc3ea/poster.webp": "fb0effc5431a6373bcfe1ab5d53afefa8094e3c34072d7a4a6e7b576bf440ec2",
+        "assets/video-gallery/cda0c5e91b998a68/graph.svg": "c3b7bf9139e8543bc15f53fd5323b94bc52ac53618e0997fb3ee82da2dad85a3",
+        "assets/video-gallery/cda0c5e91b998a68/material.blend": "018af17ec6de5f72c94ea7df8f70ed8ee2da7737d7dba6cde8f30a4155fb1cf0",
+        "assets/comparison-gallery/ace164e6d6abc3ea/comparison.mp4": "24e0a93638d642a3297447d269e5078c7d9f1995f371540044eaea3a0336d028"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed99_comparisionlora",
+      "public_id": "eb7ac9e18c1bd935",
+      "shader_sha256": "92431cb8f685477e3480e942955e7aa3c831cc2c40b3f1a97a568b4be50e711c",
+      "source_pair_sha256": "b0c4a643e7216aed772ba3834942ff967bd6fc5f3fa464664c722a6ae6eb3332",
+      "source_render_sha256": "19747d5b321cd6fc30735d9a0db2607c56c9d1e92ec1669132403b8d620ac9aa",
+      "source_reference_sha256": "8b48d23c5ee87553c924e43b060989d84ed34978edfc7e488ae4e8a6c74e7822",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/eb7ac9e18c1bd935/poster.webp": "1ec068c2b9383bd11fd5d06204ba20848437d4262f5ca36f3bcd0a2ddd7a471a",
+        "assets/video-gallery/08b240568d72ae28/graph.svg": "634c8f7d10bb2d4a544ea822035d97c4bdd12ee307fe3168d5709b95accb64c5",
+        "assets/video-gallery/08b240568d72ae28/material.blend": "ef0763c62120db51d67dee8b9a453cd237f450ba559040cafd807505a5c19a7a",
+        "assets/comparison-gallery/eb7ac9e18c1bd935/comparison.mp4": "42bd31e0a2eec4be6d52c16970de9f3adce51b8048d9f1d475ba660b9e1e6ad4"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0005_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "603e7e29bcedf61e",
+      "shader_sha256": "407fa08ef5b916e2c2e6498ae93c4eb6367382c0e31b477c0aff21cd77697541",
+      "source_pair_sha256": "360e8f6e749a8e866b7f101c284cd403d9393d3ff570fd722e9f44618dfc5683",
+      "source_render_sha256": "5d3782fa10b1ed649f7dc979cffbbf7740e4ce9b266485239629c9e9f0512052",
+      "source_reference_sha256": "d8422b0b16301eab6eccde58dc23173c5a00a65fa97bf6fda9d079ee683d2c29",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/603e7e29bcedf61e/poster.webp": "b6b0ff20863e2e3ded25485b483e470fe0c289705cebf550bc255230c861fc9d",
+        "assets/video-gallery/1e5cb7b58c5be1fe/graph.svg": "b62eaa6403fb2727f948cd823ec6c65c47415b0e84f55e38097044293f4ceb23",
+        "assets/video-gallery/1e5cb7b58c5be1fe/material.blend": "14293fb611733c2d51538ae5c450b82cf75c0a341470f33c14a6f68b2c8b2c35",
+        "assets/comparison-gallery/603e7e29bcedf61e/comparison.mp4": "40b83cca81457019a02a1f168c94c980714a3aaa2d4e885ddbd1d1af324f142a"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0007_seed0_v4",
+      "public_id": "00b7040866324679",
+      "shader_sha256": "fca550d33c432ea07a43798555d82a2b0bebd90b043afa2e66fc4aae30342eb7",
+      "source_pair_sha256": "07dd62bd670134a92417e372f29be308f84560e60e64ad18320d2e4ee90b4c0b",
+      "source_render_sha256": "f6f9518f9f79e02952e5b0b29d3842fd1b5be52792b301440dea512f45418015",
+      "source_reference_sha256": "dabed603db76229b6c37830b6633cf35f5361dbaeaade42e9e7c3b741ee54732",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/00b7040866324679/poster.webp": "09c4e8a5392cdcaaeb830d76ddf587b73fe49a48fb958f362ed95b7b9fc07746",
+        "assets/video-gallery/af6392b498ec355f/graph.svg": "28dee8f99c8c692d47b65b169d1423149ee7d566b3487a52d72a31f3c726152c",
+        "assets/video-gallery/af6392b498ec355f/material.blend": "75d69878469c9efb428a6c28df8af1380bdc093ffad1459fdd33b999e97aa09c",
+        "assets/comparison-gallery/00b7040866324679/comparison.mp4": "7192d3074014c344eeb1af7ef075071fab8e4b404b5c64b1f43d4842465a2414"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0007_seed42_full_10000iter_cfg5_vcomplex_res1024",
+      "public_id": "0ec6a9b3962b543a",
+      "shader_sha256": "2c9e05d0e2c4fe64bdca7b77cf4d0455de0b7ead69d4ff11d03671829a6851dc",
+      "source_pair_sha256": "5b89ea5a5b2eaf0e736996a470d47ef34cc01fb126a31d553ce15d578e1b7459",
+      "source_render_sha256": "25e488be817b86afdc2872d53bf0c0e528b6de0c966f036ea297eec316b03857",
+      "source_reference_sha256": "8b4f06ad7a5b9359d4373c25c7d67e99361c00e382b11fa718c313facee8cf5a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/0ec6a9b3962b543a/poster.webp": "d43668eb1803fb46061b4e8451917e31d6179bc5962244fb208c28607686f605",
+        "assets/video-gallery/d296d38f25e83c50/graph.svg": "b255af68e067352a309dab8636f39a435186f1ef4a415b84502aae4e0960fbf1",
+        "assets/video-gallery/d296d38f25e83c50/material.blend": "2332d7b8d6565f30defd3c2f82250c61263239d82f614dc49950bd680e343897",
+        "assets/comparison-gallery/0ec6a9b3962b543a/comparison.mp4": "57d6611a9699e4aa43d5738d021e48482b7a80b2fc9d831250d0461336de973d"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0007_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "1415ea505ab3e3c7",
+      "shader_sha256": "d2eb341af17a3828b3dce505052a66dd0ce16df413a822b57e2daad508350daa",
+      "source_pair_sha256": "419d27a1c95cef4d71b67d41515b5c6b2c02a8272851fe5091abab2e46c588d7",
+      "source_render_sha256": "674b57bfbabe7d24761327447a57214ce1f80a5d7864b4f6fa90df82dbc01734",
+      "source_reference_sha256": "4612e5e8b33bdf606fcd1865df1248f8b8b943974fa22188884013bc88673074",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1415ea505ab3e3c7/poster.webp": "ed7af06d5d0303ae79bd7168d74e7b623f5ddc94d3d96f7697a4235295000bd2",
+        "assets/video-gallery/72ac2b2fc2f8ae8a/graph.svg": "88096b34375d0c5bdb3047518675867ac82cdb1e7ca20490f1b6041cddc64374",
+        "assets/video-gallery/72ac2b2fc2f8ae8a/material.blend": "b6fe0f01841dbb04ce7fd108198a8e2ce628bcae72f171e5863ced103035eb53",
+        "assets/comparison-gallery/1415ea505ab3e3c7/comparison.mp4": "ce47f821facd1d87272c5dcdc52df6f13408af00ef340249ffb6a994c8d8c2d4"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0008_seed0_lora_9000iter_res1024_cfg5_vcomplex",
+      "public_id": "a1cba253fa122f1b",
+      "shader_sha256": "eca782e1e67923d95058e2721b6b63cbf4be2433efe36e45bad1ffedf4328cc0",
+      "source_pair_sha256": "c1bcdf2e08b37b8271ad5d5c9a65dec455f952893db1f28cb4d71e15677c1988",
+      "source_render_sha256": "3366c35f1e5bb01fa3e2008fa21783652d4469a1baccd461507fd4551302218c",
+      "source_reference_sha256": "a98e605785e134b86f8a80ad9fcbe6393ca0fe95da9ea039add9a62b576f50e4",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/a1cba253fa122f1b/poster.webp": "5d2508f39392498078dfc9e18435634c792f1976683513cb38d2d5857d408db5",
+        "assets/video-gallery/3c83c48e58c73803/graph.svg": "4bf2f3aba6682216219cb8f9411ca6762a3fde4e942b4b30c62170fbbec1c660",
+        "assets/video-gallery/3c83c48e58c73803/material.blend": "a4b786a31b10cee26f30c59bd6bd72de5fbcdb65e29bd2e356899d179695297f",
+        "assets/comparison-gallery/a1cba253fa122f1b/comparison.mp4": "cfc15a6b8462efee4f924f76e992f00d0b4fa8e234316316da6fbe04db49d35a"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0010_seed2070457309_lora_9000iter_res512_cfg5_original_prompt_1024inference",
+      "public_id": "1ecba86d0f97356c",
+      "shader_sha256": "a7d22b0326c1e00256708617f1cfd0e58a00500bbc564162de89883a8602dfdb",
+      "source_pair_sha256": "29c0025397362ec0780ae0d385f734f96dec5f8fad62d9248d3c2c82e4db380d",
+      "source_render_sha256": "329e6142cf014cd51cf19491583c5457b539b2cc92f611781108a3c02a3795b5",
+      "source_reference_sha256": "54c73985e5488260579528d6c8e9754f3c5b6226697337bf96d71158345b88e3",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1ecba86d0f97356c/poster.webp": "4016c53eefed2fe43cab255f0b5eb2db7663056c250dfc2c45d123a827f2108d",
+        "assets/video-gallery/522a6a8d04b9d775/graph.svg": "ecdd4b028d68f3cc600e7eea4c609a07535ee6ecc75942cfaecd05ac5143abff",
+        "assets/video-gallery/522a6a8d04b9d775/material.blend": "e485b1303b1b51a5d73956d541e1814c2c2de4d5cd2bb94c2b11c864524a367c",
+        "assets/comparison-gallery/1ecba86d0f97356c/comparison.mp4": "542b7898c5d584081e7ddb90025245aa93cc256bfb4107a5358bb95db90bc6cb"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0011_seed0_full_10000iter_cfg5_complex",
+      "public_id": "5cdb8542448854ee",
+      "shader_sha256": "528cc688fb98fdbe9b0c2b31bd4ad6519262a8d7b2888c8f5c2511d154c980bd",
+      "source_pair_sha256": "f335534e191fc842283c4d7882f800036fa53987c021502a45bbd61a42e5732a",
+      "source_render_sha256": "a140c1b63362370d11ab47f9ad28195680fff8586a073bc76882fdee3226b75b",
+      "source_reference_sha256": "4ed8baa8bd14573bdc179e2f690ed3e44371af968fa973112a855ea86d8d50a6",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/5cdb8542448854ee/poster.webp": "e185a8bcc423b59580f199c6e68766496642a7f788343997da6ad3786c14dacd",
+        "assets/video-gallery/c36dbf433b520499/graph.svg": "a87c67d0633ff3f0b74c309cb193253bf2c15d7f368fce482d4ef2d7c06ed555",
+        "assets/video-gallery/c36dbf433b520499/material.blend": "33471e6bdba29efecc3520685abfea5e3398f2668fc9f4aa5d3408fa71af3b29",
+        "assets/comparison-gallery/5cdb8542448854ee/comparison.mp4": "2da3ea430dbff21cb6916dfe6782bed26d3f21a971db0229c3cd82af1a1330a9"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0021_seed789_comparisionloratileexpanded_prompts_v5",
+      "public_id": "7c966b9f0de8f650",
+      "shader_sha256": "1e64175f3e14eccafe15aeff19325de08df43b13f3502c9ff4e3ddd0027eca26",
+      "source_pair_sha256": "e019a7aed0087e254ec068d7ccfb12e0b3de26ad5042287eec38e64ec1c968dd",
+      "source_render_sha256": "4ef6c5a39a272ae3bae4254f4cd1dada8a842a4363660c82be01306a779d5855",
+      "source_reference_sha256": "b15c71660b27e6172e48453d5cf66ec748172cffcc410e54297e8c9bf12e6a7b",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/7c966b9f0de8f650/poster.webp": "8d0ce53394bcda44e5ffb8935378d30e6b46c23b318d882d9a03b5e2bbdca5f4",
+        "assets/video-gallery/ab9bfab7767200b2/graph.svg": "1eeae53358216fe5694290e4e02af4641a33fca0dc59de39da5dbe6956b0217c",
+        "assets/video-gallery/ab9bfab7767200b2/material.blend": "abce5aef5fac78b4c50e7cd48de8280b7bd8ff4fdac18b2648d287b2a56264e3",
+        "assets/comparison-gallery/7c966b9f0de8f650/comparison.mp4": "e31011fa524eedceb90e1a9be63e2df4818b4459f680f9097fefd25cc13196d5"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0046_seed324_full_10000iter_cfg5_2_1024",
+      "public_id": "1e56c4609a498794",
+      "shader_sha256": "1f02a35c8ef1dfa5cabbc6dd16f02e50422ba360d84a7a0736e10bbe52714b8c",
+      "source_pair_sha256": "1c81082fea6d1fe137e1937d13b4a2b12d8ed5fa4d0c1889352fc7c181fbcbb4",
+      "source_render_sha256": "d532c290d6d273e783990eab8eff6fb5ed60d35b04c73fda3dda69147e807111",
+      "source_reference_sha256": "148140348959072b13db91e333d62fe082c61e1f724de8cb3715f9ad144fedb5",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1e56c4609a498794/poster.webp": "16288f191670ca5ddb125fe8fc901eb97375675dcc54afefcc02139c08d02188",
+        "assets/video-gallery/47ebc5c3a74d35f6/graph.svg": "2b61769e5efc4950521bf7c7dc733bb19560562f34a11648270674ea44166246",
+        "assets/video-gallery/47ebc5c3a74d35f6/material.blend": "eb2566d70d44bbea4a4e322346925d837cd7b27f3787f2165294a4690537b18f",
+        "assets/comparison-gallery/1e56c4609a498794/comparison.mp4": "5815fd2fb5dd592b9d4860d792cabfca8426d3f1554c94c081238536a25061af"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0051_seed324_lora_9000iter_res1024_cfg5_3",
+      "public_id": "2f097f496d1e6b7a",
+      "shader_sha256": "0bcb0f7cfd4f02fedbde7c15f14962eaed92157e5ab0e117349c781f9c3491d2",
+      "source_pair_sha256": "d2d5e5c17150131ff125404bc61cedfc8f7df83c6f75f66ec0ff41ccb7d9dd86",
+      "source_render_sha256": "013e946be34e79375d880070af91d1897457f1ef770fb6df36a8f32ad10d7478",
+      "source_reference_sha256": "de21665bb4b2428783222880806167a8e9fcb2c52f9bcbb4225b603c24f992d1",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/2f097f496d1e6b7a/poster.webp": "b446ef8ea4292faf588c00992ec60234bfad8cf5d85d6e5a66887b8ab023f354",
+        "assets/video-gallery/8f6f957aa3566a30/graph.svg": "dc223775b561c5d97fa8263cf58b4154b8b69321d9b5bde1bf2a892a571a27aa",
+        "assets/video-gallery/8f6f957aa3566a30/material.blend": "65ef427b01a2b2e6c146d8530a7e2664b7d5c3f3fc1bf1e62d39b8a65c9e20ce",
+        "assets/comparison-gallery/2f097f496d1e6b7a/comparison.mp4": "6f736ffa1c36febf97f87484deb537013befbec20195b81be7dad49a85242d33"
+      }
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_1228231055",
+      "public_id": "4ade83a888282f5c",
+      "shader_sha256": "4707a22887d3622b7d6ddfdd6ec5bd98c0f015350998bad4feaeeb0128e99eb1",
+      "source_pair_sha256": "319e13d325aaca5ae4d04343f4caf383886a39d28b9e5d623207158a975c22d0",
+      "source_render_sha256": "7bcc1bba070536e09a60f9a6587be966aeefa089e0b036379044b3a21518c810",
+      "source_reference_sha256": "dd2febaaba71c407210b4955c316b9ec9c809192b0c927f0eed2b6771a708cd1",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/4ade83a888282f5c/poster.webp": "dcf35c22987204d6fac2da0b8f24281819f40373457d5be547ba2ad56b7ae4cb",
+        "assets/video-gallery/5b70b6b927f1df69/graph.svg": "035bd2a1e10f74d6295c633e6befdb4f0d191dccf525e41a683415a8bad9f898",
+        "assets/video-gallery/5b70b6b927f1df69/material.blend": "f5ea22aa50dda0225724974f2691ca424dec385376974d91a793ddb62ed97d77",
+        "assets/comparison-gallery/4ade83a888282f5c/comparison.mp4": "6246befbcf28ea2f627f8e4269d0d8a8e9386f3eaa6598c3a510e0937fa0be37",
+        "assets/video-gallery/5b70b6b927f1df69/input.webp": "f6dfc7751004b56079971e7805731e33830ed56871f16f4fc3629f7bf0376900"
+      },
+      "source_input_sha256": "b5de5832ee9b79d2111a8e81bbef3bcd41cd28fdcbc4849b0c4a0a78ca9b30c2"
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_1667862821",
+      "public_id": "3d355cc79eeb416d",
+      "shader_sha256": "9fc395ef6d53550074eb8176b8c57da7e50657b8a5737f2921e76cfeae0c2261",
+      "source_pair_sha256": "c63729ec388c8484236a90bfbcecd2d5c2237fd27125c4cf91ee4e15548be099",
+      "source_render_sha256": "6deed9ebf9393ea55197aa7907e8510b5a02c14332b126125690a809ff60184e",
+      "source_reference_sha256": "b7d87c9e568cc8f65acc11c6c5cadfaee3899903a3364bc4700618e5d397d2a0",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/3d355cc79eeb416d/poster.webp": "32b12541bafe03604133070d0a046cc38a334569296826af64b31b85312d855d",
+        "assets/video-gallery/6ec34d7b343f7786/graph.svg": "ff8f3830db1c4817819a748ecc01b5f8cbb1874633e6813c539ae54f15229106",
+        "assets/video-gallery/6ec34d7b343f7786/material.blend": "c5106c8fe108b8b726cb7161d1968d8da061a6d7f6d0bc25cf0194a77a43f913",
+        "assets/comparison-gallery/3d355cc79eeb416d/comparison.mp4": "6c78ffab3cbcc519e65e846cf3e9d48c01d13493cc6ba4cb150e8fb02408ef0b",
+        "assets/video-gallery/6ec34d7b343f7786/input.webp": "894736fbee80e31135beca8c14c52307b3338bf483d94e18168464474e7b292c"
+      },
+      "source_input_sha256": "b944915a92b6c1f76e907fa9bf6251108da69a2f1561b1ad7221662ecef96846"
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_1676844567",
+      "public_id": "0564bc11cf271a93",
+      "shader_sha256": "3746211caad3c3427d854110c0dd0ce720361c325fab9d998c65ff8423fa6371",
+      "source_pair_sha256": "c3f593b2a9c74169895f3b3ffb72186988f1b2624d588422641a78e6a8afa9b8",
+      "source_render_sha256": "85a35da1896def202ad673f2d0d21d897c3852caf3aff364b35d7486a02b6916",
+      "source_reference_sha256": "e30a89c5b985cfa55710907a9737e15d7cd794353d0ee19ae41254281bc4b50b",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/0564bc11cf271a93/poster.webp": "ec188233239193acfd4a5229c77a44a139d1be35d24effdf4227176367566fd7",
+        "assets/video-gallery/8fea984fd79bc6d1/graph.svg": "6c26e1d8fcce63ea940ea5a6d17ab5c2724ab3ce40e5c3800bfeeb3a3788c357",
+        "assets/video-gallery/8fea984fd79bc6d1/material.blend": "4297595800914f8246654d75662b36b664e2c17130f666c4b4001ad67f229f08",
+        "assets/comparison-gallery/0564bc11cf271a93/comparison.mp4": "1f824ee80ae227efe7becc5754d8aec7c3850ef00991e19a62f751f27a2a167f",
+        "assets/video-gallery/8fea984fd79bc6d1/input.webp": "a0c16b211075e1f500503d40567358936110a458edc8aaf8021bff6935c0f459"
+      },
+      "source_input_sha256": "cf5c374593db49b2a7219751f07a6ee06fcbaa3254fac5b40d371130b2b47efe"
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_1847067713",
+      "public_id": "4929e9f437105568",
+      "shader_sha256": "1d862d9ee093e7848820066ba4c60cbe4c3899f9b65e71b11cf0b17283bcaf45",
+      "source_pair_sha256": "d554aab006a94497545194a1ff0ca523fdeb01f54d6995de499b9535ea705682",
+      "source_render_sha256": "da75da3f57bb264b5c8d4bf2e541d582e519187bcccb108651ec177a57d4cc43",
+      "source_reference_sha256": "39c75c95ae89c8780b058b7efce68f9d7486824e5756d812b9b1b4c406bceda9",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/4929e9f437105568/poster.webp": "3c8fea06745fafdceb5c48f5d8dc2769f82605926e9bb9a18328e08311eccd16",
+        "assets/comparison-gallery/4929e9f437105568/graph.svg": "c69a16b9e3654fc7eac630f2e64f88dead1788b5ac45bca1324d2e3b43757849",
+        "assets/comparison-gallery/4929e9f437105568/material.blend": "d3072323e116aee9e002716c06502bea20441cc2b617f0a644797fac8eb08a5a",
+        "assets/comparison-gallery/4929e9f437105568/comparison.mp4": "131791592dcc8d04b9805cb92332870ccde87fc1092765e05722cfd664533515",
+        "assets/comparison-gallery/4929e9f437105568/input.webp": "e13d3ad6048ecf3601475de21c86cc43264f6d97f198f2d048563f91f9379107"
+      },
+      "source_input_sha256": "5509c018800b76709efd8e4feaf81ef91e9120c820e5bcab45d379435d9e8720"
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_1862872390",
+      "public_id": "718e7e0e7ba4f36b",
+      "shader_sha256": "54f385a587dc9350444bdea930e7ec069a3ab516bf8384a08fb6ca5024057a3d",
+      "source_pair_sha256": "d5cbf367bc8274ddf2ad5e9aebfbf07ed6f34d996310d46737a7a9544e80099d",
+      "source_render_sha256": "0a9f106143510ba89dc88af11248a2df3a9c50f9eef88b539f82d7ce190bb62c",
+      "source_reference_sha256": "4923865555442a02e476a1155e3ff6ad837b2eb20cfb7d2604ba3cafa0cfb01f",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/718e7e0e7ba4f36b/poster.webp": "8b8e7e5bab9629ee78af2103eb47af40b2ba51ddcae32c5dba3de5196e6397ad",
+        "assets/comparison-gallery/718e7e0e7ba4f36b/graph.svg": "c1c40f8bca555cece1c7ddaafc3af9eceebb46d91dfa25600079531e17d36c39",
+        "assets/comparison-gallery/718e7e0e7ba4f36b/material.blend": "64b713a49efd426938d237cd49fd3f3b9ff28d8846f600271f2ca66a30dc295d",
+        "assets/comparison-gallery/718e7e0e7ba4f36b/comparison.mp4": "656430599a89d94a474a9500c91ed79bbced93697d2e22a992a1def0b2afe2f7",
+        "assets/comparison-gallery/718e7e0e7ba4f36b/input.webp": "b48f5b07745558c5f4977ac33429ca45d16751a2f17ae8d61cc43801367d6c51"
+      },
+      "source_input_sha256": "402b6465dcbbe2b1b9d391302bf7b7ffd98272503e03ef244bc289ea6e96b487"
+    },
+    {
+      "source_id": "videoneumat/i2v_adobestock_80744260",
+      "public_id": "c9df973a1cde2e47",
+      "shader_sha256": "3deeab4496eafa511f19bc8bf463b8e6bac15f3c6810201ce6b2397fe674710e",
+      "source_pair_sha256": "d97dd277db82d14b69423daa106fae20375ae2c01cd1b85b67f23a6701a7b5b2",
+      "source_render_sha256": "d45833d807b8d45ec40cae25e1f7ba7fbd4a51a81a3e0e96fe4f8d6925af7f84",
+      "source_reference_sha256": "7dc0b7844b0cdcf737e88d9ebbf07dd1dd8c19d1a2d1bbc3dbebd1eb0a386809",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c9df973a1cde2e47/poster.webp": "639278611069666dd1a9bb0187d9c6a1cd1e8760f82cbb38594994646e6e1cf5",
+        "assets/video-gallery/e3d4a6bf67e00fa9/graph.svg": "c5804a719ede416c9bb25ce9738591dd9766bf221f2f85302b124a01328cec06",
+        "assets/video-gallery/e3d4a6bf67e00fa9/material.blend": "f157b6112bcef111fdba851e8b8fceb3ce2c7f1cf318f35c12158126990dae8b",
+        "assets/comparison-gallery/c9df973a1cde2e47/comparison.mp4": "1bff88e8e3abfe31c78b7031ba18e252829629a1424cfb8f168f61dafd5244f0",
+        "assets/video-gallery/e3d4a6bf67e00fa9/input.webp": "0d125020dd573e1271084c8bb3a9aa52cf5d17cb3b9ac929df43f5e0b56b3bd4"
+      },
+      "source_input_sha256": "029a05ba8597edfb2cf0b03dbbb5713e86d3cf3df49738e57fffac5e86e07671"
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed42_full_10000iter_cfg5_complex",
+      "public_id": "e7fa68be9be1ed96",
+      "shader_sha256": "4a97929a73e35aae7600643caf53000e2240289c017f99c84b67415abdbfe1ea",
+      "source_pair_sha256": "d01d21ac78dddbe4cb99acd3ea0bb594c5acee8c1e935d693344698be83a78a1",
+      "source_render_sha256": "07867cd73f23115d3b43c75a2aff7046cef8a7881193c52c770c6895af8bb5bc",
+      "source_reference_sha256": "3ed44009ef771409beab2850acdf568c653d4e1befcbb2bc3050e3d64576799e",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/e7fa68be9be1ed96/poster.webp": "dd614e3b4fa3c385a712aa4793bbf503539d618513542467b3d58159ecd191d9",
+        "assets/video-gallery/dd5b2e9d72048435/graph.svg": "30c172c96d752107e96450bba6827f48f3b44cdbadb804cf8342c45600387bd4",
+        "assets/video-gallery/dd5b2e9d72048435/material.blend": "f6d06798492e4c984cd56eea237bfe53daf2d6e1e83902b45cf0a301ceda91d8",
+        "assets/comparison-gallery/e7fa68be9be1ed96/comparison.mp4": "6f2c1e3ce4a1f15265d8799bd9d52708d6081d632eb06ef92c6dc82294436f6d"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0001_seed789_comparisionloratile5000iter",
+      "public_id": "20d74fc8e52aeba2",
+      "shader_sha256": "3c5ed8c2f82b4e9a99464d5aa8a9cad5e75ee6ecbf0a9bb1729c7ec9810fae27",
+      "source_pair_sha256": "ce4e620b58dc6b98d9135f05c917aa445d8b719f08f5891457799c0bd7edee54",
+      "source_render_sha256": "1621c2d2f814a5af4a597f4ddb627decc15cce5617325d005b7b1b9f78887387",
+      "source_reference_sha256": "be62eb5e58b436ae264bbca07e566c30afb752ce1c6761a0445790ef5006b703",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/20d74fc8e52aeba2/poster.webp": "653de46689debba860ce165d95105a194061a9b39e71458cc706a2dec1617cf4",
+        "assets/comparison-gallery/20d74fc8e52aeba2/graph.svg": "41768e7ed4937f224df798d90e3439120835935057df8bfbfd162467ceb4410a",
+        "assets/comparison-gallery/20d74fc8e52aeba2/material.blend": "228f336115ee3a4d8a175d88ffe8ccc49d44f06f7d281771c8f4ab4ceb0f3ccb",
+        "assets/comparison-gallery/20d74fc8e52aeba2/comparison.mp4": "8eff630a0c5efd806ce185afaecdca3843643da8cdb043d6a25e483b52be8928"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed0_full_10000iter_cfg5_complex1024",
+      "public_id": "e14af4aa4690c47c",
+      "shader_sha256": "a556722c50dbaeb2dfd340556d07d507971ffcd4955d02c921d35f5d69f0e119",
+      "source_pair_sha256": "b586138f8b178c07d5329dbabbfec7b43f7efedf4d7a17a483e67b67470ec7a3",
+      "source_render_sha256": "cc74a330928ba4ff011793009181b57579c5da717ce868da058aaf8c53252c13",
+      "source_reference_sha256": "a59381adf4b79e9996c32ebec0b1de54ea20f250bf4e81a6ec6db07294ea48a7",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/e14af4aa4690c47c/poster.webp": "7dd6d0bef3fd4fced70ad720eb3227d90d311a58cbd21287ff83c0b92e39e571",
+        "assets/video-gallery/65ce9689ac9dca88/graph.svg": "7f2f38f5fd9c036ce184c92c51f86d267315d479c57371ce02efe4ade2298c73",
+        "assets/video-gallery/65ce9689ac9dca88/material.blend": "de35861562b0a3d7e37f1fa798d002c88f77691dbea9b2ad4bff550a2a955dbc",
+        "assets/comparison-gallery/e14af4aa4690c47c/comparison.mp4": "d4018de98c5bb112be2a80f1c5d443fcc8c40e3e016e0fe81ff9fbd65e99a87c"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed0_full_10000iter_cfg5_vcomplex_res1024",
+      "public_id": "117c68c9a5394254",
+      "shader_sha256": "f35ffe20068c7a6cc4024e386789626d56b0979f42cf92b5ee7527cf0d64ff62",
+      "source_pair_sha256": "74a91fa720585bd4276f1df095d8a41337f1c3503b8c04c6055b878dc968a043",
+      "source_render_sha256": "65c752b9d364f35545fc9c3c7aa565d768097de820471414ca8347b261115748",
+      "source_reference_sha256": "4e865edfc5df2774a6a353091ed9b7f89798f25c4b7d4fe2b6fe5165e8d20251",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/117c68c9a5394254/poster.webp": "cc4b97ec2f2c02ad91b672eca07255bafdb062fc89bcb965d38f2e93a4ae9634",
+        "assets/video-gallery/8e48832ea830114a/graph.svg": "d730dd080cbf18813ced5f2ffe14f401dacd717168ac1df14b6896892cc91d92",
+        "assets/video-gallery/8e48832ea830114a/material.blend": "62973dcbddf5690c68baae4d6307a231cbb94d7a78828a99061b0210c55958fa",
+        "assets/comparison-gallery/117c68c9a5394254/comparison.mp4": "8f7d967c5534ce7db1f5e53c9f0ea9ab4a020ae8127fe317cca334f007c8b069"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed0_v4_1",
+      "public_id": "4d8367c72edb9a65",
+      "shader_sha256": "c77c6732877457b154df71212e6e9760e34c4f761b7fc6c130bb3f2bf0b1730c",
+      "source_pair_sha256": "93b2958f7451f9234cabfd065c5650ff44227f10a7a4959d3b0707de12c3f620",
+      "source_render_sha256": "2cc67bd548c45520ff1c5393a78c1e4a086c4a2310cffacdacc96706272fd0b1",
+      "source_reference_sha256": "65b3e883fc5335d0291d027e209e8317b111551e66fa0bf62841c057a1df087a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/4d8367c72edb9a65/poster.webp": "638ce031e70a78bbc715e02277b202282c9f95e4b796c748b3124ba23d722872",
+        "assets/video-gallery/55c84015144f8d57/graph.svg": "7183d05bc8873cf901ed87d14f7a7e15ba15e332367f50304c96e675a94461e8",
+        "assets/video-gallery/55c84015144f8d57/material.blend": "48797fb0d977393f4d4f570ec1862ca176afe643c5ca6a63301b91aee1438d6c",
+        "assets/comparison-gallery/4d8367c72edb9a65/comparison.mp4": "3f0cbe386b1e5f826ab9414f19775215ce0a1324f63c838c256367f42289ffa1"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed1506751613_v3",
+      "public_id": "8f32c56054257c29",
+      "shader_sha256": "b8c7820d11588d633f82ce781772e87c5687d242dd3c294bd046d29d231413b7",
+      "source_pair_sha256": "998fb8f1313ec633462390a95d2c30dde90953649dc25949717c57f30f74cfcb",
+      "source_render_sha256": "4c6dec405ee4695bc55144e56e8618b0a4a25529e3fe99e3e255ca767b6216cf",
+      "source_reference_sha256": "cd27e63aff5571ba5fb65fc88b4987360cd5a76114375d29efd1f245b1538634",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/8f32c56054257c29/poster.webp": "a1305eb8eb82c636765231fbebe84182fa1db730714becd00880f62a5cc90ba4",
+        "assets/comparison-gallery/8f32c56054257c29/graph.svg": "31364422ed61421a30deee0b1d313416851c42a8d59aeeea41d54d6b598a4217",
+        "assets/comparison-gallery/8f32c56054257c29/material.blend": "25333ea99a6268c992d07f26a180d31b0f18ed53fa83dbae9681f688b5020238",
+        "assets/comparison-gallery/8f32c56054257c29/comparison.mp4": "6b93d328720cf7164df7b87c5a2e9d7a86e099ff1ac9afa137909f39d70d0899"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0002_seed324_full_10000iter_cfg5_4_1024",
+      "public_id": "8b4a82ab9c2bea26",
+      "shader_sha256": "cc010948ccc0278460942bfd29642294714415a6fcdbd57dd86c4f612fd334d8",
+      "source_pair_sha256": "0a18d759581470e7792bd7af6ad19554d6a9759e58f3faa16c79d0294b86630c",
+      "source_render_sha256": "a4b867737c2eb71f10600d5eab78feded59530ef53210f6e836b2d3682f63026",
+      "source_reference_sha256": "03e77ab294cb383bb2b887713a8ae38df3f8fbe645335517766673e742cd4f72",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/8b4a82ab9c2bea26/poster.webp": "7d3810fbd16653955352adc28eac6b10cb9d0cad800af08c76014c5d40d8a46a",
+        "assets/video-gallery/59ce47e6cef79bdf/graph.svg": "5ad3f1ccc515187d31585411e2cacb109f203e2f873cf9c4c717222e8b9c26d0",
+        "assets/video-gallery/59ce47e6cef79bdf/material.blend": "9cda129005bcb171065bbd5b3645b0511d3319f53f3f1efef9f5be2b9d7c48d9",
+        "assets/comparison-gallery/8b4a82ab9c2bea26/comparison.mp4": "acd2368e1a35feaf7fba6677ca98d2d1b2a67cd44d3fd6fe0cff6e64a82ba193"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0003_seed0_full_10000iter_cfg5_complex_1024",
+      "public_id": "6a3655f876c3d513",
+      "shader_sha256": "1b68a29aff45eb377afb435ff11c272b67f0882758ca52126dba194475243496",
+      "source_pair_sha256": "22fa00d23ca05a17f29b9a246dd7edbd9f5694e9b2210808d59c0a1747f57083",
+      "source_render_sha256": "5094b939c0735331782fc94f67b7acbbef335f593250bd77f618c69d190ac8f5",
+      "source_reference_sha256": "d56c69d08e5bb96751c0b4e7c4503b2d0a5d68b635c2d6e66835463059bbe09a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/6a3655f876c3d513/poster.webp": "2437a3ac30848c4818961d1c38674bbff2d64d6144e3170e291a7e7efae19d9c",
+        "assets/video-gallery/52977254d6093376/graph.svg": "a379c99adb5113fc2ea106a26f897c0d32606fe8f6b576e3ca7f5b96a67e90d7",
+        "assets/video-gallery/52977254d6093376/material.blend": "865edee6ae89134f9e11a56a77cceced486a9f3db43d7598c910fe4911f5028d",
+        "assets/comparison-gallery/6a3655f876c3d513/comparison.mp4": "b18fb0260726464ae5b97b13ceaedf4a5b6612f4a9324a78edfed437b54ac29c"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0003_seed0_v4",
+      "public_id": "0ad6ebbcf787ceef",
+      "shader_sha256": "6c8bc05036c1d0b8f4e36a46072f7071f91030ab9186ee79b3d95d7ff09363a2",
+      "source_pair_sha256": "e608c2ee5b97b05387aaf5ae89d50dd6dad90e25bfb934dcc14f4d6af8ce6678",
+      "source_render_sha256": "8aa757f60982dfec4adfe0b1b242fbfba1a42e4bee2cd6900f0bf64f23f8b644",
+      "source_reference_sha256": "f14b206622ff866f75fb3c26ce765740e51f0d404915de406cbfec3e8d121cea",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/0ad6ebbcf787ceef/poster.webp": "8764818e397c61317d9cce47cf39381fe0ffaeb0f97249b3941bd771bfa26d66",
+        "assets/video-gallery/c210851216f9b19d/graph.svg": "22da3906de41f1102b4c2a3014363ff1af70f60ff953422e78561be0c9de2010",
+        "assets/video-gallery/c210851216f9b19d/material.blend": "2eeea7da37740890d6100f44efcc8703e5fbaa5a882733117e98a9377b1f5392",
+        "assets/comparison-gallery/0ad6ebbcf787ceef/comparison.mp4": "4c19f3da523bd05ccbca923807e7bed29592f920481d33d295afd3c5e5ce3da3"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0003_seed324_full_9500_btfcamera_cfg5_vcom1024",
+      "public_id": "c06d6c2c3be7c805",
+      "shader_sha256": "fb183529d9845bf75e2f6417d111935f06f84e0b07971cd9696050f1cc581a90",
+      "source_pair_sha256": "9308680815af700968a2419633306fd732778a59091fb9d21ca5dcc0688037b6",
+      "source_render_sha256": "ffe3f06d4cc576628e5c9fa0298e9ae60bd9e67a08190154be0650a4baee7664",
+      "source_reference_sha256": "e41fbdbee727555b24ad013b96179ad488c91fb0fab0142bb519d95541458ede",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c06d6c2c3be7c805/poster.webp": "93085a1b831ce92bfa763b9492fd990d29ac9bc8b82a49fa5b969d9405e7dc65",
+        "assets/video-gallery/8bfb983a21f7b2a9/graph.svg": "fa94925ca542b9dfb023ea05c750b0e4e42e547fde276ae8bd69785ed8eb3e0e",
+        "assets/video-gallery/8bfb983a21f7b2a9/material.blend": "b38064eede8de830c13091e478add2ebd5c5c07806b0e26e7d55f2aef3165b5a",
+        "assets/comparison-gallery/c06d6c2c3be7c805/comparison.mp4": "b6f8952d40343b03c1be4563b1e52badcfd04a1211beabcfcadb482dfdaab233"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0003_seed42_full_10000iter_cfg5_vcomplex_res1024",
+      "public_id": "a8c63228f0f6bf07",
+      "shader_sha256": "83c240f835ccbcce63d9803592f1811ebb4d1ebdfefc8752a9ae9dcd447e87fa",
+      "source_pair_sha256": "8203cf52cfb01135c6b8bbfe757860d3b720fed3fd80bef06722f3dffbc40427",
+      "source_render_sha256": "5f72e45ec74179b45c6db66f67d4b7ae86178e3de3c2d9e7e678ac1ed0d7fe54",
+      "source_reference_sha256": "1e297992ad0bcb1e16924cd902b7ffc85d1619b13e0f78ff8e1699f59885e805",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/a8c63228f0f6bf07/poster.webp": "d94f314f05a4b6c94735d104e809d5aae3bc07c0d6718db616a0dd7978bd7ddb",
+        "assets/video-gallery/0473cf248da9a761/graph.svg": "847654b8a64ad4bfe689a38371dec1af5a2196e13a098d02c50ca79a17515c09",
+        "assets/video-gallery/0473cf248da9a761/material.blend": "8307d74fe4eeb010340e0099f1a6e2b508ccc19e1997488932852a546dda7751",
+        "assets/comparison-gallery/a8c63228f0f6bf07/comparison.mp4": "c7dfaf32f5bc3e62d58bb12963883bda6629077d923b0b13ed667d64b4180c5f"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed0_lora_9000iter_res1024_cfg5_vcomplex",
+      "public_id": "c2ac64be36541b68",
+      "shader_sha256": "6aaedc163e0cb009b7917363301c71af547e16f069e9ceea7e52bb3254562ba8",
+      "source_pair_sha256": "8062defc6e1608f199ab002181db654f4709d940fa8d932cf2ba6c1cb25fb257",
+      "source_render_sha256": "514e0a7deb25ae70452f8b90c0bcd0bcd1078e1eff72f9b1f9445c3f842f1781",
+      "source_reference_sha256": "1d305253d5179124e32f98702cbc730ef0449b7cbf514591a6bb551059aa49ae",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c2ac64be36541b68/poster.webp": "21409d3138270fe6c80f9fe4f2adaba1a1fc1b797803728f6634e1034a645589",
+        "assets/video-gallery/8662adafb1e99d16/graph.svg": "c5245d75765055fe9e3dc56ec6d52a6e9191a4c4b34fdb31588d28efa2c7d189",
+        "assets/video-gallery/8662adafb1e99d16/material.blend": "94530cccab16653c3e0d688604fa66083fc61fa8f4805e38041f6984b8a0a4f7",
+        "assets/comparison-gallery/c2ac64be36541b68/comparison.mp4": "96f2f1d44e67b934eb4b6444c6bb10e90f30b49c62ca7265870f2b2e13f3fb92"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed0_v2_1",
+      "public_id": "51ed914b9b67e5cc",
+      "shader_sha256": "c246113f4423f8d512034f0ab1e249eef9375ef1f4cbacd8291bacc9bd35e7b2",
+      "source_pair_sha256": "85a5e6cd93df58bfa6cc6ee2e8c9c0cccc13ad5dd80bd13df37f8c51a97ca1ad",
+      "source_render_sha256": "d9b5443eb74bca843d38af4c8a753ff2037365f39ff225d7a37dafbe29b3e0a0",
+      "source_reference_sha256": "194f9e3663d26feda8c0d5e6cb92cfdf9c7ea8753a6677f252a638a5e9706cf6",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/51ed914b9b67e5cc/poster.webp": "ad47348cbbcea9be17018304002dd4552d3e5a81061599a9955c14bc8afe0f2b",
+        "assets/comparison-gallery/51ed914b9b67e5cc/graph.svg": "4a1278a78c8473e136a9b86c1c4d969169f81121cb76c8d69cc1987fb9b547b7",
+        "assets/comparison-gallery/51ed914b9b67e5cc/material.blend": "df9f82e4b9be0945a31a85635bdb49767e630e9285455a621d361e5b2efc0be7",
+        "assets/comparison-gallery/51ed914b9b67e5cc/comparison.mp4": "fe188f2b17822cb6744656e3d57fd831be920583de9c9da8a89e2288fd627460"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed0_v3",
+      "public_id": "35dc6c7ccd61b697",
+      "shader_sha256": "a0030cdf639b1bc7225815824a1eb6c56d9e6a1bb215f7041df29df2da272f90",
+      "source_pair_sha256": "0aecbbd87ee79483df81860e13a2caeb36803b704c151582e735510f46678240",
+      "source_render_sha256": "ab8c51a2d376946ea8f2f20b1dcb2c6f3eafe56cba9f86c8cf3f801ac4916bed",
+      "source_reference_sha256": "33daeeb47a2ec1db3f3e42a7ccfcce6f49fcc284d16a0a0d2388888028db7811",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/35dc6c7ccd61b697/poster.webp": "34f6f3a1fa8db3d5ed90199edcea72dd57822e3fdcfbd35f66f11374828c5d2a",
+        "assets/video-gallery/3cc9a3daea0012a8/graph.svg": "f1a453e2f08a47dae2815e138fb29e4f38771249896be8fa7aa24d3e19c98434",
+        "assets/video-gallery/3cc9a3daea0012a8/material.blend": "04371fac897b454b8e1b351e08718ffb4dba9b5d3e5d1818801d28219f8ffc8c",
+        "assets/comparison-gallery/35dc6c7ccd61b697/comparison.mp4": "f25c017800e761628da1e685224135f9271993a261c8ff87e02639a92b660224"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed0_v4",
+      "public_id": "1a198c219ffdd97a",
+      "shader_sha256": "bab444e50e4ba3f101ef16be20d53efc1120ee088e7771a5aba36eec676633b5",
+      "source_pair_sha256": "3ea41daeb32e11e933a1850b4ab524a66cd3c7e41980d1a9a815e2c7103bd93b",
+      "source_render_sha256": "a37e9111dd8c3cc5d29900990a513fc7983eedd7e18e821d839438f9a2270240",
+      "source_reference_sha256": "40c8605b38133ece7106b6f3cba88ea47191643c0eb9b02323f290b9bfb13a40",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1a198c219ffdd97a/poster.webp": "526ddb1b2becead751b9a39fcf2a90b31c04df8575153678ddae731ff1ed16ed",
+        "assets/video-gallery/e845ebcbaac854cb/graph.svg": "ec01163b7761885baee223924c138be897d4d7fd69acdbc3927e7106b606d68b",
+        "assets/video-gallery/e845ebcbaac854cb/material.blend": "8282e6be51ad389ad50a91e335cff2907f84b619c6f0fd11b6b83120d289cc19",
+        "assets/comparison-gallery/1a198c219ffdd97a/comparison.mp4": "da3a25f577fa4ccafb069ce321ebc31d197fab3876eec9fd8e31e52a56ee5a62"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed0_v4_2",
+      "public_id": "1cda09ab06232f2f",
+      "shader_sha256": "fc72cd353cdeaedcb3831fbc76dba1b097e09e386c22ead534c89f9a0f052d8a",
+      "source_pair_sha256": "e78fe8130b1dd705b5612f98a51aa407def830adc584ad505ce5a250c7924f3c",
+      "source_render_sha256": "44b10d28a0c4cbc6d8d7c6b8f38b1eb0cd4dbcb20145b795e33447a1d4bf7dc6",
+      "source_reference_sha256": "07802c52a25b90a67e6ec7ba2c10f2f05aff08ef2b237ff8ee600dc47cce292a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1cda09ab06232f2f/poster.webp": "23fdf4e74f33245eb138fc83369f3036f25cfe3fadae46f09f0ee5f996952726",
+        "assets/video-gallery/f27245ab74a4b59e/graph.svg": "5bbc0e5b9714bc2f80f75fd405522f75f02add12ce5dc24d3c51baea256d36d4",
+        "assets/video-gallery/f27245ab74a4b59e/material.blend": "264a4911fdb1a1543b4cb4ad0cb128469018fc6212e93591f16c4267e9c42de7",
+        "assets/comparison-gallery/1cda09ab06232f2f/comparison.mp4": "4ee0ed7c9b0bd2146bdaa08df0db98d4d174112ab387ee5301bd8c5d34471522"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed42_full_rectify11000complex1k",
+      "public_id": "8a97b77b6765f6d9",
+      "shader_sha256": "64e6b0a286d52a288a292c4ed96941d9eab0a08a1fc7e2969bb02bad8f8ee121",
+      "source_pair_sha256": "ed5f35aac6ab2fb0fa18ed46441c8bc10e7a25295ca37554732a3e448cf0b0bc",
+      "source_render_sha256": "1d664ecd174fb48b2e01b317026457ef184df39fbe0a91d90bfae3d7b1bfbda9",
+      "source_reference_sha256": "73a7305e89391648944192402a8cdfa8cbd28b6e8ea4ae61efc3741b98433491",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/8a97b77b6765f6d9/poster.webp": "9a910f0703be86d1374a62a41fad9a57a65008e0280457ac37f75fdcc7c84d26",
+        "assets/video-gallery/d751a6c9e9a3591f/graph.svg": "fdf7435256584dca7b1a11d401bcfc08d73199e0c16db60adc765154874e2c64",
+        "assets/video-gallery/d751a6c9e9a3591f/material.blend": "b837d7a5377a2a6e0d74a7d9169c4513e798e49b97237d3e5a2dde0cef63a57e",
+        "assets/comparison-gallery/8a97b77b6765f6d9/comparison.mp4": "94384432604fe4c9c7784ef0a0e8f1e28e1c9efc35d49d9813c4575f74b1da01"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed42_lora9000res512cfg5ori1024infcmp",
+      "public_id": "5363cc0a3d9137ae",
+      "shader_sha256": "15c45c616d70bcb495c0eeb693d5f11afc0968bef78d9cf922c8220b4b59db3a",
+      "source_pair_sha256": "780a782663247fd20df4eb9436df5d392441104f8fc7a2ec329a8e9b40042cb4",
+      "source_render_sha256": "fa553dff6ae3406af947d856cfe41922be80131095ce46ebf988ab087235dab1",
+      "source_reference_sha256": "a7c5352d97fe74c7f82439f9d53bad8dcef54da4c0db60b30fbdd8196bdd2c23",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/5363cc0a3d9137ae/poster.webp": "a271357e1184cc7179a1248ce2c3b3aff5a0d692258eb2651e1e562a221bbe4d",
+        "assets/video-gallery/5f5238290182ca2a/graph.svg": "153e6d6f7ee4931256cb6d2ac8472b1255ca0adbbc715af1618a0aa9e170e5e2",
+        "assets/video-gallery/5f5238290182ca2a/material.blend": "d54fd68027f01f489311d0b368b3a4f1a52a3d84e458f48d8a5237b2b3a09f50",
+        "assets/comparison-gallery/5363cc0a3d9137ae/comparison.mp4": "5d9ebb3677e1197cad3797f87e91ec8c042b51682a8d7ae76355669d13d63b76"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0004_seed832623965_v4",
+      "public_id": "0f24cd0037ae94f1",
+      "shader_sha256": "96daa1b6bc52222184b7d09faeb017aefb779d7d23157257434beab7deeb3970",
+      "source_pair_sha256": "17030107b6fcd1daaa1fbc0c401c43ec94e672f33805b8b914499abf6ab547d2",
+      "source_render_sha256": "bac18dceb13ca60c0d69d098725c7973b1d1e9247325603e21ae679467b7f7bf",
+      "source_reference_sha256": "a78d515c62a65d31100fece47e9809ac9d49d1fe4c692824a7d7deaf469393dc",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/0f24cd0037ae94f1/poster.webp": "97483925d59a8f6b066d9277f0ab45ac21755afa7f45cafdff7da6754a588f66",
+        "assets/video-gallery/edf7a87ab89e48a4/graph.svg": "ccbaf2ffa54f94dbd5c7145908d27812b2765e603a30a570b1006c95443e3617",
+        "assets/video-gallery/edf7a87ab89e48a4/material.blend": "96fc20baa26baced34bc0ac34836bcff66653f9ca5363762e499ef34a1c8b7d1",
+        "assets/comparison-gallery/0f24cd0037ae94f1/comparison.mp4": "007058eb9cb9288d0d14617fd066a23cf93cd5af5dd05a8bb3e627ede90fde18"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0005_seed0_full_10000iter_cfg5_complex",
+      "public_id": "4e0ef5fc14d3e65d",
+      "shader_sha256": "c5ff7bb390b412d7006668492bae5d0f3d099fde0a05054c285740ac6947c8bb",
+      "source_pair_sha256": "77cc9ed113a84bfaf93f4d055d9bd85e732f1339167ccebc469962f53bd9f9a5",
+      "source_render_sha256": "8c171f68b13d99b17d54195873de9014279a10cb94d57265a1b80cab8e4cfad3",
+      "source_reference_sha256": "232bcea654211afeeb8601dd40ecfba93adfde45d473f758ae69db512c9db668",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/4e0ef5fc14d3e65d/poster.webp": "72af99b0934340da74a377476a29faeec439ca9491490cee18ab63b9591b872d",
+        "assets/video-gallery/ef51999e8c76da6a/graph.svg": "1e2b37a63621928f8b9597e6fa91954d42c47ae80f334bd9402b3949d7ff54d9",
+        "assets/video-gallery/ef51999e8c76da6a/material.blend": "5140a28096ff349e2346aefc6cd4ec481f55736f1dec45c052519aac81c552d5",
+        "assets/comparison-gallery/4e0ef5fc14d3e65d/comparison.mp4": "be5f1e6146b1e58d7115c072d533dd403178d35cf3292fd48577eaf81609ad64"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0005_seed1597456123_comparisionlora_original",
+      "public_id": "07128bc03a340ab3",
+      "shader_sha256": "c2c59fe46a713b851bd10677966a3b6c30d4e37d6350b1d6b97a4a495865018a",
+      "source_pair_sha256": "e9942fecb43e759599bde82a1ad5030166222b7ee06289c9f432e2498de038f6",
+      "source_render_sha256": "947c056bbcd83c0ba9107a15b1ffd2f3c9992eaf430552962461ae448fb7c232",
+      "source_reference_sha256": "92187931fa55eea978a1965f01873b5ae11147f04db772639c6e1477641f5d64",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/07128bc03a340ab3/poster.webp": "d93b8a67e1d4094c0085508e80e825bbd8651a6ef1a082e617f9592c29f50501",
+        "assets/comparison-gallery/07128bc03a340ab3/graph.svg": "8374109007c12954730a56cd07c55eb184dc10e02692a214bc2693ac5d2ea4a4",
+        "assets/comparison-gallery/07128bc03a340ab3/material.blend": "215679dcf3eb58dbaa9c4491915c451453b3dc69c7b71c41c1c5e352bb96f5b8",
+        "assets/comparison-gallery/07128bc03a340ab3/comparison.mp4": "140a389896c7a1826d691c9dd81449828b0644127074b0b75361f07a593f16f1"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0005_seed42_lora_9000iter_res1024_cfg5_vcomplex",
+      "public_id": "a9b9ee3232021b72",
+      "shader_sha256": "d44c086ea034189236234b7569c42245bbaab3e5ae8d9eff1cecefe0ca117a25",
+      "source_pair_sha256": "95401567d24f3db4436966a00c4e44b2bcbcf513029a51ab5440159fa57a6d1c",
+      "source_render_sha256": "7d1ab53a924ad13795b948568c7c6c45033e836f7a5cb7dee16f36b24b83a11f",
+      "source_reference_sha256": "4358bece13abd4f2a73404c57b4bb096646aa1adf3a097a947dcde138e0adf33",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/a9b9ee3232021b72/poster.webp": "0aa40f6eae132300019e9ab7c429a5c17167c6547353724a31ed639af8db0189",
+        "assets/video-gallery/68b65e1c27af6903/graph.svg": "29729e42b7bca13c327f7f68f813482f9c97f209cef6e5004686be0b9217c00c",
+        "assets/video-gallery/68b65e1c27af6903/material.blend": "842c4756c347a7e42326ee93d3894037f6d3fef1c32d5cedda91299ce7580cca",
+        "assets/comparison-gallery/a9b9ee3232021b72/comparison.mp4": "b6f0e4afd5e8da0911e4736bc77f1cabf5eaa7b8809ee1bea54be4763c56197f"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0006_seed709384007_comparision2unet2k",
+      "public_id": "e45fde9ecd7a0e75",
+      "shader_sha256": "b9b3df56c8d95a8c243e88d971f0f5907a79ac3ee60d7716df990ae858044908",
+      "source_pair_sha256": "3729235ec6545059a255680d459ae5b8e9726bd0f7309718eaeda00a42c917fd",
+      "source_render_sha256": "5dee9757ac42d30c7b1ef7c0a980a9bed25f6b2747b04efbdee186856677014c",
+      "source_reference_sha256": "d27429611796d3146b5c260dff2317f048b8e0de34bcb244f129de323b113bc3",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/e45fde9ecd7a0e75/poster.webp": "551c3c915e6f38e3d961fdf9be80b9a6bc4281c5ed7de4dd78b88200dd9d26fd",
+        "assets/comparison-gallery/e45fde9ecd7a0e75/graph.svg": "aa1b91539bc032736510191fcce74302a6f36376c9c2ffcbd357c3a8f4a9c904",
+        "assets/comparison-gallery/e45fde9ecd7a0e75/material.blend": "a01af63179fde016b4c7021a34d5dc7bc917a34b0f4b99c6e685404a959825b4",
+        "assets/comparison-gallery/e45fde9ecd7a0e75/comparison.mp4": "eedf465cc32ba10d9f6dcbdeae6d8ea8ac3941a7cd02f9053ee24606bedc5ec8"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0006_seed789_comparisionloratileexpanded_prompts_v5",
+      "public_id": "020462cf84ed9df2",
+      "shader_sha256": "0afa129341b519497b9f5ff504bc6aef49d21515306340882e2954463554211e",
+      "source_pair_sha256": "7a9e2c8494f9a18c3f1f9eedc8ded9956e74d7ebde50a0b8e4089431a353bfd7",
+      "source_render_sha256": "a626c98a9d4c6263433258a053fc89c52118cfde7f3f4c16231a5d8913ab324f",
+      "source_reference_sha256": "019959c21c4269663423f620fd49dd01dce90070c8e403e0344da9b6a07e519c",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/020462cf84ed9df2/poster.webp": "4b50bc9923c2d63134d56d6026aa481bd1eebe7a6a435fdf42379955e64f4ed5",
+        "assets/comparison-gallery/020462cf84ed9df2/graph.svg": "22612f3189889e059152d5a31ce11bece47f798a1ca51ac9bb0dcc44333b75ab",
+        "assets/comparison-gallery/020462cf84ed9df2/material.blend": "4881e1788fc00e050f26e2c690bb907bd57c2af1d0d1e11c4c993885d60e4a4a",
+        "assets/comparison-gallery/020462cf84ed9df2/comparison.mp4": "dc2cfbbfdcc73ea185ea9b124085bd537737b389ebe1622ca65c48fd4b5b3ee0"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0006_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "ff8f340ad3b699cf",
+      "shader_sha256": "be356cf387275c81e908ae1ce04783726026ac5e48c1ae0d62884c6a9c93bfe0",
+      "source_pair_sha256": "d53b3e80cf258d791507f05a075aa479745a6df8c445eaf580b30ec60e877da7",
+      "source_render_sha256": "33c69f8c26cb51b81166431289c208e8637469a5d6e937d12087a3c159f9f788",
+      "source_reference_sha256": "09b8600f05b261dd8eedd9da48b486a357ac9e8dac2d07b7ec8ddbaab9c68de7",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/ff8f340ad3b699cf/poster.webp": "07564260103801590d2a4a1afe06949da5560f1ba8c9bc6628fe9607643b89d4",
+        "assets/comparison-gallery/ff8f340ad3b699cf/graph.svg": "74b3851f11b4ba68206813900b72e6b284da2b7a17298b62b9333d519311f1eb",
+        "assets/comparison-gallery/ff8f340ad3b699cf/material.blend": "aad836c1018ef2f02dd0fe3b89dac33efda40c0f20352cb1d2a7ba289268fd61",
+        "assets/comparison-gallery/ff8f340ad3b699cf/comparison.mp4": "d2a5683e840319d5c580ea3020627c9d85b5a404dfc8ed384a8d87d389a65c5f"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0008_seed99_comparisionlora",
+      "public_id": "1c56237403eb047f",
+      "shader_sha256": "e4f58dff8b870e6c5a007689c26a026d905d5994bca09063c43f6250fe28c79b",
+      "source_pair_sha256": "f1fef9c3de158eeaf95a48d04e5168f45e0b31c2029e918536ddbf6a7d381f10",
+      "source_render_sha256": "14ea5aec739117453301b225dd3c58c54a6c4181fe28866541202f0522c265f2",
+      "source_reference_sha256": "ad3283da187afc9bf9a23c8499af4127651b49dd3c9d84da7f839de8089c1423",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1c56237403eb047f/poster.webp": "ac6874a2b8b09d08b15b3c604715d08edaa7c425b069ef426705c142911578a8",
+        "assets/video-gallery/21db08b80f5286c9/graph.svg": "8545dcf98382954db955b51dfd2d6332af687e478037077b8ff0c18a845b08f9",
+        "assets/video-gallery/21db08b80f5286c9/material.blend": "55ce22d4138743090181084eb7c3e56f295d628ad40d6b59fb0c027f0fe2da2d",
+        "assets/comparison-gallery/1c56237403eb047f/comparison.mp4": "bf182ce633103bcee6a07d61c064568475a183ebf12b8ced0829509ee739396c"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0009_seed0_full_10000iter_cfg5_complex",
+      "public_id": "54e73498e34e04fe",
+      "shader_sha256": "a0d2c7a1bb982ae70c7c1b6fed7b5d2a01c1eb785a6277182b310e6c2bfd1e06",
+      "source_pair_sha256": "d557b3ad527a62dad775a2bf00fbd82e868d27e7eb021db67bd9a96682aa8fa0",
+      "source_render_sha256": "d073af13a3f25ca01938835d3fd503d441495af37c6396ed98c54a51783096d5",
+      "source_reference_sha256": "d388668a1b280d95699c6deac05622dba49fbd11dea8a716f233788a2609e92f",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/54e73498e34e04fe/poster.webp": "6d4e67375a93cb2493571582e63737ecd53b5b01435eb450465a3fd19274b3ef",
+        "assets/video-gallery/30441ef2634697f6/graph.svg": "c86d2051aad4312ed2e121b13aa9f68eb5e00521cfc0e0d58c52532fdae6a3ea",
+        "assets/video-gallery/30441ef2634697f6/material.blend": "440bb63a7441a0e68025daf724ce3a594ad2e054b54f675d994e68f3ddd30d2d",
+        "assets/comparison-gallery/54e73498e34e04fe/comparison.mp4": "b2c43ed8be72da61decf5c246b1f04685f41448ad0a37b983ebfdd9bcded0dc0"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0009_seed0_lora9000res512cfg5ori1024infmdm",
+      "public_id": "c86f862e835ce8ae",
+      "shader_sha256": "37ae4d2c209605828bb999c0e6b920f91d4a545e5ecc56de67eb80fd3ca6ca8d",
+      "source_pair_sha256": "eb04210619d23e1ed25085dedd72056b41cd2ca10d1aeca1fe6a88bc5eee3efa",
+      "source_render_sha256": "61e0ed96cabf7e6f8d90504720ceb6b4f2afafd1309f535d2168c68b3beb322a",
+      "source_reference_sha256": "1274d10e27bfa0abb8b5e9fefdc6274152227e23528622b446393725ee375e63",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c86f862e835ce8ae/poster.webp": "49029919a2640f38e6f0ecee2484fab2482a5553284905d6f463281c3da80c15",
+        "assets/video-gallery/9c9ef96b89d55041/graph.svg": "ac217df016709b3508300ac35f786bc20d32de6555184442cb1a7cd6841460fd",
+        "assets/video-gallery/9c9ef96b89d55041/material.blend": "a718dbcc51675e62dc5c029eaea0861ead4c236492ad33326260b1584d3039cf",
+        "assets/comparison-gallery/c86f862e835ce8ae/comparison.mp4": "5d275969f9ec6ab68c721db877f49428c7bb4c23065fe791ef88357d7a8da63e"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0009_seed42_full_9500_btfcamera_cfg5_complexs1024",
+      "public_id": "606fce5e96407d3a",
+      "shader_sha256": "01ba4166e96a542262e7936149b8b0de057f061ab469429577458d630119cf3f",
+      "source_pair_sha256": "58cd553a07e8e29df32202a4bd40915cb1a01a36e697bb12a47c77f2f39b10fa",
+      "source_render_sha256": "0f7b0dab2cba80e83ba3b45b7972bc95692891c9819589a13459857135bfbac1",
+      "source_reference_sha256": "6182f55f17f338f97f9d1c059b65ae14379be04a850cc3231055e6ee0f612f09",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/606fce5e96407d3a/poster.webp": "daa72dcce4fa149d5bb755bcb187c8ddb8da2725462fbe7dfa18933c18f0989b",
+        "assets/video-gallery/f637ac157ca6e655/graph.svg": "0588a0525c1f7689b05354d8e02dbe43c278e726853be416023c808e3daf2d7e",
+        "assets/video-gallery/f637ac157ca6e655/material.blend": "7750cbbdb323e76eb0403862d91883e07dfd61598b8d2baa49fc6058f65efa65",
+        "assets/comparison-gallery/606fce5e96407d3a/comparison.mp4": "a7d8d8f5bd4ab128d58d8a66871b430530dee60f097bf1f5ad00c347953939ce"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0010_seed324_full_9500_btfcamera_cfg5_complex1024",
+      "public_id": "b923587a18396a6d",
+      "shader_sha256": "c7036c38d9b932779f9a546c4121bc10b624c0437aef9be1e74911c448781fed",
+      "source_pair_sha256": "f1a847efdb6b54876377ebe3bc97dafd0b24592322b30f6956eeb447fa1201f2",
+      "source_render_sha256": "9bd2a119d177ec5c7c44f1ea541869a8d688f2a075421ebd4944ea9fa000bc78",
+      "source_reference_sha256": "f47600b613c936644c4bd5568580da72c2f02757f6928857bcb3ba0aca8b430d",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/b923587a18396a6d/poster.webp": "e66a7ed3a323331a0b94c25fb21beece4efb7390edbbb406cb148d7afcb35a5e",
+        "assets/video-gallery/903c9d38624170b2/graph.svg": "3cf2ce54887fdc5f69c8d3110b453b1934772e4a0958496a814c608db29dbad9",
+        "assets/video-gallery/903c9d38624170b2/material.blend": "e7f403fe4db6b75e703264c9e84559bce9d30767b5cc6b64e26bc91d7a2f550c",
+        "assets/comparison-gallery/b923587a18396a6d/comparison.mp4": "3495d98413ccabccdeeba00dd49633d596731eafd77fadc13729be012364f028"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0010_seed42_full_9500_btfcamera_cfg5_complex1024",
+      "public_id": "205a17e11faa2e3b",
+      "shader_sha256": "a97b7742d668140db32794c04a86b6128d05b37cabc30ea7608dc329e36f38aa",
+      "source_pair_sha256": "7f31d73d30c87b08c8cf40e1325fc8999247bf91d5e90b185175482cd3e8d54f",
+      "source_render_sha256": "af2f1694343d73be6a04b2d441c4c7b51321678b9944d2e24f984a20e22aeb35",
+      "source_reference_sha256": "52c1bbca5e922dcbd2e6b5ccd55efa925d9a6cae86b139539162643964199b6b",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/205a17e11faa2e3b/poster.webp": "39c4bad4c58c8bb21a42121f29b49998c17f2b78c4364b541618577cb311462a",
+        "assets/video-gallery/986b31d74e7f4043/graph.svg": "415df5488dfe03ec542ba493e19a9bb4a116f60b9837bc68b4e3d9fee21b8aec",
+        "assets/video-gallery/986b31d74e7f4043/material.blend": "348cef67150f540cccddd8271525df2f4118386a3bf0f3af406be58849103776",
+        "assets/comparison-gallery/205a17e11faa2e3b/comparison.mp4": "74cc3a7a881babce5866c0d1ceed04b5f688edf004faaf0553d9c6462713543d"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0010_seed42_lora_9000iter_res1024_cfg5_vcomplex",
+      "public_id": "189f1f18b03a6270",
+      "shader_sha256": "ba6ddbc5e47c600fda847e786674ddef3fc4b43693747457d9b4d322a1c14fd7",
+      "source_pair_sha256": "31bc956624bf2ec9e5d5346c36f3387461d7d51332d470fc3b2eb1ddc6ff9d5b",
+      "source_render_sha256": "18147bfaa1599d5588c26e48430cf5511d7c39249441a5e6d4afffccb52a6f64",
+      "source_reference_sha256": "f291024b69f4deeb5f031f00c51dd4212ca7237298eff4ffad7fad716b2d96ad",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/189f1f18b03a6270/poster.webp": "a0f64b51283dfa6a1895f8d0ca23be947f84f2be90ba469acc3918c2c360b669",
+        "assets/comparison-gallery/189f1f18b03a6270/graph.svg": "5975b0c0610d8bfc40e337e218f0c36f49cd0ef3d9249c06f0f5c708b51ce21a",
+        "assets/comparison-gallery/189f1f18b03a6270/material.blend": "1d53ccb01874747717db16ed176c949afcf41219493800579974983c097070d4",
+        "assets/comparison-gallery/189f1f18b03a6270/comparison.mp4": "78afb706018f07171dc3d4e0d67ed9838d7c7a4a5cb0fe47a01b0da0825a3b66"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0010_seed42_lora_tile14000complex",
+      "public_id": "15bda1fd8b1c38de",
+      "shader_sha256": "feebfe8f3654aa3bce79e6a4fc49a5c4927ecf5e37cb1374a1e2df80efe8d410",
+      "source_pair_sha256": "cf2c8bd66c93912fd6c5c11babd2b8487e1f25616a43ae42e8132a7a24504a9f",
+      "source_render_sha256": "928daf42576d462c5039ccfeb566128d58fcc007fa5bd2c7a03456858f3a084f",
+      "source_reference_sha256": "539e6d0d010df8494050e712d92e6b4f6aa3553a01c1cbb968f9e85b86a54aa9",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/15bda1fd8b1c38de/poster.webp": "3d8ccd190f6e3098e1443b224e2a99fa3819369f864059531c4269ffc55b5120",
+        "assets/video-gallery/c6055bd25f89ab59/graph.svg": "1f3a4046f9268842a6590fc86974a5d925c73ed032423f61cfe104cc69209808",
+        "assets/video-gallery/c6055bd25f89ab59/material.blend": "9fc1a43b9d69e64bc5ad8002b3f67790350f48fcfa1314e9f3e5108d7df36f1f",
+        "assets/comparison-gallery/15bda1fd8b1c38de/comparison.mp4": "5b14ca1ffe54fd2c2f5be8cb7bd978a4781231f8971d7f15dfc2fcd6852ef7f6"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0011_seed0_v4",
+      "public_id": "8e4d98bd4a601886",
+      "shader_sha256": "9616ca4fef6f34a76396d6df98c48ed6d2094131df703d750d9241cf6c756e4d",
+      "source_pair_sha256": "ac0c5c54253addc396bb392f916003bf0be5092658768fbd95c6983d45eb8af8",
+      "source_render_sha256": "f25213f52646148f3547bd0379185e276608e9f3858b853f615e740d20a87357",
+      "source_reference_sha256": "710009745127f8982cd47731a6fccdc9480e49a1744eaa777bcccea927b82ca1",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/8e4d98bd4a601886/poster.webp": "bd2f756a59836b1ae505709c2cecd2eebf4d44821ff805477a7ef4326a63e75d",
+        "assets/video-gallery/da2e095cf2eeb523/graph.svg": "ce36d453781c8c1c5b4abd8eea359ecc19210fafa21b48ae9db22d3d8a31997d",
+        "assets/video-gallery/da2e095cf2eeb523/material.blend": "fdd352837c28b76b8a71d2f7dc655c02c99c1e617e52d9df2c54df58fe755ba8",
+        "assets/comparison-gallery/8e4d98bd4a601886/comparison.mp4": "b462425d85671e5c3975ae2983dca9638f3519d601d8782acec20c7d2c8e079b"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0011_seed581773592_lora_9000iter_res512_cfg7_original_prompt_1024inference",
+      "public_id": "b232efa630b712e5",
+      "shader_sha256": "e12f237b357fc4bd7bb00f2879b9734e03bb8c625ff1508d97ef3b90f1250eb6",
+      "source_pair_sha256": "47fd9b5a54fe47afe62034cdc0038a236c110d59d38d6ca4ef2852b798f5c126",
+      "source_render_sha256": "653a7e5618100be64d55b8b3c3d3067ac87b8d8acfc1d28f9f6014a80c904fcc",
+      "source_reference_sha256": "6e948b0ce176523168b27df5b2fd4c340ab2bf3fe429b66405b24a8eb595b03a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/b232efa630b712e5/poster.webp": "9235a8a820dcbab15015dfdf5c31974bff3dbf3fa0af9924abde09bc10a653ed",
+        "assets/video-gallery/f789dbe4ebb1a643/graph.svg": "421463b7037c0792ace56b11816985155d7cc2ae27142ee576709675dd2f41b4",
+        "assets/video-gallery/f789dbe4ebb1a643/material.blend": "c766430007c6d3babe52a018ae47d373584a28f9688f4d84ecdc6ddcb97ed79f",
+        "assets/comparison-gallery/b232efa630b712e5/comparison.mp4": "3d1861b1b991a67c40378ba783417a1a85cd080e52b6048cc1abbd876e75820c"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0011_seed789_comparisionloratileexpanded_prompts_v5",
+      "public_id": "57ad29b3dae0606b",
+      "shader_sha256": "dc28ede3d5642eea09b18370250ad5d1dab84a2d733e842b2c51eb24a7471b8d",
+      "source_pair_sha256": "c67c5344c37cb332264b1a372008adb1105430b71ee7410a6178ce596e51be3e",
+      "source_render_sha256": "829dd7644ca89e64322461130600a643d725b1ed4738e735791b06a218d9c2f4",
+      "source_reference_sha256": "27120e42c845036705a4333915d9cecae0566587d1c9d9db342d76dafe94a8fa",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/57ad29b3dae0606b/poster.webp": "b65b18abf38c6f8633a1723dde1bdad837fea33bc754e58bcda5771de59a0a16",
+        "assets/video-gallery/5df86d155b10f791/graph.svg": "30f99b94d794d154360d10bd0653f0fd89a26750c5fcc455068e5c88e07988ea",
+        "assets/video-gallery/5df86d155b10f791/material.blend": "625b5124ba3433682243fe436ee7ff4b594fb91bb6d3a9aea49b73d404b201b1",
+        "assets/comparison-gallery/57ad29b3dae0606b/comparison.mp4": "2c21e550d658b85ac82e3b2e0231c3b80278ed62eb4b2aa68b290835235f8526"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0011_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "fd2a3640811acacf",
+      "shader_sha256": "2ad8b361d2b6cf46c9b15d9c20076152cd59f3d31a8a8b52e37df932189f6ddf",
+      "source_pair_sha256": "0e98926fce9fa31575a278bf22b4ea1f7df10fe814c56c9b39b580663c32e00f",
+      "source_render_sha256": "31f3e79ebf9b6c22d283a3ab31370d173958d14da867174de163cb0511fc8024",
+      "source_reference_sha256": "5c358f805596266f620ee4a7cf8fe94248bd25bbbf1ce465408e187b31ed6a01",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/fd2a3640811acacf/poster.webp": "1c2385b27eb0ec8bac05165fee4a945f9b5cd1aef8427f398f78ad212184fc1e",
+        "assets/video-gallery/9224067ad14de1c5/graph.svg": "ce8709b3eaa336954bdd5ef105f2a28b554b229431c364156cfa4ec96ab6f1f9",
+        "assets/video-gallery/9224067ad14de1c5/material.blend": "273b8168f3092af1793dcc10919e3e186b5da61ec6e78e52e9062a655ecde007",
+        "assets/comparison-gallery/fd2a3640811acacf/comparison.mp4": "ef1c533c9886f2f4241da2c2f7d9ced3e22f6c92635f6320026d15e170c50bb6"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0012_seed11334489_comparision2unet9k",
+      "public_id": "1a05c326245d7d4c",
+      "shader_sha256": "2b5bcd5f0e960397ba22ef43b80182c93bb5391b6995ca7412a342248e0ce831",
+      "source_pair_sha256": "6154568babacd85a182fe0678c20d4dc5e3f262c132d82aba7e79479f12b4078",
+      "source_render_sha256": "abd84959a918f5eb7be1aafd0cb366f9d6088e50968bb57f2866d237823f2363",
+      "source_reference_sha256": "833ad0c13c66e58f81e54b63c816970f268acdca029c1a311f60f90c5955313a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1a05c326245d7d4c/poster.webp": "923492de90e581ab1dc8d00bb1d5c4c5e2654e9796bb50f25700a79460e61263",
+        "assets/video-gallery/23f7e789d13aeb90/graph.svg": "f559dc01372325270b4fe6cf293068fa1c42855a39eb3473058127b903d34da1",
+        "assets/video-gallery/23f7e789d13aeb90/material.blend": "6d7384a63ed2bb27ea90853801efe376bfd9761ecb91f348e49b944485009870",
+        "assets/comparison-gallery/1a05c326245d7d4c/comparison.mp4": "2ab22d1be19476932295a5855fb35f28871a1f58870fb298f906566f5aef59a0"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0012_seed295011990_comparision2unet2k",
+      "public_id": "f40ee8f489e582ca",
+      "shader_sha256": "8aae5c0c68b345a3589c535994ab52d70bf238a3e4fb3b76c152f8aef6797c24",
+      "source_pair_sha256": "78c1f65fa661b3d2bdcc79380ac00147325c92f444484468d6916129d17901f8",
+      "source_render_sha256": "b4d6b30b295db84692c085e0f4d798a2a0d3f1f0953204c2df45375161c07e8f",
+      "source_reference_sha256": "57d6ee74c83497f0e7a953675a25e0864733ef881f3e8c3f1abd7cf2112610c2",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/f40ee8f489e582ca/poster.webp": "9255168dfd11168e114a9c49af844ac987ab81b7668dd66afb9392441b8ca8ba",
+        "assets/video-gallery/483ebcc0a85d20f1/graph.svg": "3d0ae1f3689d634bad0254383891cf7a9efdb8ab66ecc5c177e1fd18e3a8d924",
+        "assets/video-gallery/483ebcc0a85d20f1/material.blend": "31f6f667cbb12622eca06f61e4f77dd7008a7f4d14fe7eb391bb670d414e3c90",
+        "assets/comparison-gallery/f40ee8f489e582ca/comparison.mp4": "bc2bb971689624a16ac2cfaa19838e1a397f7a4ae2beee0511ba05865a662883"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0012_seed42_comparisionunettile2000",
+      "public_id": "32b1696b10e61d87",
+      "shader_sha256": "6cd9d80641adf0a3bf1a1ba003d0bf07a1462aa932bd5650b664601ebb906aa0",
+      "source_pair_sha256": "474fb579bb7d24e2d3c8e60aaa77020451bbf7f20f7286092bf6742058cea9ad",
+      "source_render_sha256": "f31c5dc1b01da3f238d9cad319565fb7d3efb0992884a00c82acdc8e3f451d6f",
+      "source_reference_sha256": "990307b4bab232793d5a76c77f5209f5dd1cfe062ef30f7f178c70c16926ee8f",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/32b1696b10e61d87/poster.webp": "990b8d733f6abc5d6df54b72a308ad9db32dce7f410e8063dc38e2377e7603c8",
+        "assets/video-gallery/f792a2446dd60bfb/graph.svg": "0397507bf1d5a39918e8ef75880ba3b96a7c24f381ee15a6d92128740923bf19",
+        "assets/video-gallery/f792a2446dd60bfb/material.blend": "e579b92418f7d67d3f9dc7fdafa061748d81edb7006b46c3698db7cdf7168e2f",
+        "assets/comparison-gallery/32b1696b10e61d87/comparison.mp4": "4fc0046b80f50ad4e130efafdf272c70557fb1349c2a42c61cd5c3fe8e3c0eae"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0012_seed789_comparisionloratile5000iter",
+      "public_id": "36fd2907e00623ff",
+      "shader_sha256": "7bf3483a7be775e2aec35810d419b49ca8a92bd39897a783cb4293f649d6c9a5",
+      "source_pair_sha256": "78735cf6a38599c10f0835f29c78111889a6d1d2165d70ceb39805ec46e7a2d7",
+      "source_render_sha256": "0a9a747020f238a0004242644292332a415571aa84459aa654a2a2a3391ef2c9",
+      "source_reference_sha256": "d13b5b2898e690aa5528acdbdbb7addabd9a615471e47d62213a497810aec097",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/36fd2907e00623ff/poster.webp": "71cb6211b2ff65935b17bfac26de03c2eb23052cb3a1a0b9ac8f94587c5c67c0",
+        "assets/video-gallery/893b51f93f448700/graph.svg": "2af10f2e0125def2894db7d56367aebd607ac3217a8448f6bf6140707ec2dfee",
+        "assets/video-gallery/893b51f93f448700/material.blend": "5ccdbad62b1ac0e746de0f68f20ba542d4e20779cfa29a90e45a93fa7fb432b5",
+        "assets/comparison-gallery/36fd2907e00623ff/comparison.mp4": "145214cb683552ad30a8734d22bbfa79bcf4291b5c1cf7ed6e437fced657a715"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0013_seed0_v4",
+      "public_id": "3fd2c89e9dd74634",
+      "shader_sha256": "684ea00547d9e74f6685259197886b2220706df87f89a44c319f665fbb3c9470",
+      "source_pair_sha256": "c84c7c0cd313881dad81013b1a41cad204c737416eeb6d242832c55799c09d58",
+      "source_render_sha256": "6b829c675cb7104552a468e80f28137412fa68f4654a94d043c349ff0eecb96b",
+      "source_reference_sha256": "d0e276228d398992a879b21748a67fcf548293385a18300d7902475a1fa733dc",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/3fd2c89e9dd74634/poster.webp": "8f2ee42df6bd768ba36f9a7d9c5d92993369256534f8c8a03b014c0a00a8859a",
+        "assets/video-gallery/bf3adc095e099990/graph.svg": "db125d19a9e572a2b273682c473d95351488262c382f6358653821fe18e067c4",
+        "assets/video-gallery/bf3adc095e099990/material.blend": "c46454cb363a6948595d2080d295f0fca0b77b8bfa46745f51a62b69a35ad6fe",
+        "assets/comparison-gallery/3fd2c89e9dd74634/comparison.mp4": "132a1df0327700cb4abdf4e3b3c81ded79f4bb36347e448be87c17e804fd85ea"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0013_seed996_comparisionunettile2000iter",
+      "public_id": "8178cb2f91bb0d9f",
+      "shader_sha256": "7a30503852cc9913be98352e9bb32ef614dab0fb84afefa2336f7cc0623fc649",
+      "source_pair_sha256": "78e2e8fb00d73b616fe7aa61c07c4a39b74861544dba45bda513fb0f12585b50",
+      "source_render_sha256": "75f5322dfcd816bc43ec6c8cb0fb09b9f4c2def02daff2d85d10d42572ee1e1e",
+      "source_reference_sha256": "94102ad37feea9d0f6d16ef84aae168c6fd5522f2509635d5e9252b1d1dbc0b8",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/8178cb2f91bb0d9f/poster.webp": "50303ee3536abbc898d4f9cb7d152ff2f5e925edaf94dea5c6fc4d86df0c6fb7",
+        "assets/comparison-gallery/8178cb2f91bb0d9f/graph.svg": "784f073923c6ffe242b0a18f7e0b86e02b96953fa92fcd53951df212fd275d1b",
+        "assets/comparison-gallery/8178cb2f91bb0d9f/material.blend": "5d2678ebf2cc696edb0c092cd81415537db0c7059d53442f82c298f3fb9fe062",
+        "assets/comparison-gallery/8178cb2f91bb0d9f/comparison.mp4": "622671f34457eed670353c9c2465d0e003cd72cddf04e9b2cd8c45aa825f3d23"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0014_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "89aeba0f252495ab",
+      "shader_sha256": "cefed613be204c9a24a92f0e38d7cab3def4135efee622c668fc0f3a858cc780",
+      "source_pair_sha256": "398ea4dd26982dec9936f84b83d45ffe95b8ed6affd39ce8a134614eadbe570d",
+      "source_render_sha256": "917aa02432115a3a1ad57b3d88fa7a874cc29285bc12c4f3f966a8525b00700d",
+      "source_reference_sha256": "c3bd96e649597c920bc60ee2d57ce1da664ef48ff65499283ccf9cc25def36d8",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/89aeba0f252495ab/poster.webp": "edf5ae2bd6dd79c01637a8c9f4a78ed275944dc12da8a46d3964fab345c48710",
+        "assets/video-gallery/165d15d0bebd7f9e/graph.svg": "07b3f9d4d05146130e69dcb09fba7f09043a9e2729d06ef6407a56b556dfb800",
+        "assets/video-gallery/165d15d0bebd7f9e/material.blend": "1c0ae693c09ae6def8c9989a156561f4a11f727fdf3addae5749a8878e235234",
+        "assets/comparison-gallery/89aeba0f252495ab/comparison.mp4": "e449c5e8809ac59605a029be0dc749872fc5a71521da5b8ebefc4b4abeca403d"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0015_seed0_full_10000iter_cfg5_medium1024",
+      "public_id": "eed2152c034bd1e5",
+      "shader_sha256": "1715f32a5c98d9239c5c193205705354c717ca4f4167d642d486b3b207abfe9e",
+      "source_pair_sha256": "ffb91ff0d2989223bf2868bd6fbaf8a4867676ab014777412a4a1014dd2c1e91",
+      "source_render_sha256": "e63179c3e41b960bd8e084712232a7002a5987c853e9f51fcb749c3f975d18de",
+      "source_reference_sha256": "c62af872f589fec4f0b128c1ec5c49a365fbfb35dd889b77986f8b8b2b722262",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/eed2152c034bd1e5/poster.webp": "b39f7fd951d4ada5b6c2424628cf2a2ea5317ead6b2b66f339e6542db9804a2c",
+        "assets/comparison-gallery/eed2152c034bd1e5/graph.svg": "3be728846dba0b411519c3ecffb6147a074fd1da5425de778e17c75437f00f4e",
+        "assets/comparison-gallery/eed2152c034bd1e5/material.blend": "05186f542b343f67386e33b2111751a7ed25b2f45ca18c867279fa582b3e79e8",
+        "assets/comparison-gallery/eed2152c034bd1e5/comparison.mp4": "201cc22b03c6be87ea564b69aac0dc90a820be6a8816a67da2f24011d02a896f"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0016_seed996_comparisionunettile2000iter",
+      "public_id": "df40e6c94439adbf",
+      "shader_sha256": "93a9dd59b21806aa626b1271f576ef9f80751ab66fa4eadd6b1950c9d0b5f0d1",
+      "source_pair_sha256": "eb9229c58ce185dfc91893c6e398665978acaec0ae0cb01e219c90cda4b7c7da",
+      "source_render_sha256": "d66523a1749b6b26b86389a292f3d717d30023046f86b28443c5e5d76373c381",
+      "source_reference_sha256": "6ba6b18f0ece18428e2e634091e868c1e7de950c89b95527a986bbbfe7cbf179",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/df40e6c94439adbf/poster.webp": "2f274f2d5c9a832b94817e9aef505b03609fb8ed97f6c56c6ba53ddcad6dce5e",
+        "assets/video-gallery/4c7d1b927711e085/graph.svg": "088986031d1e4f99e58f24015cd5782e8afd6a901e32bcacf34499e890d4917f",
+        "assets/video-gallery/4c7d1b927711e085/material.blend": "d13062f90417d86a346e6fd6a46d2ccf01e54a170bd5e3525554e0472634e480",
+        "assets/comparison-gallery/df40e6c94439adbf/comparison.mp4": "5c4d31accd683d01fe1d22a3fc017d8c50659d4b228884d2ad62f6cfda1127ba"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0017_seed0_comparisionunettile",
+      "public_id": "972f9b7d3774488f",
+      "shader_sha256": "e6668ef7760ceabed407d6172f387b947a4b0049dc421353cbe430806aec5251",
+      "source_pair_sha256": "277528405aadf2f64f24289fc058cba46f971d83717f5bcb471c3ab8f77d0a05",
+      "source_render_sha256": "e815de50e2f6c8b4597eafbba457bb12af92e73d332e1351b2f65118bc677bc2",
+      "source_reference_sha256": "88ca16d1bf33ed4db6704a8e459f39a39eb4f62e55a249678736badf6abf235f",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/972f9b7d3774488f/poster.webp": "1cfddc64d34cc6157c9428d5ef22f51c86312cb5b42769a50139ad7d8ae3b9c9",
+        "assets/video-gallery/472775438f8accfa/graph.svg": "fc3e1e1ad43060e9483406465641c890dbfe821c16b44d8de890b1c3a4c627da",
+        "assets/video-gallery/472775438f8accfa/material.blend": "5fe1ec55375a769f682c9afe74516cdfb0a6fa5bb41e63fcc4d258f7652d3deb",
+        "assets/comparison-gallery/972f9b7d3774488f/comparison.mp4": "3a8e22e87cc4bce4691f510f8e644f03901fa7ff709e12eab4f292f33d2c7524"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0017_seed0_v4",
+      "public_id": "8e705ea39457c117",
+      "shader_sha256": "94357c9eddb7c8209d833128d95d9a0827399df27ebce4eb5045452ff719f5e0",
+      "source_pair_sha256": "89c68fdc60a978d336437dea56fcdf63f1c649b56a013638bed3f8fb6c97b015",
+      "source_render_sha256": "fad10b8965f7d3d17229b57f00d85817e348f7904456e52f4365e5f5b75c63fa",
+      "source_reference_sha256": "75b749cbc2e38d48c540bd6d8aef7ec546806eaeb79a2efdb6d40f44e078bf4f",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/8e705ea39457c117/poster.webp": "c6286f01790e7aeb9fe9714669320d754f9f215ff2abb1f39360caa02893bdc8",
+        "assets/video-gallery/467a235876eb1f34/graph.svg": "617b5e0f42b964563ff8cc8ba329945e249d729b90684e6ffbd61013905791e9",
+        "assets/video-gallery/467a235876eb1f34/material.blend": "ad3e01ad8b787666669e67d86dd5585ebff4a8a55494e707e201540e8a00650f",
+        "assets/comparison-gallery/8e705ea39457c117/comparison.mp4": "999eb6bc8a7b9f1f088bb2e8bddc85ae1334ec5531d0a6f14bb72dafdc396d4a"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0018_seed0_lora_9000iter_res1024_cfg5_complex",
+      "public_id": "1f8763fed3f6e18e",
+      "shader_sha256": "96b9e2273ac868c1b72cff98fc4b1652097dee38fc2c0c12406ca8e4a522d5a1",
+      "source_pair_sha256": "25c17473443bbc7da22dc311f723763edb54e2b95ccc3de170aae1c9b3548f52",
+      "source_render_sha256": "dda0b1682e40b6c08dc3d7536d9f76ce1faba420774d567127be582beebc0a71",
+      "source_reference_sha256": "ce89bcf9c35e0e7c2f3beb0c10d3916dc2fef28663d53e97bdd319d06addbdd5",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/1f8763fed3f6e18e/poster.webp": "83ff8ebfcbc74bae23a1d33c89209eecb6d7426c2a9c8d2a89d881bea3f52d8b",
+        "assets/video-gallery/a80e055179ee008e/graph.svg": "35c0517e36deb6736ec2502fafb92fead2f16a52dac8a6727550bacf53e514fa",
+        "assets/video-gallery/a80e055179ee008e/material.blend": "1088c23f7ded018f54bcac8472968f2d21c54a97020afd2ad339a18e9befe0b6",
+        "assets/comparison-gallery/1f8763fed3f6e18e/comparison.mp4": "12ba96f675da573618fdfbce30f7e87ccd226386e236d149b3df88c2a9ecc43a"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0018_seed789_comparisionloratileexpanded_prompts_v5",
+      "public_id": "3733f30f22214471",
+      "shader_sha256": "44fa513db577b8e9ff3fcaf696e5a83118f48ad6b6ed8e9f924b8c0458c5bc87",
+      "source_pair_sha256": "c865260c4d9799c86b424ba608070a76b321306f101e7493a2cb13c626a6613b",
+      "source_render_sha256": "eb7e7af716bbea372257c737a966006eb6abbb6e4a8dc28f7e0b3e0288180544",
+      "source_reference_sha256": "7348682992fca35875d929ca2b8d9767a6f408aa48222fe60a33c94be7ccbb22",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/3733f30f22214471/poster.webp": "331c6364aeb655bb62ea5381f6284f1710d45bf7c734edb41e8f13d5eeabcf84",
+        "assets/video-gallery/0537e66e2a52b0b2/graph.svg": "e2531543934ec85928e739157460bfcfd4bd8be2a4e861e399b12280eab4699f",
+        "assets/video-gallery/0537e66e2a52b0b2/material.blend": "8f89ccdcde2723392be89a47f4b9239e73cd912b2938de5d581fdb6cdb22aab9",
+        "assets/comparison-gallery/3733f30f22214471/comparison.mp4": "98bd8d99ea5ba026598c4d777895246e5cf46438c38f8e189f7c99b90c8f7f0b"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0018_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "9e536697da2ee3d6",
+      "shader_sha256": "297c33f0233930776dc23a101315c571688d22617e3c636ae37b1c2523ecfea9",
+      "source_pair_sha256": "53287d85cc5b6510755a91bae9c505b3456501b4bd1add57825a3024126d6976",
+      "source_render_sha256": "7e73d6809ab078bc98e86304785da8375a2902d5ed33f4a76b5d02e13d2b809b",
+      "source_reference_sha256": "96b7de006bcaba42cf90e824ef68811930a9033728c73bb31cdaa17943486f41",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/9e536697da2ee3d6/poster.webp": "b0865a84263214e8c841ff0630d2b95c16700eaf973a46e68d1070d1ed199883",
+        "assets/video-gallery/f3b842be2badfc61/graph.svg": "b3a92eb1001e2ab948f7f2045ff6e449a5a783a6d596707b24b2b6ee3d03b6dc",
+        "assets/video-gallery/f3b842be2badfc61/material.blend": "7fdc0cc911ba735aa28e9c43d6ac200784322b8c2969b90f0f0e19836fd65e50",
+        "assets/comparison-gallery/9e536697da2ee3d6/comparison.mp4": "b0fcf8afaf874e3179af5ae6076e8c90d54dd6d408d9b4b228f98411dc31b4f0"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0019_seed0_lora_9000iter_res1024_cfg5_complex",
+      "public_id": "5e7c0ec8a2cda0b0",
+      "shader_sha256": "125fdfb5fe85164cfc979523103762331175936baa709c2e2644f8d6a88174a3",
+      "source_pair_sha256": "dfb5acd62926ea120c6d50ac0dcd0b9eb31581e7da1dbc9cc9a2a3ebed99a319",
+      "source_render_sha256": "9415ad654d684b28f233367811db80d07813873e377715778ffea9f150b1ed4b",
+      "source_reference_sha256": "21036835d0e156ec45ca1b85cbe4976c2b8454a9ac3e3c45fa72b58174593884",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/5e7c0ec8a2cda0b0/poster.webp": "521fffcf3690fa956529929231479a3c964e6e90b5beca1dfd595aaa206e8274",
+        "assets/video-gallery/74da16e216e95bdb/graph.svg": "df5c3d0efb23c66ea5ac66741f2beb4782611910b0880750ede79722cdf5cec1",
+        "assets/video-gallery/74da16e216e95bdb/material.blend": "c790f36d8c704ec1ebad5407667ca0349a063586832541c992a89e0dfcf5ccc5",
+        "assets/comparison-gallery/5e7c0ec8a2cda0b0/comparison.mp4": "ee9ccb7e51527b85dcf73ecc4a03c013198f4232e41083ef3ef6cc417cfe0157"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0019_seed324_lora_9000iter_res1024_cfg5_4",
+      "public_id": "499333c044491d12",
+      "shader_sha256": "9dff0bb3e0e46ad921b8e02c9ad9f006738b7779870a338944c3a0e649da2d23",
+      "source_pair_sha256": "68d52067d402d5ed94803de853dcdb38602e815cc38890b0b957bc602d3c5c8f",
+      "source_render_sha256": "60f33f3ad34844aecee04c339f59803819d2e212317f637605267d82428a5b09",
+      "source_reference_sha256": "ebe4e476e29c2ba357c9e1091141748d4f3df4174f9920022c13adf2364af854",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/499333c044491d12/poster.webp": "cb2b35a50788888a5f04dc0b1ba4ebc3f7818b1628202cbe4427a0b49d76ad0f",
+        "assets/video-gallery/91bfd20d97425822/graph.svg": "86094f9641d1695f4b4d2bb6d73073fdd687d05b45453d49bb2a393b88459c20",
+        "assets/video-gallery/91bfd20d97425822/material.blend": "46696266907510aa24495c9625932ed3a5b5543dbc42509ddeea7a6e39fba07a",
+        "assets/comparison-gallery/499333c044491d12/comparison.mp4": "f68c78c112a14ab0785b070ca18e13a6fb6da865592d95e03eb87fdf755369f6"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0021_seed0_v4",
+      "public_id": "6ea2309651bd03c4",
+      "shader_sha256": "961f4b2c57c224a734603331b0462c68b83129b43016cc1f94fdd87fb57694c2",
+      "source_pair_sha256": "c4654dd694de5930aad008fb753eac7153273aaea94919dea47310de3eaf0453",
+      "source_render_sha256": "1f4396e4c2334ce231a7ba00c4d4dda690d1d06d82c25b284b671366d2343f5a",
+      "source_reference_sha256": "22021228b854e8d8f7df83825e77ef18191e37fc9104fccb8290ea61729db5ad",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/6ea2309651bd03c4/poster.webp": "b5edd7d24f08fee2e1e0bb46a9417c140d6120b325744bdd0e8ea9c821c5a27a",
+        "assets/video-gallery/034c1a1c83f5a590/graph.svg": "9ce980d733a38a447fc5846fe7e4c78b4fb584f74f83310c64d3e69269a42901",
+        "assets/video-gallery/034c1a1c83f5a590/material.blend": "d26956f608bc70a6c08cc04ed063b5e8254f3585c2ce32167d27e226c1ec5c93",
+        "assets/comparison-gallery/6ea2309651bd03c4/comparison.mp4": "793b81dd1a67d123d777278cbea319044a834666391b5e27097cf206d5f725f7"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0024_seed42_full_rectify11000complex1k",
+      "public_id": "53cc02c5f023f8bc",
+      "shader_sha256": "4e152c38c3a5b8db30f7baab499fff2a4556ac867fa2131373832b8cf4eb7992",
+      "source_pair_sha256": "484fe477c2e1177bea418da7d1270720a43e67642d2e5320a8181b2ff088c1ea",
+      "source_render_sha256": "b3ee3b7d2b34a1dd70222dbc5718311a8b32d4aab601555e305ac909ec737969",
+      "source_reference_sha256": "baef6975783d39eed84ad7cc58d541aa81f569f2f5ded02f7e47547e672bd819",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/53cc02c5f023f8bc/poster.webp": "596cb58b53d7e17cd2a0eaeb23d4bdbaf53c909346500467287d729984041fd3",
+        "assets/video-gallery/cb23cc568dc04fbf/graph.svg": "79d330d26acd9152c1ddac04ab9a5d532932a8d18294d28678a0fc0f61ad0ed3",
+        "assets/video-gallery/cb23cc568dc04fbf/material.blend": "73d6d97ce44e46a9541c8799cd5fee32ad3ebe4eccc18950b1817ffcd5cc1fbb",
+        "assets/comparison-gallery/53cc02c5f023f8bc/comparison.mp4": "4428345b574003e4bf5056aae8571d5aefb601556b75cba05677cc460f4492a2"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0025_seed0_full_10000iter_cfg5_complex",
+      "public_id": "767c821f4d3f629b",
+      "shader_sha256": "0a69ce273db7c39128148b89b19d0522ede870a5e61200e5dac4d5a383e70076",
+      "source_pair_sha256": "e94fe28385a4d3c4fc7b7dbd27ccbee9df3465a599135585ee77be1975bfb2e4",
+      "source_render_sha256": "6bb9fbdf290efaa3cff75e18f46399c1e326dde86ac5758c24683819f9862c74",
+      "source_reference_sha256": "6a11fbfa5ef65a19bffd8e507e84e0fb7c7a918d46600cde1184042169a0bfe8",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/767c821f4d3f629b/poster.webp": "f0b96f8f73c58b7bd4b82fd7ec0d404f84405e1f261ba1377e293d08ff263ced",
+        "assets/comparison-gallery/767c821f4d3f629b/graph.svg": "4635aed776f22e40b32783c98338816c9f372f49bef1ee8e96251dc5f371d7e8",
+        "assets/comparison-gallery/767c821f4d3f629b/material.blend": "a10cb4b0114726e0b41f24a21209db78fa4fade832806758776737c1ce927351",
+        "assets/comparison-gallery/767c821f4d3f629b/comparison.mp4": "342c6c99d3d7a77a1ce8db2461ec63e74a902648e398621aea65987d8248512c"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0025_seed324_lora_9000iter_res1024_cfg5_4",
+      "public_id": "91eef3b2805e356f",
+      "shader_sha256": "cd8b3ab54b1be887dabf7dcf95db7ce030a966a7bc82e226e64d81a707ed2325",
+      "source_pair_sha256": "31e11b7d9fd75d31dcf7d45c398730eb4d31490de8d26069fa321b84e37e8e35",
+      "source_render_sha256": "15944e6b5fca4ce16eecb89feefc5a6fa2d744503c287abca0afae19e5c40ded",
+      "source_reference_sha256": "512d1aff586a5c9da1fbb4d01ab423a4d3706de26949ae7ea19405f95ddae95f",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/91eef3b2805e356f/poster.webp": "b623204a1163cb6e142d242fac59075ae40fbac3e5e8d6831905ec3be0d7f08d",
+        "assets/video-gallery/6b8ae91bf8c1e456/graph.svg": "6a799478b1de819a66a9f147743ad92613db88104df116a67eac2c0d3ab406d2",
+        "assets/video-gallery/6b8ae91bf8c1e456/material.blend": "df3bdb3ac31b135f9e7ac120d70fbceb52afdf84354cc316430d9d506610993a",
+        "assets/comparison-gallery/91eef3b2805e356f/comparison.mp4": "65530a898f885bca02bc2cedc29abc7c6dbde6987e3a52eeac7f0034e008c8a3"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0025_seed359014667_lora_9000iter_res512_cfg7_original_prompt_1024inference",
+      "public_id": "13516a3a90794ae6",
+      "shader_sha256": "f591f6d97c3819315891c231513bd989156f044d7d0fa760ab13256f9e515808",
+      "source_pair_sha256": "751504eba8451a982df62133434d517a99832c2054d1c5ffa4ebcf8dcbc08d34",
+      "source_render_sha256": "bdd936a5b2e453f1b428864ed8660b998eabb429eeccfeee853e63aceb829a90",
+      "source_reference_sha256": "8783211458d66bc7dcfd281f66d16334a79aa495bab0404cf2d0b85f360c6498",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/13516a3a90794ae6/poster.webp": "66051d2d7dc323ff8811f39b193d80d3c512e5ee5884b18a433afcef4392e8c8",
+        "assets/video-gallery/4d8114e07c334a1e/graph.svg": "8b76780a25e370299398cd8bb8fa876ff27aad757bacae1c958858b3b936195f",
+        "assets/video-gallery/4d8114e07c334a1e/material.blend": "2792cd17f2182a9ef1a93fe369eb1a5aa0fa7bbae27dd57335e7449bc37c535a",
+        "assets/comparison-gallery/13516a3a90794ae6/comparison.mp4": "68e550f47436278b08f8bfd7a2ebc57c9266ddc56d3e844915ff8e6f1651d475"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0025_seed42_full_10000iter_cfg5_complex",
+      "public_id": "f7daaf731ffa3ba6",
+      "shader_sha256": "78268b60001688778e16a34e096df5212516af53011964ce3f695a3383f32243",
+      "source_pair_sha256": "f3418cd7d8416df6032b325dd8274e9761549990612a857a81e75a022262b3b3",
+      "source_render_sha256": "be9e91b179905f709e71640bd89be605ac178543d5bb6e272e07c70e7e6a01a2",
+      "source_reference_sha256": "62ab08d1f9757cd0c77932d014aba4f43be1146d96f61293cf2bde895fb84c8d",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/f7daaf731ffa3ba6/poster.webp": "c206cb2a0983b7771c478c41de87bbe3a35900841a8eba3b555a272971a465f7",
+        "assets/video-gallery/12a6260ea1161950/graph.svg": "01fb15b5dfd9d84d6b6a964c4fb86e01864387d8e35058efe7501d2097702ed4",
+        "assets/video-gallery/12a6260ea1161950/material.blend": "69ecc0074effb5c519c5ac9c04df17063fbbc240ecdefaa53dd7c5d02fd8fcea",
+        "assets/comparison-gallery/f7daaf731ffa3ba6/comparison.mp4": "abd34ae82a673bb15b027de449a4312f2b6fff46e72df5a4ebbad6a6eec557b0"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0027_seed0_v4",
+      "public_id": "2dc40df3b4aa5827",
+      "shader_sha256": "4d1da8e53f735442f70d8ec1ca99c7effb7b8301632ad8675f855b9da0bcc845",
+      "source_pair_sha256": "ef1edd163acc33bd1106ecad4e0f647e1bbd929b7084dc399282774d06ad5b73",
+      "source_render_sha256": "7f485f641d5fb6049f91e9a88a9ec4dda8ca246cff6d17a22eb0ebdf8be2f3ca",
+      "source_reference_sha256": "ed491e32057dba77abcad1f0f3f3fa233afbbb05327d1fc55b2034d2cd32a843",
+      "reused_material_assets": false,
+      "assets": {
+        "assets/comparison-gallery/2dc40df3b4aa5827/poster.webp": "722ec28f4b91047afe097deee653276594408ee51d084bda5f1465d24f506dcb",
+        "assets/comparison-gallery/2dc40df3b4aa5827/graph.svg": "9fc86f55c05ce8b7df475be0780e223b7181a94dfeee2023af4f63e56975a599",
+        "assets/comparison-gallery/2dc40df3b4aa5827/material.blend": "ddac92eb0e0e7fd672938b3db8959bc3485504babe613f0717c6d929004c88f8",
+        "assets/comparison-gallery/2dc40df3b4aa5827/comparison.mp4": "80998b9562989971f72bcedd41c465ad1d5647c229caf8c6ced06fdf3cd7280e"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0027_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "bad8fe70f218e8a6",
+      "shader_sha256": "94b91ff93ce0cda3ea9e2290653f1d83b4ac257dea074a7bad0db2966b37ebc7",
+      "source_pair_sha256": "519974b7ce73cc03b610b56972e0b55bfc8371f145faa9fe8850b8616eb0440f",
+      "source_render_sha256": "dd9a6f8f544caafa1d5f3943f25792e6c2afec48ca6632ae8cbc78257923dd64",
+      "source_reference_sha256": "6a635010c74067ef999fca635a5974697ce811f79c02d585c4ac620c96387966",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/bad8fe70f218e8a6/poster.webp": "bea39767b2a5272061d7f544fe5f345fd496e5dbf77a039e84d1739a6a3be9c1",
+        "assets/video-gallery/60a6bc0cdc29e9f4/graph.svg": "67c4688043f88fec5a5f3f16fa25286398f5e154b7dfa850d81d298c7449cdcb",
+        "assets/video-gallery/60a6bc0cdc29e9f4/material.blend": "24f213c484572c9fdedeb544a9a44ab97e9e13bd71ebac7fa11a9e34443c718f",
+        "assets/comparison-gallery/bad8fe70f218e8a6/comparison.mp4": "89a880b2c5e93ddf4d7835b3514e34f9f8ae8a9bc3cfd0b5001b082d2068ce4f"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0028_seed188757885_lora_9000iter_res512_cfg5_original_prompt_1024inference",
+      "public_id": "7a1398c708fdbdd7",
+      "shader_sha256": "5e52021ce79cdec8245f105e33b96453ec3daa3c83f2a02de851d7cd0deb5491",
+      "source_pair_sha256": "62a30140b07b39d436e0fef0cdac0427db2a9f33796b66389940b5271308d96e",
+      "source_render_sha256": "4d2bea9ff6e1b4fd5bb24fcedac3327d0b54d4580eb0dfd777b9d01f0db1a9f0",
+      "source_reference_sha256": "4aae342346087e6ec83b5c3b1ad589166d272e3a1727654cefd3201293774ae5",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/7a1398c708fdbdd7/poster.webp": "08b520ad9f7b3fac874cb4b5e4e26385c71847607aa1a45a8276ac3cb2a834e9",
+        "assets/video-gallery/3165db45105ccd56/graph.svg": "961287d1b3d97bf0129902f7bfe39123bdde652d83d0c06dca1b59fd676741e9",
+        "assets/video-gallery/3165db45105ccd56/material.blend": "a823e16f0bb70766fb756df5b081a649c1fdfc0d9e24dc1e0cfc88991a5c47da",
+        "assets/comparison-gallery/7a1398c708fdbdd7/comparison.mp4": "145b82f9c5b094aa1e274dbb61e61789b582525e0cce972d23e2e81dae90969d"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0031_seed996_comparisionunettile2000iter",
+      "public_id": "63e66fcfd340cfe3",
+      "shader_sha256": "89a816b27258f60f9ca5805d71ca7b5a439bfa75ac6c27c08a3f7736e0789a31",
+      "source_pair_sha256": "3cd80c515e77f9d01f0845b1eb3704f5c8006396396e42e241d77f57e236da3f",
+      "source_render_sha256": "f8f5a5a2ee0270a0e742ca201ca9d076a683f2baaeb64fc228bef7036cd28dc6",
+      "source_reference_sha256": "bd9a5706125f65a710fc6404acee595763c2200357b220f1bcedf3b2c2fdf3cf",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/63e66fcfd340cfe3/poster.webp": "5cb9af14c73415389abf94f144272c3cfd2d4e5db59c63ed1e10b610e970ebaf",
+        "assets/video-gallery/811ec829061e47c8/graph.svg": "3f3767211c49b7f49378270c3110c393baabf2dfdab2bfb9a92fa7a147e32fd3",
+        "assets/video-gallery/811ec829061e47c8/material.blend": "82e2a94d39471fa788b76b356142c1a177e2c1220d578cf7c311d5f0089084bf",
+        "assets/comparison-gallery/63e66fcfd340cfe3/comparison.mp4": "326562b59cc1e5c114a22658452d59d4c19eaf43f03d1938ef330cd38135d13e"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0036_seed996_comparisionunettileexpanded_prompts_v5",
+      "public_id": "04e5a80bbb91688f",
+      "shader_sha256": "1fee708f74315507481d519ae94aa4531eafae3f98a876c233015b6877e1b5f2",
+      "source_pair_sha256": "2ca77b96ef7da6c9d78d12809502447469041e9be67a6fcd2bf9c9a0a543a715",
+      "source_render_sha256": "5c239a8185992ee8e8a8019851ed821835efa200e39d0311d94bc48eea8e731a",
+      "source_reference_sha256": "c7fde48b05abf9485c1d1b2968ae15b63cc0f4741c82fdf5ce7be5d751c1e4b2",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/04e5a80bbb91688f/poster.webp": "6a4e4a51f4453a8ae1364c450245af907f4b0e1f449d7e44e5b6c0db26cca673",
+        "assets/video-gallery/0884b65060e52f89/graph.svg": "daa0216dcfc09e60bc011b7c93650a7e2774b10916ee908e7c1fa74ac864870a",
+        "assets/video-gallery/0884b65060e52f89/material.blend": "4cb65839c72f34ec71ecdf2607ce9d14cab011c44fb4d02cbc7c79fd8f44c659",
+        "assets/comparison-gallery/04e5a80bbb91688f/comparison.mp4": "e486965d3f7708c4434e23655e5dd454f1a60cc34f91809eaee03f5e19a4a406"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0036_seed99_comparisionlora",
+      "public_id": "6f7c2c8c8f1bfae2",
+      "shader_sha256": "afa2746f9b04d2d3a3e40c7daab662eb2fe622f63b40bde3182fe2acf5091371",
+      "source_pair_sha256": "a1ecf78dc61275363a55579784cdf0048b3bb3c35cb91adf8a272167175c22d6",
+      "source_render_sha256": "30205648a1a2ce4ce1deff7812c58b316e4857c78b5f90d487715c718f213ae1",
+      "source_reference_sha256": "b9dc5fec87fa5ab78d26e7b543d1b4d51cad690c8ec693907757aedf874c1b91",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/6f7c2c8c8f1bfae2/poster.webp": "377b8ce21af142f517dbd0171f17579051372e7c1f14cc5fed54cc73416441dd",
+        "assets/video-gallery/dbeafaabb6bdac8f/graph.svg": "49ebb054a263daa569754935cf2d165993060f3ae3b6b9e78972d71f7f9c07af",
+        "assets/video-gallery/dbeafaabb6bdac8f/material.blend": "c400b084990d989f1075b93ea49ece0b135ae5ea6f13c6268ea6880fa40f953d",
+        "assets/comparison-gallery/6f7c2c8c8f1bfae2/comparison.mp4": "0c90e2cb7469f28fed697e2ea0944335fda222cfabe8d9d0ffc711ccb53cc107"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0046_seed324_lora_9000iter_res1024_cfg5_2",
+      "public_id": "c62bf50da28b2601",
+      "shader_sha256": "07359da61324ddde692a649d0037ecb67cf28fd9b77419f0626698f300955e5f",
+      "source_pair_sha256": "891f0c620f70db53d92e9637d45d4070f8777a97c2fe4efd0f475fd4cf64f7e1",
+      "source_render_sha256": "3372294f4afa4f96a53ba58e6c5ab37ce4b892b1a1789db3a21c6cccd695b605",
+      "source_reference_sha256": "a2f0148ac8ff3a524394734cb8eb90aaf80a6fac9b5f192dc2de8490f9e57d02",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/c62bf50da28b2601/poster.webp": "928b0cf39be9ecc94cae7cd35e6c43b138db028d3279dfbdee485561b2d95bce",
+        "assets/video-gallery/1a171b7c8057fb23/graph.svg": "4a1668192bda6a9ce38c98965c15b66751b24d40b1ecbb93eda4f5cdd3ce0c74",
+        "assets/video-gallery/1a171b7c8057fb23/material.blend": "c9d48a09d8a13e0574712e8bd83e9486c6887984c402d8de3f7b1aed1c675f13",
+        "assets/comparison-gallery/c62bf50da28b2601/comparison.mp4": "3df1d6f5c1c5241117e5898ea50b67ee9d565ffe94628bad6560f8061a366298"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0047_seed324_lora_9000iter_res1024_cfg5_3",
+      "public_id": "3ba321c7e210a40f",
+      "shader_sha256": "a33d75208425eb154f79a186c2b4d4f1210b2da328ee441254379132a6e9eb1c",
+      "source_pair_sha256": "1adef6acd87f4c5181421c5d6cc98cdebe7dca1e9f6804d2c7bf700f14235b3f",
+      "source_render_sha256": "fcede50089d4f6f0af660915bbafa5594e56d7b3fbdc13d19640639b26b45b4d",
+      "source_reference_sha256": "f3effa868338299230efe164c59aaa24326d196e918a154ec3034dfa821efe58",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/3ba321c7e210a40f/poster.webp": "ca233b1ade81e8778dd74375f3a9320bb6a1449c3558e0bb8b80d426ad29aefe",
+        "assets/video-gallery/f7af54ca64c94b48/graph.svg": "780bfd7454d14961965b00e18e980a45b2fabf2f4125bb4d2ed4fd3b2a826f96",
+        "assets/video-gallery/f7af54ca64c94b48/material.blend": "fdc56d3083df69df2f47d75d26b67c1ac99468c56ba84e4c55007cd04266a432",
+        "assets/comparison-gallery/3ba321c7e210a40f/comparison.mp4": "34e38f6b07ec75fc77d88e894e6fe605ab1cf46b8adcd14484d7080eb32c1638"
+      }
+    },
+    {
+      "source_id": "videoneumat/t2v_0048_seed324_lora_9000iter_res1024_cfg5_3",
+      "public_id": "a60b4d220acc2f3d",
+      "shader_sha256": "3772d1fcf4a31ca4141bb3ec8231a221c5d77658097b22b640cb734c4955bbf6",
+      "source_pair_sha256": "8483da8afb9e5e22b40255b77592949f81167aa1dbe3eb35044127817f6bff9d",
+      "source_render_sha256": "3769b29376f504d344e864b2d54c5b61de17c3f675e713b05d50c812b22a9fc6",
+      "source_reference_sha256": "eab1d54d46370d1f01b4af75739e0adface65f5c04eb383dab38796abf5f2f0a",
+      "reused_material_assets": true,
+      "assets": {
+        "assets/comparison-gallery/a60b4d220acc2f3d/poster.webp": "d780fe36e04f851c1289e1a603ce9389b3058a2c718114fa0333a4de8e1fc22c",
+        "assets/video-gallery/3f1c3d4417ec71c2/graph.svg": "a9b0f943ea519a6a30f2f01fbdb9fdad2fdee0e30e0002bf4ca50e425684ab5e",
+        "assets/video-gallery/3f1c3d4417ec71c2/material.blend": "6c5cdc7e3f1c998d29e66dc867af74f591e0a671b99ef774834fc9fdd526350b",
+        "assets/comparison-gallery/a60b4d220acc2f3d/comparison.mp4": "c60c10a41953b95dc188c874d3c6485fd56e792a728578571f213228df82376c"
+      }
+    }
+  ],
+  "input_encoding": "WebP quality 90, original 512 square, metadata omitted",
+  "poster_encoding": "WebP quality 85, 1024x512, metadata omitted"
+}

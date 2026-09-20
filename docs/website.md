@@ -1,0 +1,289 @@
+# Website contract
+
+## Purpose and content
+
+An English-language, anonymous **results showcase** for MatDuet. Do not add a
+method section, architecture, pipeline diagrams, optimization explanations, or
+benchmark claims to the public page. Retain the official paper title and the
+anonymous author line. Omit Paper and Code controls until reviewed public releases
+exist; do not display placeholder buttons or "Coming soon" labels.
+
+## Interactive scene
+
+The clean 2000 x 900 scene image is extracted directly from the supplied
+`nordic-material-teaser-v26.pptx` media, without its paper annotations. Eighteen
+procedural material regions connect the scene to a flat render and shader graph.
+
+The v26 update replaces the scene image and trims the terrazzo hotspot at the
+revised left edge of the table. Scene dimensions and slide placement match v24,
+and all eight embedded material preview images are byte-identical. The scene and
+material data URLs include version queries so returning visitors fetch the update.
+The unchanged material previews retain their v24 asset versions.
+
+- `site/materials.js` is the scene data: stable ID, display name, local image
+  paths, marker anchor, polygon regions, and stacking layer.
+- Coordinates are expressed in the original 2000 x 900 scene coordinate system.
+  SVG scaling and percentage-based markers keep hotspots aligned on resize.
+- Larger background surfaces use lower layers; foreground objects override them.
+- Hovering a region or material label selects it on a mouse or pen device.
+- Tapping a region or label selects it on a touch device.
+- Native label buttons provide keyboard access; focus selects the material.
+- A selected material persists when the pointer leaves the scene, allowing its
+  previews to be inspected. Links open full-resolution images in a new tab.
+- Preview pairs load together. A selection counter prevents delayed image loads
+  from overwriting a newer selection. Image failure leaves the prior pair visible
+  and identifies the unavailable selection in the scene caption.
+- Without JavaScript, the initial Ivy leaves pair remains visible.
+
+The regions are manually traced approximations, not a pixel-level segmentation.
+Unassigned secondary surfaces (plain wall, chair frame, lamp shade, fire, fittings)
+do not receive invented material results.
+
+## Asset provenance
+
+The four annotated PPT materials (Ivy leaves, Wool knit, Terrazzo, Metal chainmail)
+use their original embedded flat renders and node graph images. The remaining
+fourteen use planar previews from the existing teaser material library and SVG
+node graphs exported from those exact shader programs with the repository's
+`tools/export_shader_graph.py` and `tools/arrange_nodes.py` under Blender 5.2.1.
+No graph content is synthesized or approximated from the appearance image.
+
+`docs/material-sources.json` records material IDs and program paths relative to
+the original kit library. It contains no absolute paths. Additional scene
+assignments are based on visual correspondence to the supplied scene; an exact
+assembled scene source was not available. In particular, black tufted leather
+(#09) matches the ottoman, rosette ceramic (#18) matches the cabinet inset, and
+green glazed ornament (#06) matches the lamp base. Black marble (#16) on the dark
+fruit tray is the least certain visual match and should be confirmed if the
+original scene source becomes available. Do not fall back to the old concept
+kit's unmodified scene list, which differs from the final PPT scene.
+
+## Selected video gallery
+
+The video gallery directly follows the interactive scene and replaces the old
+Fig. 4 composite. Do not restore `assets/materials.jpg` or the static figure section.
+It inherits the site's cream background, forest-green controls, rust accent,
+system body font, serif headings, and understated borders.
+
+- Publish only **Keep** entries from the author's exported review decisions. Both
+  Exclude and Undecided entries are omitted. The selected shader hash must match
+  the review manifest; never substitute a newer best trial during publication.
+- `docs/video-gallery-release.json` is the private release receipt. It binds the
+  source manifest, selection file, shader hashes, source videos, and all public
+  asset checksums. Review notes, case IDs, decisions, source paths, and provenance
+  are excluded from the public manifest.
+- Dataset controls are All datasets, VideoNeuMat, MatSynth I2V, MatSynth Oracle,
+  Blender, Substance, and Real. Do not display example totals, dataset sizes,
+  numbered suffixes on dataset labels, or remaining-result counts. The scene's
+  numeric selection counter is also omitted.
+- Each row pairs an input image or complete text prompt with its motion render,
+  exact shader graph, and downloadable animated `.blend` scene. Editing examples
+  retain their edit descriptions. On narrow screens, the graph spans the row below
+  the input and video; square images have no added vertical padding.
+- Start with VideoNeuMat. Dataset filters, text search, and a count-free Show more
+  button keep the gallery navigable. Append rows in batches and lazy-load images.
+  Visible videos automatically play inline, muted, and looping, without native
+  controls, progress bars, or separate Play/Pause buttons. Multiple visible rows
+  may play together. Assign video sources only as they enter the viewport; pause
+  offscreen videos, replaced rows, hidden tabs, and videos behind a graph dialog.
+  Resume visible videos when returning to the tab or closing the dialog. Clicking
+  a video or pressing Space/Enter toggles playback without adding visible controls;
+  an intentional pause persists while that row remains mounted. A browser-blocked
+  autoplay leaves the poster visible and can be retried by tapping the video.
+- Shader graphs open in an accessible native dialog with a zoom slider, an original
+  SVG link, a Close button, and Escape support. Downloads and graphs share the
+  selected video's shader version.
+- Public pages contain no reviewer controls, localStorage choices, import/export
+  buttons, review notes, internal source badges, or graph/node counts.
+
+### Importing a reviewed selection
+
+The website itself requires no build. Refresh its checked-in assets with Python,
+Pillow, FFmpeg/FFprobe, and Zstandard installed:
+
+```sh
+python3 scripts/import_video_gallery.py --review-dir /path/to/review/gallery \
+  --choices /path/to/matduet-video-gallery-decisions.json
+python3 scripts/validate_video_gallery.py
+```
+
+The importer requires a complete, unique-ID decision export with the exact manifest
+and shader hashes. It copies only selected assets, checks original hashes, encodes 512-square WebP
+inputs at quality 90 and 512-square WebP posters at quality 85 without metadata, and produces
+H.264 CRF 24 videos at 512 × 512, retaining the original 81 frames and
+30 fps. Lanczos scaling changes only delivery resolution. Faststart, deferred video sources, and `preload="none"` support viewport-triggered
+autoplay. This delivery
+encoding does not rerender or modify shaders, lighting, or motion.
+
+To compact an existing release without reimporting other assets, run
+`python3 scripts/reencode_gallery_videos.py --review-dir /path/to/review/gallery`.
+It verifies the existing receipt and every original source video, encodes to a
+staging directory, checks all output frames, and updates only the videos and
+their delivery hashes once the entire batch passes. The approved selection,
+shader bindings, input images, posters, graphs, and Blender files are preserved.
+Video links include a delivery-version query so returning visitors fetch the
+compact files rather than a cached earlier encode.
+
+Blender downloads retain the executable graph and animated scene. The importer
+clears saved local file-browser directory strings in place, preserving binary
+field lengths, and recompresses the file. The original exports have no external
+image dependencies. Validate sanitized downloads in Blender before release:
+
+```sh
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 \
+  --python scripts/verify_gallery_blends.py
+```
+
+Keep the deployed `site/` below a conservative 1,000,000,000-byte budget, within
+[GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). The
+release validator checks exact asset membership and checksums, public manifest
+fields, anonymous dataset names, missing files, and this size budget before Pages
+uploads. The favicon remains a website-specific paired-circle SVG.
+
+## Selected VideoNeuMat comparisons
+
+A second gallery sits at the bottom of the main page, after the dataset gallery
+and before the footer, at `#video-comparisons`. A navigation link jumps directly
+to it. Only Keep items from the author's complete paired-video selection are
+published. Search matches all selected titles and full prompts, including rows
+not yet mounted. Initially show six rows and append six with a count-free Show
+more button. No dataset totals, selection controls, notes, or source case IDs are
+displayed. Image-only cases with internal placeholder titles receive descriptive
+names based on their actual input photographs.
+
+Each row presents the input image or prompt and one synchronized, two-column
+video: generated VideoNeuMat footage on the left and the approved MatDuet render
+on the right. Attribute the generated clips to the official VideoNeuMat gallery.
+The author requested 512 by 512 pixels per half and H.264 CRF 24. Deliver 1024 by
+512 videos with all 81 frames at 30 fps, without temporal shifts or frame
+selection. Lanczos scaling is applied to the already synchronized reviewed pair;
+no material rendering, exposure adjustment, or shader replacement occurs.
+Posters are 1024 by 512 WebP images at quality 85. The full-resolution local review
+remains unchanged.
+
+The new videos use the same visible-only, muted, inline, looping autoplay policy
+and hidden controls as the material gallery. Clicking or using Space/Enter
+toggles playback; Enlarge opens full screen. The input panel has an expandable
+shader graph and `.blend` download. Graph inspection reuses the existing zoom
+dialog and pauses both galleries while open. Closing it resumes eligible videos.
+
+`docs/comparison-gallery-release.json` binds the selection, reviewed source
+manifest, shader and source-video hashes, and every delivered asset. The public
+manifest `site/comparison-gallery.json` contains only display data and relative
+asset links. Materials already present with identical shader, graph, and Blender
+hashes share their existing sanitized graph/download/input assets. Original input
+checksums are recorded before WebP conversion and must match when reusing an
+input; a delivery encode never changes which reference image is selected. The resized
+posters and remaining material assets live under
+`site/assets/comparison-gallery/`. This avoids duplicate downloads while keeping
+both independently selected galleries intact.
+
+```sh
+python3 scripts/import_comparison_gallery.py --review-dir /path/to/paired/review \
+  --choices /path/to/matduet-videoneumat-pair-decisions.json
+python3 scripts/validate_video_gallery.py
+python3 scripts/validate_comparison_gallery.py
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 \
+  --python scripts/verify_comparison_blends.py
+```
+
+The importer validates complete decision membership and all shader/reference/
+render/pair bindings before preparing selected assets. Every delivered video is
+fully decoded and checked for resolution, frame count, rate, and duration. Both
+release validators run in Pages CI. All videos and other public assets are served
+from this repository's single `site/` deployment. Comparison videos live alongside
+their posters under `site/assets/comparison-gallery/`; no separate media host or
+remote inventory is required. Validators verify every delivered file directly
+and enforce the one-billion-byte budget across the complete site.
+
+## Privacy and deployment
+
+- Keep the website repository private under the organization's GitHub Team plan.
+  The GitHub Pages website itself is publicly accessible.
+- Use `MatDuet Agent <matduet-agent@users.noreply.github.com>` as the repository-local
+  Git author and committer. Do not import the research repository's Git history.
+  GitHub operation actors are independent of Git commit metadata.
+- Deploy only `site/`. Documentation, research code, PPT source, and local
+  validation artifacts are not part of the public website.
+- Use GitHub Actions as the Pages build source and enable deployment with the
+  repository variable `PAGES_ENABLED=true`. Do not publish the repository root.
+- The deployment job needs `contents: read` to check out this private repository,
+  in addition to `pages: write` and `id-token: write` for Pages deployment.
+- No affiliations, personal links, analytics, third-party fonts or remote scripts.
+- Inspect visible text and metadata in new assets for identifying information.
+  Remaining PNG assets have text, EXIF, and timestamp chunks removed without
+  changing compressed pixel data; gallery WebP inputs and posters omit metadata.
+  Keep original embedded metadata out of history.
+- `noindex, nofollow` is a search-engine preference during anonymous review, not
+  access control. Remove it when the project should become discoverable.
+
+## Verification
+
+Check every material's asset paths, pointer selection, keyboard access, mobile
+selection, narrow layouts, and rapid selection changes. Inspect desktop and mobile
+screenshots, including the video gallery after it has lazy-loaded. Exercise dataset filters,
+search, Show more, video playback, graph zoom, and Blender downloads. Confirm the
+published artifact excludes all files outside `site/`.
+
+
+### Release verification — 2026-09-20
+
+The author selection is bound by the manifest and export hashes in the private
+release receipt. Exact Keep membership and all shader versions were independently
+checked against that export. Every material-gallery video decodes to 81 frames at
+512 × 512 and 30 fps; all sanitized Blender files reopen with matching source
+hashes, intact timelines, and no external dependencies or embedded scripts.
+
+Browser checks cover the default desktop viewport and a narrow mobile viewport,
+with no horizontal overflow and aligned square input/render panels. Dataset
+filters, prompt search, Show more, native video playback, graph zoom/close, and an
+actual `.blend` download were exercised. Public controls omit counts and review
+metadata. The old Fig. 4 image is absent from both the DOM and deployed files.
+
+
+### Compact videos and paired comparison release — 2026-09-20
+
+All 236 existing videos were reencoded directly from the source videos bound by
+the original release receipt, with 512 × 512 delivery and H.264 CRF 24. The
+source-selection receipt, shader versions, original source hashes, and every
+non-video asset were independently compared with the preceding release and are
+unchanged. All outputs decode to 81 frames at 30 fps and 2.7 seconds. Video bytes
+fell from 723,494,066 to 130,312,952.
+
+The paired selection includes exactly the author's 95 Keep decisions; Exclude
+and Undecided entries are omitted. All shader, reference, render, and pair hashes
+match the exported choices. The 1024 × 512, CRF 24 videos total 125,057,516 bytes;
+the complete single-site deployment is approximately 455 MB. All 95 comparison
+Blender downloads reopened with the bound shader hashes and portable timelines.
+
+Comparison browser verification covers six initial rows, Show more appending six,
+searching for an initially unmounted example, no-match and cleared searches,
+inline autoplay/looping without controls, keyboard pause/resume, full screen,
+and graph dialog pause/resume. Desktop and 390-pixel mobile layouts were inspected
+without horizontal overflow. Direct comparison anchors wait for both galleries
+to mount so the page lands at the requested section. Original-video delivery URLs
+are versioned to avoid reusing the former larger encode from a browser cache.
+
+
+### Compact input images and posters
+
+Input images are delivered as 512 × 512 WebP at quality 90 instead of PNG. The
+160 unique public input files shrink from 66,458,767 to 11,620,512 bytes. Original
+reference checksums remain in both private receipts. The 236 material-gallery
+posters use 512 × 512 WebP at quality 85, matching video resolution, reducing
+47,480,784 bytes to 10,630,538 bytes. The complete site is approximately 364 MB. Comparison
+posters already use 1024 × 512 WebP at quality 85 and are retained. Posters show
+while a deferred video loads or autoplay is unavailable; they are not extra
+animation frames. Manifest and poster URLs are versioned to refresh old caches.
+
+Run `scripts/compact_gallery_images.py --review-dir /path/to/review/gallery
+--paired-review-dir /path/to/paired/review` to update only these image assets from
+the bound originals. The script stages encodes, checks dimensions and metadata,
+then updates both manifests and their shared-asset receipts. Videos, shader
+versions, graphs, and Blender files are preserved. SVG graphs remain lossless
+vectors for zooming and inspection; the deployed server provides gzip transfer
+encoding, so their transfer size is substantially lower than raw repository size.
+
+Six input-image samples spanning all dataset groups had SSIM values from 0.9819
+to 0.9956 after WebP conversion; browser inspection confirmed loading and layout.
+The full-resolution reference files remain in the local review directories.

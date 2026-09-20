@@ -1,0 +1,129 @@
+[
+  {
+    "id": "ivy",
+    "kit_id": 25,
+    "program": "videoneumat/t2v_0046_seed324_full_10000iter_cfg5_2_1024/shader.py",
+    "pair_source": "nordic-material-teaser-v24.pptx: image2.png + image3.png",
+    "scene_assignment": "PPT annotation",
+    "program_note": "Program path records original kit provenance; the updated v24 preview and graph are taken directly from the supplied PPT."
+  },
+  {
+    "id": "wool",
+    "kit_id": 22,
+    "program": "videoneumat/t2v_0051_seed324_lora_9000iter_res1024_cfg5_3/shader.py",
+    "pair_source": "nordic-material-teaser-v24.pptx: image4.png + image5.png",
+    "scene_assignment": "PPT annotation"
+  },
+  {
+    "id": "terrazzo",
+    "kit_id": 8,
+    "program": "matsynth-oracle/acg_terrazzo_009/shader.py",
+    "pair_source": "nordic-material-teaser-v24.pptx: image6.png + image7.png",
+    "scene_assignment": "PPT annotation"
+  },
+  {
+    "id": "chainmail",
+    "kit_id": 15,
+    "program": "matsynth-oracle/acg_chainmail_004/shader.py",
+    "pair_source": "nordic-material-teaser-v24.pptx: image8.png + image9.png",
+    "scene_assignment": "PPT annotation"
+  },
+  {
+    "id": "woven-fabric",
+    "kit_id": 21,
+    "program": "videoneumat/t2v_0007_seed42_full_10000iter_cfg5_vcomplex_res1024/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "chevron",
+    "kit_id": 23,
+    "program": "videoneumat/t2v_0010_seed2070457309_lora_9000iter_res512_cfg5_original_prompt_1024inference/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "basket-weave",
+    "kit_id": 14,
+    "program": "videoneumat/t2v_0011_seed0_full_10000iter_cfg5_complex/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "plaster-relief",
+    "kit_id": 4,
+    "program": "videoneumat/t2v_0007_seed996_comparisionunettileexpanded_prompts_v5/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "layered-paper",
+    "kit_id": 27,
+    "program": "videoneumat/i2v_cartoon_style_orange_desert_topographic_seed5/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "oak-planks",
+    "kit_id": 20,
+    "program": "matsynth-oracle/acg_planks_003/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "rosette-tiles",
+    "kit_id": 18,
+    "program": "matsynth-oracle/st_ceramic_022/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "tufted-leather",
+    "kit_id": 9,
+    "program": "videoneumat/i2v_adobestock_1860915269/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "carved-tiles",
+    "kit_id": 24,
+    "program": "videoneumat/t2v_0001_seed377737925_comparision2lora5k/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "faceted-mineral",
+    "kit_id": 28,
+    "program": "videoneumat/t2v_0002_seed324_lora_9000iter_res1024_cfg5_1/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "green-glaze",
+    "kit_id": 6,
+    "program": "videoneumat/t2v_0007_seed0_v4/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "marble",
+    "kit_id": 16,
+    "program": "matsynth-oracle/st_marble_038/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "orange-peel",
+    "kit_id": 19,
+    "program": "videoneumat/i2v_adobestock_1521938694/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  },
+  {
+    "id": "parquet",
+    "kit_id": 17,
+    "program": "matsynth-oracle/acg_wood_floor_060/shader.py",
+    "pair_source": "Kit preview and graph exported from its shader program",
+    "scene_assignment": "Visual correspondence to scene; exact assembled scene source unavailable"
+  }
+]
