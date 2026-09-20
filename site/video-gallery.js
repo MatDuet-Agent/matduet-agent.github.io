@@ -8,7 +8,7 @@
   const status = document.querySelector('#video-gallery-status');
   const dialog = document.querySelector('#video-graph-dialog');
   let data;
-  let activeGroup = featured ? 'videoneumat' : '';
+  let activeGroup = '';
   const visibleVideos = new Set();
   const manuallyPaused = new WeakSet();
   const observer = new IntersectionObserver(entries => {
@@ -172,13 +172,13 @@
       for (const row of rows) section.append(rowCard(row));
       root.append(section);
     }
-    for (const button of filters.children) button.setAttribute('aria-pressed', String(button.dataset.group === activeGroup));
+    for (const button of filters?.children || []) button.setAttribute('aria-pressed', String(button.dataset.group === activeGroup));
     status.textContent = root.childElementCount ? '' : 'No materials match your search.';
   }
   async function load() {
     try {
       const urls = ['video-gallery.json?v=20260920-webp'];
-      if (featured) urls.push('gallery-highlights.json?v=20260920-pages');
+      if (featured) urls.push('gallery-highlights.json?v=20260920-ten');
       const responses = await Promise.all(urls.map(url => fetch(url)));
       if (responses.some(response => !response.ok)) throw new Error('Gallery unavailable');
       const [manifest, highlights] = await Promise.all(responses.map(response => response.json()));
@@ -187,7 +187,7 @@
         const byId = new Map(data.items.map(row => [row.id, row]));
         data.items = data.groups.flatMap(group => highlights.materials[group.id].map(id => byId.get(id)));
       }
-      const groups = featured ? data.groups : [{ id: '', label: 'All datasets' }, ...data.groups];
+      const groups = filters ? [{ id: '', label: 'All datasets' }, ...data.groups] : [];
       for (const group of groups) {
         const button = node('button', 'vg-dataset-button', group.label);
         button.type = 'button';
@@ -206,7 +206,7 @@
       status.replaceChildren(node('span', '', 'The gallery could not be loaded. '));
       const retry = node('button', 'vg-play', 'Try again');
       retry.type = 'button';
-      retry.addEventListener('click', () => { filters.replaceChildren(); status.textContent = 'Loading materials…'; load(); });
+      retry.addEventListener('click', () => { filters?.replaceChildren(); status.textContent = 'Loading materials…'; load(); });
       status.append(retry);
     }
   }

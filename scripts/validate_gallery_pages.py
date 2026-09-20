@@ -38,8 +38,9 @@ def main():
     assert set(highlights['materials']) == {group['id'] for group in materials['groups']}
     rows = {row['id']: row for row in materials['items']}
     for group, identifiers in highlights['materials'].items():
-        assert len(identifiers) == len(set(identifiers)) == 2
+        assert len(identifiers) == len(set(identifiers)) and 1 <= len(identifiers) <= 2
         assert all(identifier in rows and rows[identifier]['group'] == group for identifier in identifiers)
+    assert sum(len(ids) for ids in highlights['materials'].values()) == 10
     assert len(highlights['comparisons']) == len(set(highlights['comparisons'])) == 5
     assert set(highlights['comparisons']) <= {row['id'] for row in comparisons['items']}
 
@@ -49,6 +50,7 @@ def main():
     assert home.by_id('comparison-rows')['data-mode'] == 'featured'
     assert 'data-mode' not in gallery.by_id('video-gallery-rows')
     assert 'data-mode' not in comparison.by_id('comparison-rows')
+    assert all(attrs.get('id') != 'video-datasets' for _, attrs in home.elements)
     gallery.by_id('video-datasets')
     gallery.by_id('video-search')
     comparison.by_id('comparison-search')

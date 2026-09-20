@@ -21,7 +21,7 @@ the video gallery require JavaScript.
 
 - `site/index.html`: project title, interactive scene, and curated gallery previews.
 - `site/gallery/index.html` and `site/comparisons/index.html`: complete searchable galleries.
-- `site/gallery-highlights.json`: two selected public material IDs per dataset and five comparison IDs for the homepage.
+- `site/gallery-highlights.json`: ten selected public material IDs grouped by dataset and five comparison IDs for the homepage.
 - `site/gallery-dialog.js`: shared shader graph dialog on all three pages.
 - `site/styles.css`: desktop and mobile layout, colors, typography.
 - `site/materials.js`: eighteen material image pairs and scene hotspot coordinates.
@@ -74,8 +74,8 @@ with eighteen procedural materials, paired flat-render and shader-graph previews
 and a selected video gallery grouped by dataset, followed by synchronized
 VideoNeuMat comparisons. All gallery videos use H.264 CRF 24 and retain the original 81 frames at 30 fps.
 Material renders are 512 × 512; comparisons are 1024 × 512, with 512 pixels per square half. Search covers the entire
-selection on the standalone pages. The homepage shows two examples per dataset
-and five paired comparisons, with large links to `/gallery/` and `/comparisons/`.
+selection on the standalone pages. The homepage directly shows ten examples under dataset headings without tabs,
+followed by five paired comparisons, with large links to `/gallery/` and `/comparisons/`.
 Both full pages mount all selected rows immediately without pagination; the material
 page retains the dataset tabs and defaults to All datasets. Video sources and
 posters load only when visible. Each material gallery row shows an input, motion

@@ -80,15 +80,16 @@ system body font, serif headings, and understated borders.
   exact shader graph, and downloadable animated `.blend` scene. Editing examples
   retain their edit descriptions. On narrow screens, the graph spans the row below
   the input and video; square images have no added vertical padding.
-- The homepage starts with VideoNeuMat and displays two representative Keep
-  examples per dataset through the six dataset tabs. It has no All datasets tab
-  or search field, keeping the preview short. A prominent **View full gallery**
+- The homepage directly displays ten representative Keep examples, grouped under
+  all six dataset headings, without dataset tabs or a search field. VideoNeuMat,
+  MatSynth I2V, MatSynth Oracle, and Blender each have two examples; Substance and
+  Real each have one. A prominent **View full gallery**
   link opens `/gallery/`, which defaults to All datasets and mounts every selected
   row immediately. The full page retains all seven dataset controls and text
   search, with no pagination or Show more button. Filtering displays every match
   in the selected dataset; All datasets searches the entire selected collection.
-- `site/gallery-highlights.json` records exactly two existing public material IDs
-  for each group and five existing comparison IDs, in display order. These are
+- `site/gallery-highlights.json` records ten existing public material IDs, with
+  one or two in each group, and five existing comparison IDs, in display order. These are
   presentation subsets of the approved selections, not a new shader release.
   Full manifests and all shader/version bindings remain unchanged. The page
   validator rejects unknown IDs, duplicate IDs, or incorrect group membership.
@@ -242,7 +243,8 @@ Check every material's asset paths, pointer selection, keyboard access, mobile
 selection, narrow layouts, and rapid selection changes. Inspect desktop and mobile
 screenshots, including the video gallery after it has lazy-loaded. Exercise dataset filters,
 search, full-gallery navigation, video playback, graph zoom, and Blender downloads.
-Verify two homepage materials for each dataset and five homepage comparisons;
+Verify ten homepage materials grouped under six dataset headings with no tabs,
+and five homepage comparisons;
 verify complete selected membership on both full pages with no Show more button. Confirm the
 published artifact excludes all files outside `site/`.
 
@@ -312,15 +314,15 @@ The full-resolution reference files remain in the local review directories.
 
 ### Curated homepage and complete gallery pages — 2026-09-20
 
-The homepage highlights twelve existing material results (two behind each dataset
-button) and five existing paired comparisons. Selection emphasizes varied surface
+The homepage directly displays ten existing material results under six dataset
+headings, without dataset tabs, and five existing paired comparisons. Selection emphasizes varied surface
 structure and appearance among author-kept results. `gallery-highlights.json`
 contains only stable public IDs; all original selections and asset hashes remain
 unchanged. The full material page opens with every selected material available
 and retains dataset filtering and search. The full comparison page likewise shows
 all selected pairs. Neither full page requires repeated load-more clicks.
 
-Browser verification checks homepage dataset caps, both full-page links, complete
+Browser verification checks homepage grouping and preview membership, both full-page links, complete
 row membership, dataset filtering, search including later results, empty and
 cleared searches, independent graph dialogs, pause/resume, and narrow layouts.
 Video/poster sources remain deferred even when all rows are mounted. The page
