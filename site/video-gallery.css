@@ -30,13 +30,15 @@
 video.vg-media { cursor:pointer; }
 video.vg-media:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 .vg-play { padding:5px 10px; border:1px solid var(--line); border-radius:4px; background:transparent; color:var(--green); font-size:11px; cursor:pointer; }
-.vg-play:hover,.vg-download:hover,.vg-more:hover { border-color:var(--green); color:var(--green); }
+.vg-play:hover,.vg-download:hover { border-color:var(--green); color:var(--green); }
 .vg-graph-link { position:relative; display:block; border-radius:4px; overflow:hidden; background:#1d1d1d; }
 .vg-graph-link .vg-media { background:#1d1d1d; }
 .vg-graph-hint { position:absolute; bottom:9px; right:9px; padding:5px 8px; border-radius:3px; font-size:10px; background:var(--paper); color:var(--ink); }
 .vg-graph-footer { display:flex; justify-content:flex-end; margin-top:9px; }
 .vg-download { display:inline-flex; padding:7px 11px; border:1px solid var(--line); border-radius:4px; font-size:11px; line-height:1.4; }
-.vg-more { display:block; margin:22px auto 36px; padding:10px 23px; color:var(--ink); background:transparent; border:1px solid var(--line); border-radius:4px; font-size:12px; cursor:pointer; }
+.vg-more { display:block; width:min(100%,360px); min-height:60px; margin:32px auto 44px; padding:16px 28px; color:#fff; background:var(--green); border:2px solid var(--green); border-radius:7px; font-size:18px; font-weight:700; line-height:1.25; cursor:pointer; }
+.vg-more:hover { background:var(--ink); border-color:var(--ink); }
+.vg-more:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
 .vg-dialog { width:min(96vw,1500px); height:90vh; max-width:none; max-height:none; padding:0; border:1px solid var(--line); border-radius:8px; background:#1d1d1d; }
 .vg-dialog::backdrop { background:#242c29b8; }
 .vg-dialog-head { height:64px; display:flex; align-items:center; gap:18px; padding:12px 20px; background:var(--paper); color:var(--ink); }

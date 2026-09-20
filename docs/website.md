@@ -81,7 +81,10 @@ system body font, serif headings, and understated borders.
   retain their edit descriptions. On narrow screens, the graph spans the row below
   the input and video; square images have no added vertical padding.
 - Start with VideoNeuMat. Dataset filters, text search, and a count-free Show more
-  button keep the gallery navigable. Append rows in batches and lazy-load images.
+  button keep the gallery navigable. Both galleries use a large, bold Show more
+  button with a solid forest-green background, white text, generous spacing, and
+  a visible keyboard-focus outline so the continuation is easy to notice while
+  scrolling. Append rows in batches and lazy-load images.
   Visible videos automatically play inline, muted, and looping, without native
   controls, progress bars, or separate Play/Pause buttons. Multiple visible rows
   may play together. Assign video sources only as they enter the viewport; pause
