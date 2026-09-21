@@ -17,11 +17,11 @@
     <link rel="stylesheet" href="styles.css">
     <script src="materials.js?v=26" defer></script>
     <script src="gallery.js?v=20260920" defer></script>
-    <link rel="stylesheet" href="video-gallery.css?v=20260920-pages">
+    <link rel="stylesheet" href="video-gallery.css?v=20260921-grid">
     <script src="gallery-dialog.js?v=20260920-pages" defer></script>
-    <script src="video-gallery.js?v=20260920-ten" defer></script>
-    <link rel="stylesheet" href="comparison-gallery.css?v=20260920-pages">
-    <script src="comparison-gallery.js?v=20260920-pages" defer></script>
+    <script src="video-gallery.js?v=20260921-grid" defer></script>
+    <link rel="stylesheet" href="comparison-gallery.css?v=20260921-grid">
+    <script src="comparison-gallery.js?v=20260921-grid" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -53,21 +53,22 @@
         </div>
         <noscript><p class="noscript-note">Enable JavaScript to explore the scene interactively. The selected material remains available below.</p></noscript>
       </section>
+      <nav class="gallery-navigation" aria-label="Browse results"><a href="#gallery">Procedural materials</a><a href="#video-comparisons">Video comparisons <span aria-hidden="true">↗</span></a></nav>
       <section class="gallery-section video-gallery" id="gallery" aria-labelledby="gallery-title">
-        <div class="section-heading"><div><p class="eyebrow">Selected results</p><h2 id="gallery-title">Material video gallery.</h2></div><p>Explore inputs, motion renders, and shader graphs.</p></div>
+        <div class="section-heading"><div><p class="eyebrow">Selected results</p><h2 id="gallery-title">Procedural materials.</h2></div><p>Explore inputs, motion renders, and shader graphs.</p></div>
+        <div class="vg-toolbar"><label class="vg-search"><span class="vg-sr-only">Search materials and prompts</span><input id="video-search" type="search" placeholder="Search materials and prompts" disabled></label></div>
         <p class="vg-status" id="video-gallery-status" role="status">Loading materials…</p>
-        <div id="video-gallery-rows" data-mode="featured"></div>
-        <a class="vg-more vg-full-link" href="gallery/">View full gallery <span aria-hidden="true">→</span></a>
+        <div id="video-gallery-rows" data-heading-level="3"></div>
         <noscript><style>.vg-toolbar,.vg-status{display:none}</style><p class="noscript-note">Enable JavaScript to browse the video gallery.</p></noscript>
       </section>
       <section class="gallery-section video-gallery comparison-gallery" id="video-comparisons" aria-labelledby="comparison-title">
         <div class="section-heading"><div><p class="eyebrow">VideoNeuMat comparisons</p><h2 id="comparison-title">From generated video to material.</h2></div><p>Generated video and MatDuet render, playing side by side.</p></div>
         <div class="cg-toolbar">
+          <label class="vg-search"><span class="vg-sr-only">Search video comparisons</span><input id="comparison-search" type="search" placeholder="Search materials and prompts" disabled></label>
           <p class="cg-source">Generated videos from <a href="https://bowenxueai.github.io/VideoNeuMat/supplementary_assets.html" target="_blank" rel="noopener">VideoNeuMat ↗</a></p>
         </div>
         <p class="vg-status" id="comparison-status" role="status">Loading comparisons…</p>
-        <div id="comparison-rows" data-mode="featured"></div>
-        <a class="vg-more vg-full-link" href="comparisons/">View all comparisons <span aria-hidden="true">→</span></a>
+        <div id="comparison-rows" data-heading-level="3"></div>
         <noscript><style>.cg-toolbar,#comparison-status{display:none}</style><p class="noscript-note">Enable JavaScript to browse the video comparisons.</p></noscript>
       </section>
     </main>

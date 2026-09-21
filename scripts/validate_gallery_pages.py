@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Validate homepage curation and links across the standalone gallery pages."""
+"""Validate complete-gallery page controls, heading levels, and local links."""
 from html.parser import HTMLParser
-import json
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
@@ -31,33 +30,28 @@ class Page(HTMLParser):
 
 
 def main():
-    materials = json.loads((SITE / 'video-gallery.json').read_text())
-    comparisons = json.loads((SITE / 'comparison-gallery.json').read_text())
-    highlights = json.loads((SITE / 'gallery-highlights.json').read_text())
-    assert set(highlights) == {'materials', 'comparisons'}
-    assert set(highlights['materials']) == {group['id'] for group in materials['groups']}
-    rows = {row['id']: row for row in materials['items']}
-    for group, identifiers in highlights['materials'].items():
-        assert len(identifiers) == len(set(identifiers)) and 1 <= len(identifiers) <= 2
-        assert all(identifier in rows and rows[identifier]['group'] == group for identifier in identifiers)
-    assert sum(len(ids) for ids in highlights['materials'].values()) == 10
-    assert len(highlights['comparisons']) == len(set(highlights['comparisons'])) == 5
-    assert set(highlights['comparisons']) <= {row['id'] for row in comparisons['items']}
-
     pages = [Page(path) for path in ('index.html', 'gallery/index.html', 'comparisons/index.html')]
     home, gallery, comparison = pages
-    assert home.by_id('video-gallery-rows')['data-mode'] == 'featured'
-    assert home.by_id('comparison-rows')['data-mode'] == 'featured'
-    assert 'data-mode' not in gallery.by_id('video-gallery-rows')
-    assert 'data-mode' not in comparison.by_id('comparison-rows')
+    assert home.by_id('video-gallery-rows')['data-heading-level'] == '3'
+    assert home.by_id('comparison-rows')['data-heading-level'] == '3'
     assert all(attrs.get('id') != 'video-datasets' for _, attrs in home.elements)
     gallery.by_id('video-datasets')
-    gallery.by_id('video-search')
-    comparison.by_id('comparison-search')
-    assert gallery.has_script('video-gallery.js')
-    assert comparison.has_script('comparison-gallery.js')
+    for page, root_id, search_id, script in (
+        (home, 'video-gallery-rows', 'video-search', 'video-gallery.js'),
+        (home, 'comparison-rows', 'comparison-search', 'comparison-gallery.js'),
+        (gallery, 'video-gallery-rows', 'video-search', 'video-gallery.js'),
+        (comparison, 'comparison-rows', 'comparison-search', 'comparison-gallery.js'),
+    ):
+        assert 'data-mode' not in page.by_id(root_id)
+        page.by_id(search_id)
+        assert page.has_script(script)
+    navigation = [attrs for tag, attrs in home.elements
+                  if tag == 'nav' and attrs.get('aria-label') == 'Browse results']
+    assert len(navigation) == 1
     links = {attrs.get('href') for tag, attrs in home.elements if tag == 'a'}
-    assert {'gallery/', 'comparisons/'} <= links
+    assert {'#gallery', '#video-comparisons'} <= links
+    assert not {'gallery/', 'comparisons/'} & links
+    assert all('vg-more' not in attrs.get('class', '').split() for _, attrs in home.elements)
 
     for page in pages:
         assert page.has_script('gallery-dialog.js')
@@ -78,7 +72,7 @@ def main():
                 if url.fragment and path.suffix == '.html':
                     target = Page(str(path.relative_to(SITE)))
                     target.by_id(url.fragment)
-    print('Validated homepage highlights, standalone gallery pages, and local links.')
+    print('Validated complete homepage galleries, standalone pages, and local links.')
 
 
 if __name__ == '__main__':

@@ -76,27 +76,33 @@ system body font, serif headings, and understated borders.
   Blender, Substance, and Real. Do not display example totals, dataset sizes,
   numbered suffixes on dataset labels, or remaining-result counts. The scene's
   numeric selection counter is also omitted.
-- Each row pairs an input image or complete text prompt with its motion render,
-  exact shader graph, and downloadable animated `.blend` scene. Editing examples
-  retain their edit descriptions. On narrow screens, the graph spans the row below
-  the input and video; square images have no added vertical padding.
-- The homepage directly displays ten representative Keep examples, grouped under
-  all six dataset headings, without dataset tabs or a search field. VideoNeuMat,
-  MatSynth I2V, MatSynth Oracle, and Blender each have two examples; Substance and
-  Real each have one. A prominent **View full gallery**
-  link opens `/gallery/`, which defaults to All datasets and mounts every selected
-  row immediately. The full page retains all seven dataset controls and text
-  search, with no pagination or Show more button. Filtering displays every match
-  in the selected dataset; All datasets searches the entire selected collection.
-- `site/gallery-highlights.json` records ten existing public material IDs, with
-  one or two in each group, and five existing comparison IDs, in display order. These are
-  presentation subsets of the approved selections, not a new shader release.
-  Full manifests and all shader/version bindings remain unchanged. The page
-  validator rejects unknown IDs, duplicate IDs, or incorrect group membership.
-- Both full-gallery links use large, bold forest-green buttons with white text,
-  generous spacing, and a visible keyboard-focus outline. Full pages share the
-  homepage's visual style and link back to the project and to each other. Nested
-  pages use a site-root base URL; fragment links explicitly name their own page.
+- The homepage mounts every approved material and comparison immediately, without
+  pagination, Show more, or a link required to reveal the remainder. Materials
+  appear under all six dataset headings without dataset tabs. Each section has
+  its own search field, covering its complete selected titles and prompts.
+- Desktop materials use four cards per row. Each card places the square render
+  first, followed by the title and compact input/prompt and shader graph panels.
+  Graphs remain visible and downloadable animated `.blend` scenes stay available.
+  Editing examples retain their edit descriptions. Long titles are visually
+  limited to three lines with the full title in a tooltip and accessible name;
+  complete prompts remain in keyboard-scrollable panels.
+- Desktop comparisons use three cards per row, with the synchronized wide video
+  above the title and input/prompt. A muted green card background and a strong
+  section divider distinguish comparisons from white material cards.
+- At viewport widths up to 1100 pixels, material cards use three columns and
+  comparisons use two. Materials drop to two columns at 850 pixels. Both use a
+  single column at 560 pixels and below. Videos retain their square/2:1 aspect
+  ratios; input images receive no added vertical padding.
+- A sticky results navigation links the two sections. Anchor navigation jumps
+  immediately rather than smoothly traversing the long page, so skipped videos
+  do not enter the viewport and start unnecessary downloads.
+- `/gallery/` and `/comparisons/` remain usable direct links with the same card
+  layouts and full collections. The material page retains all seven dataset
+  controls and defaults to All datasets. Both retain search and project links.
+  Nested pages use a site-root base URL; fragment links name their own page.
+- The former homepage subset is archived privately in
+  `docs/homepage-highlights-20260920.json`; runtime pages use only the complete
+  approved manifests. All selections and shader/version bindings remain unchanged.
 - Images remain lazy-loaded. Video sources and posters are assigned only when
   the video enters the viewport, so mounting all rows does not download all media.
   Visible videos automatically play inline, muted, and looping, without native
@@ -162,14 +168,13 @@ uploads. The favicon remains a website-specific paired-circle SVG.
 A second gallery sits at the bottom of the main page, after the dataset gallery
 and before the footer, at `#video-comparisons`. A navigation link jumps directly
 to it. Only Keep items from the author's complete paired-video selection are
-published. The homepage displays five curated comparisons with a prominent
-**View all comparisons** link. `/comparisons/` mounts the complete selected set
-immediately and searches all selected titles and full prompts, without pagination
-or Show more. No dataset totals, selection controls, notes, or source case IDs are
+published. Both the homepage and `/comparisons/` mount the complete selected
+set immediately and search all selected titles and full prompts, without
+pagination or Show more. No dataset totals, selection controls, notes, or source case IDs are
 displayed. Image-only cases with internal placeholder titles receive descriptive
 names based on their actual input photographs.
 
-Each row presents the input image or prompt and one synchronized, two-column
+Each card presents the input image or prompt and one synchronized, two-column
 video: generated VideoNeuMat footage on the left and the approved MatDuet render
 on the right. Attribute the generated clips to the official VideoNeuMat gallery.
 The author requested 512 by 512 pixels per half and H.264 CRF 24. Deliver 1024 by
@@ -243,9 +248,10 @@ Check every material's asset paths, pointer selection, keyboard access, mobile
 selection, narrow layouts, and rapid selection changes. Inspect desktop and mobile
 screenshots, including the video gallery after it has lazy-loaded. Exercise dataset filters,
 search, full-gallery navigation, video playback, graph zoom, and Blender downloads.
-Verify ten homepage materials grouped under six dataset headings with no tabs,
-and five homepage comparisons;
-verify complete selected membership on both full pages with no Show more button. Confirm the
+Verify complete selected membership on the homepage and standalone pages, six
+homepage dataset headings without tabs, and four/three desktop card columns.
+Check responsive column changes, search, immediate section jumps, and that
+unvisited videos/posters have no source URL. No page should require Show more. Confirm the
 published artifact excludes all files outside `site/`.
 
 
@@ -316,8 +322,9 @@ The full-resolution reference files remain in the local review directories.
 
 The homepage directly displays ten existing material results under six dataset
 headings, without dataset tabs, and five existing paired comparisons. Selection emphasizes varied surface
-structure and appearance among author-kept results. `gallery-highlights.json`
-contains only stable public IDs; all original selections and asset hashes remain
+structure and appearance among author-kept results. The former public
+`gallery-highlights.json` (now archived privately as
+`docs/homepage-highlights-20260920.json`) contains only stable public IDs; all original selections and asset hashes remain
 unchanged. The full material page opens with every selected material available
 and retains dataset filtering and search. The full comparison page likewise shows
 all selected pairs. Neither full page requires repeated load-more clicks.
@@ -328,3 +335,27 @@ cleared searches, independent graph dialogs, pause/resume, and narrow layouts.
 Video/poster sources remain deferred even when all rows are mounted. The page
 validator also checks all three documents for duplicate IDs, local asset and
 navigation links, fragment targets, and required standalone controls/scripts.
+
+
+### Complete homepage grids — 2026-09-21
+
+The homepage now includes all 236 approved materials and all 95 approved pairs.
+Desktop layouts use four material cards and three comparison cards per row,
+with responsive reductions to one column on narrow phones. Both homepage
+sections have independent search and share a sticky section navigation. Legacy
+standalone pages remain available with the same grids. All assets and selection
+receipts are unchanged; the old homepage subset is archived outside `site/`.
+
+Visible-only video/poster loading and offscreen pause remain in effect. Immediate
+section jumps prevent a long smooth scroll from loading skipped videos. The page
+validator checks required search fields, heading levels, links, and removal of
+featured-only modes. Release validators continue verifying exact selected assets.
+
+Browser verification confirms complete 236/95 homepage membership, four/three
+columns at the desktop viewport, three/two at 900 pixels, two/two at 800 pixels,
+and one/one at 390 pixels without horizontal overflow. Search finds later-dataset
+materials and comparison pairs. Both graph dialogs pause playback and preserve
+the selected download links. Standalone material tabs and comparison membership
+remain intact. A fresh comparison page loads only its first three visible videos;
+section jumps no longer load the materials skipped along the way. No browser
+console errors were reported.

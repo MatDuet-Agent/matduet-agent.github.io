@@ -2,7 +2,7 @@
   'use strict';
   const root = document.querySelector('#comparison-rows');
   if (!root) return;
-  const featured = root.dataset.mode === 'featured';
+  const headingLevel = root.dataset.headingLevel || '2';
   const search = document.querySelector('#comparison-search');
   const status = document.querySelector('#comparison-status');
   const dialog = document.querySelector('#video-graph-dialog');
@@ -58,12 +58,12 @@
   function rowCard(row) {
     const article = node('article', 'vg-row');
     article.id = 'comparison-' + row.id;
-    const head = node('div', 'vg-row-head'), title = node(featured ? 'h3' : 'h2', '', row.title);
+    const head = node('div', 'vg-row-head'), title = node('h' + headingLevel, '', row.title);
+    title.title = row.title;
     title.id = 'comparison-title-' + row.id;
     article.setAttribute('aria-labelledby', title.id);
     head.append(title);
-    article.append(head);
-    const panels = node('div', 'cg-panels'), input = node('div', 'cg-input');
+    const input = node('div', 'cg-input');
     input.append(node('p', 'vg-caption', row.input.kind === 'image' ? 'Input image' : 'Text prompt'));
     if (row.input.kind === 'image') {
       const anchor = link('', row.input.image), image = node('img', 'cg-input-image');
@@ -73,7 +73,13 @@
       image.decoding = 'async';
       anchor.append(image);
       input.append(anchor);
-    } else input.append(node('blockquote', 'cg-prompt', row.input.prompt));
+    } else {
+      const prompt = node('blockquote', 'cg-prompt', row.input.prompt);
+      prompt.tabIndex = 0;
+      prompt.setAttribute('role', 'region');
+      prompt.setAttribute('aria-label', 'Text prompt for ' + row.title);
+      input.append(prompt);
+    }
     const graph = node('details', 'cg-graph');
     graph.append(node('summary', '', 'Shader graph & .blend'));
     const graphLink = link('', row.graph, 'vg-graph-link');
@@ -128,8 +134,7 @@
     });
     footer.append(enlarge);
     comparison.append(labels, video, footer);
-    panels.append(input, comparison);
-    article.append(panels);
+    article.append(comparison, head, input);
     observer.observe(video);
     return article;
   }
@@ -145,16 +150,9 @@
   }
   async function load() {
     try {
-      const urls = ['comparison-gallery.json?v=20260920-webp'];
-      if (featured) urls.push('gallery-highlights.json?v=20260920-pages');
-      const responses = await Promise.all(urls.map(url => fetch(url)));
-      if (responses.some(response => !response.ok)) throw new Error('Comparison gallery unavailable');
-      const [manifest, highlights] = await Promise.all(responses.map(response => response.json()));
-      data = manifest;
-      if (featured) {
-        const byId = new Map(data.items.map(row => [row.id, row]));
-        data.items = highlights.comparisons.map(id => byId.get(id));
-      }
+      const response = await fetch('comparison-gallery.json?v=20260920-webp');
+      if (!response.ok) throw new Error('Comparison gallery unavailable');
+      data = await response.json();
       if (search) search.disabled = false;
       render();
       revealInitialAnchor();

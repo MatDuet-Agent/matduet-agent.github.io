@@ -2,7 +2,7 @@
   'use strict';
   const root = document.querySelector('#video-gallery-rows');
   if (!root) return;
-  const featured = root.dataset.mode === 'featured';
+  const headingLevel = Number(root.dataset.headingLevel || 2);
   const filters = document.querySelector('#video-datasets');
   const search = document.querySelector('#video-search');
   const status = document.querySelector('#video-gallery-status');
@@ -77,14 +77,14 @@
     const article = node('article', 'vg-row');
     article.id = 'material-' + row.id;
     const heading = node('div', 'vg-row-head');
-    const title = node(featured ? 'h4' : 'h3', '', row.title);
+    const title = node('h' + (headingLevel + 1), '', row.title);
+    title.title = row.title;
     title.id = 'title-' + row.id;
     article.setAttribute('aria-labelledby', title.id);
     heading.append(title);
     if (row.edit) heading.append(node('span', 'vg-edited', 'Material editing'));
-    article.append(heading);
     const panels = node('div', 'vg-panels');
-    const input = node('figure', 'vg-panel');
+    const input = node('figure', 'vg-panel vg-input-panel');
     input.append(node('figcaption', 'vg-caption', row.input.kind === 'image' ? 'Input image' : 'Text prompt'));
     if (row.input.kind === 'image') {
       const anchor = link('', row.input.image, 'vg-image-link');
@@ -96,12 +96,11 @@
       prompt.tabIndex = 0;
       prompt.setAttribute('role', 'region');
       prompt.setAttribute('aria-label', 'Text prompt for ' + row.title);
-      if (row.input.prompt.length > 220) prompt.classList.add('vg-prompt-long');
       prompt.append(node('blockquote', '', row.input.prompt));
       input.append(prompt);
     }
     if (row.edit) input.append(node('p', 'vg-edit-note', row.edit));
-    const rendered = node('figure', 'vg-panel');
+    const rendered = node('figure', 'vg-panel vg-render-panel');
     const videoUrl = row.video + '?v=512-crf24';
     const videoCaption = node('figcaption', 'vg-caption', 'MatDuet render');
     videoCaption.append(link('Open video ↗', videoUrl));
@@ -140,7 +139,7 @@
     caption.append(link('Open SVG ↗', row.graph));
     const graphLink = link('', row.graph, 'vg-graph-link');
     graphLink.setAttribute('aria-label', 'Inspect shader graph for ' + row.title);
-    graphLink.append(image(row.graph, 'Shader graph for ' + row.title), node('span', 'vg-graph-hint', 'Click to inspect ↗'));
+    graphLink.append(image(row.graph, 'Shader graph for ' + row.title), node('span', 'vg-graph-hint', 'Inspect ↗'));
     graphLink.addEventListener('click', event => { event.preventDefault(); openGraph(row); });
     const footer = node('div', 'vg-graph-footer');
     const download = link('↓ Download .blend', row.blend, 'vg-download');
@@ -149,8 +148,8 @@
     download.setAttribute('aria-label', 'Download Blender material: ' + row.title);
     footer.append(download);
     graph.append(caption, graphLink, footer);
-    panels.append(input, rendered, graph);
-    article.append(panels);
+    panels.append(input, graph);
+    article.append(rendered, heading, panels);
     return article;
   }
   function render() {
@@ -165,11 +164,13 @@
         (!query || [row.title, row.input.prompt || '', row.edit || ''].join(' ').toLowerCase().includes(query)));
       if (!rows.length) continue;
       const section = node('section', 'vg-dataset');
-      const title = node(featured ? 'h3' : 'h2', 'vg-dataset-title', group.label);
+      const title = node('h' + headingLevel, 'vg-dataset-title', group.label);
       title.id = 'dataset-' + group.id;
       section.setAttribute('aria-labelledby', title.id);
       section.append(title);
-      for (const row of rows) section.append(rowCard(row));
+      const cards = node('div', 'vg-cards');
+      for (const row of rows) cards.append(rowCard(row));
+      section.append(cards);
       root.append(section);
     }
     for (const button of filters?.children || []) button.setAttribute('aria-pressed', String(button.dataset.group === activeGroup));
@@ -177,16 +178,9 @@
   }
   async function load() {
     try {
-      const urls = ['video-gallery.json?v=20260920-webp'];
-      if (featured) urls.push('gallery-highlights.json?v=20260920-ten');
-      const responses = await Promise.all(urls.map(url => fetch(url)));
-      if (responses.some(response => !response.ok)) throw new Error('Gallery unavailable');
-      const [manifest, highlights] = await Promise.all(responses.map(response => response.json()));
-      data = manifest;
-      if (featured) {
-        const byId = new Map(data.items.map(row => [row.id, row]));
-        data.items = data.groups.flatMap(group => highlights.materials[group.id].map(id => byId.get(id)));
-      }
+      const response = await fetch('video-gallery.json?v=20260920-webp');
+      if (!response.ok) throw new Error('Gallery unavailable');
+      data = await response.json();
       const groups = filters ? [{ id: '', label: 'All datasets' }, ...data.groups] : [];
       for (const group of groups) {
         const button = node('button', 'vg-dataset-button', group.label);

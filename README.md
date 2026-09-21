@@ -19,20 +19,20 @@ the video gallery require JavaScript.
 
 ## Editing
 
-- `site/index.html`: project title, interactive scene, and curated gallery previews.
+- `site/index.html`: project title, interactive scene, and complete result galleries.
 - `site/gallery/index.html` and `site/comparisons/index.html`: complete searchable galleries.
-- `site/gallery-highlights.json`: ten selected public material IDs grouped by dataset and five comparison IDs for the homepage.
+- `docs/homepage-highlights-20260920.json`: archived former homepage subset; not used at runtime.
 - `site/gallery-dialog.js`: shared shader graph dialog on all three pages.
 - `site/styles.css`: desktop and mobile layout, colors, typography.
 - `site/materials.js`: eighteen material image pairs and scene hotspot coordinates.
 - `site/gallery.js`: hover, touch, keyboard selection, and image loading.
-- `site/video-gallery.js` and `site/video-gallery.css`: dataset rows, search, video playback, graph zoom, and responsive styling.
+- `site/video-gallery.js` and `site/video-gallery.css`: material cards, search, video playback, graph zoom, and responsive styling.
 - `site/video-gallery.json`: selected public material data without review metadata.
 - `site/comparison-gallery.js`, `.css`, and `.json`: selected VideoNeuMat generated-video / MatDuet comparisons at the bottom of the page, with a searchable complete page.
 - `site/assets/`: anonymous images, videos, shader graphs, Blender downloads, and favicon.
 - `scripts/import_video_gallery.py`: import a version-matched author selection.
 - `scripts/validate_video_gallery.py`: verify the public release before deployment.
-- `scripts/validate_gallery_pages.py`: validate curation membership and links across all pages.
+- `scripts/validate_gallery_pages.py`: validate complete-gallery controls and links across all pages.
 - `scripts/compact_gallery_images.py`: compact input images and posters while preserving both selections.
 - `scripts/reencode_gallery_videos.py`: reencode the existing selection from its checksum-bound originals without changing any other assets.
 - `docs/video-gallery-release.json`: private selection and asset checksum receipt.
@@ -74,12 +74,16 @@ with eighteen procedural materials, paired flat-render and shader-graph previews
 and a selected video gallery grouped by dataset, followed by synchronized
 VideoNeuMat comparisons. All gallery videos use H.264 CRF 24 and retain the original 81 frames at 30 fps.
 Material renders are 512 × 512; comparisons are 1024 × 512, with 512 pixels per square half. Search covers the entire
-selection on the standalone pages. The homepage directly shows ten examples under dataset headings without tabs,
-followed by five paired comparisons, with large links to `/gallery/` and `/comparisons/`.
-Both full pages mount all selected rows immediately without pagination; the material
-page retains the dataset tabs and defaults to All datasets. Video sources and
-posters load only when visible. Each material gallery row shows an input, motion
-render, shader graph, and Blender download; dataset totals are not shown. Hover, tap, or focus a material to select it. There is no
+selection on both the homepage and standalone pages. The homepage shows every
+approved example under dataset headings without tabs, in four-column material
+and three-column comparison grids on desktop. Each section has search, with
+sticky navigation between the two. Responsive layouts reduce to one column on
+phones. No Show more or full-gallery click is needed. `/gallery/` and
+`/comparisons/` remain valid direct links; the material page retains dataset tabs.
+Video sources and posters load only when visible, and offscreen videos pause.
+Each material card shows its render above an input/prompt, shader graph, and
+Blender download; dataset totals are not shown. Hover, tap, or focus a scene
+material to select it. There is no
 method or pipeline content. Paper and Code controls are omitted until reviewed
 public downloads are available. There are no author
 affiliations, personal links, analytics, external fonts, or third-party scripts.
