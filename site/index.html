@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Explore MatDuet's procedural materials in an interactive scene, with flat material renders and editable shader graphs.">
     <meta name="robots" content="noindex, nofollow">
-    <meta name="theme-color" content="#f8f7f4">
+    <meta name="theme-color" content="#fcfcfb">
     <meta property="og:type" content="website">
     <meta property="og:title" content="MatDuet — Procedural Material Gallery">
     <meta property="og:description" content="Explore the scene. Discover the materials.">
@@ -14,13 +14,13 @@
     <meta property="og:image:alt" content="An interior scene featuring MatDuet procedural materials.">
     <title>MatDuet — Procedural Material Gallery</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20260922-style">
     <script src="materials.js?v=26" defer></script>
     <script src="gallery.js?v=20260920" defer></script>
-    <link rel="stylesheet" href="video-gallery.css?v=20260921-grid">
+    <link rel="stylesheet" href="video-gallery.css?v=20260922-style">
     <script src="gallery-dialog.js?v=20260920-pages" defer></script>
     <script src="video-gallery.js?v=20260921-grid" defer></script>
-    <link rel="stylesheet" href="comparison-gallery.css?v=20260921-grid">
+    <link rel="stylesheet" href="comparison-gallery.css?v=20260922-style">
     <script src="comparison-gallery.js?v=20260921-grid" defer></script>
   </head>
   <body>
@@ -36,7 +36,7 @@
         <p class="authors">Anonymous Authors</p>
       </section>
       <section class="scene-section" id="scene" aria-labelledby="scene-title">
-        <div class="section-heading"><div><p class="eyebrow">Interactive showcase</p><h2 id="scene-title">A closer look at every surface.</h2></div><p class="interaction-hint"><span class="desktop-hint">Hover over a material to explore it.</span><span class="touch-hint">Tap a material to explore it.</span></p></div>
+        <div class="section-heading"><div><p class="eyebrow">Interactive showcase</p><h2 id="scene-title">Materials in context</h2></div><p class="interaction-hint"><span class="desktop-hint">Hover over a material to explore it.</span><span class="touch-hint">Tap a material to explore it.</span></p></div>
         <div class="scene-frame">
           <img class="scene-image" src="assets/scene.png?v=26" width="2000" height="900" fetchpriority="high" alt="A warm interior with an ivy wall, knitted textiles, decorative reliefs, a terrazzo table, and other procedural material surfaces.">
           <svg class="scene-regions" viewBox="0 0 2000 900" aria-hidden="true"></svg>
@@ -55,14 +55,14 @@
       </section>
       <nav class="gallery-navigation" aria-label="Browse results"><a href="#gallery">Procedural materials</a><a href="#video-comparisons">Video comparisons <span aria-hidden="true">↗</span></a></nav>
       <section class="gallery-section video-gallery" id="gallery" aria-labelledby="gallery-title">
-        <div class="section-heading"><div><p class="eyebrow">Selected results</p><h2 id="gallery-title">Procedural materials.</h2></div><p>Explore inputs, motion renders, and shader graphs.</p></div>
+        <div class="section-heading"><div><p class="eyebrow">Selected results</p><h2 id="gallery-title">Procedural materials</h2></div><p>Explore inputs, motion renders, and shader graphs.</p></div>
         <div class="vg-toolbar"><label class="vg-search"><span class="vg-sr-only">Search materials and prompts</span><input id="video-search" type="search" placeholder="Search materials and prompts" disabled></label></div>
         <p class="vg-status" id="video-gallery-status" role="status">Loading materials…</p>
         <div id="video-gallery-rows" data-heading-level="3"></div>
         <noscript><style>.vg-toolbar,.vg-status{display:none}</style><p class="noscript-note">Enable JavaScript to browse the video gallery.</p></noscript>
       </section>
       <section class="gallery-section video-gallery comparison-gallery" id="video-comparisons" aria-labelledby="comparison-title">
-        <div class="section-heading"><div><p class="eyebrow">VideoNeuMat comparisons</p><h2 id="comparison-title">From generated video to material.</h2></div><p>Generated video and MatDuet render, playing side by side.</p></div>
+        <div class="section-heading"><div><p class="eyebrow">VideoNeuMat comparisons</p><h2 id="comparison-title">Video-to-material comparisons</h2></div><p>Generated video and MatDuet render, playing side by side.</p></div>
         <div class="cg-toolbar">
           <label class="vg-search"><span class="vg-sr-only">Search video comparisons</span><input id="comparison-search" type="search" placeholder="Search materials and prompts" disabled></label>
           <p class="cg-source">Generated videos from <a href="https://bowenxueai.github.io/VideoNeuMat/supplementary_assets.html" target="_blank" rel="noopener">VideoNeuMat ↗</a></p>

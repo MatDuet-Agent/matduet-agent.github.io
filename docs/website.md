@@ -8,6 +8,30 @@ benchmark claims to the public page. Retain the official paper title and the
 anonymous author line. Omit Paper and Code controls until reviewed public releases
 exist; do not display placeholder buttons or "Coming soon" labels.
 
+## Visual presentation
+
+Use a restrained research-catalogue style across the homepage and both standalone
+galleries. The palette is near-white (`#fcfcfb`), charcoal text (`#24272b`), muted
+text (`#656b73`), and fine neutral rules (`#e0e2e5`). A single muted slate-blue
+accent (`#3d5f82`) identifies links, active controls, and keyboard focus. Material
+cards stay white; comparison cards use a pale neutral surface.
+
+Use the local system sans-serif stack throughout, including headings, prompts,
+and controls. The project name is solid charcoal at weight 600; section headings
+use weight 500. Eyebrows use sentence case with restrained letter spacing.
+Rectangular panels and controls have small 2–3-pixel corners; circular scene
+markers retain their shape. Do not introduce external fonts, decorative imagery,
+gradients, or prominent shadows.
+
+This presentation update preserves the existing layout: container widths,
+section order, font sizes, spacing, grid columns and breakpoints, card padding,
+media aspect ratios, scene coordinates, and preview dimensions remain unchanged.
+The section headings are "Materials in context", "Procedural materials", and
+"Video-to-material comparisons" without moving their sections or changing anchor
+IDs. Retain the complete approved collections and all scene selection, search,
+dataset filtering, playback, graph inspection, and download behavior. Keep the
+official paper title, anonymous author line, and privacy requirements unchanged.
+
 ## Interactive scene
 
 The clean 2000 x 900 scene image is extracted directly from the supplied
@@ -62,8 +86,8 @@ kit's unmodified scene list, which differs from the final PPT scene.
 
 The video gallery directly follows the interactive scene and replaces the old
 Fig. 4 composite. Do not restore `assets/materials.jpg` or the static figure section.
-It inherits the site's cream background, forest-green controls, rust accent,
-system body font, serif headings, and understated borders.
+It inherits the site's near-white background, slate-blue controls, system
+sans-serif typography, and fine neutral borders.
 
 - Publish only **Keep** entries from the author's exported review decisions. Both
   Exclude and Undecided entries are omitted. The selected shader hash must match
@@ -87,7 +111,7 @@ system body font, serif headings, and understated borders.
   limited to three lines with the full title in a tooltip and accessible name;
   complete prompts remain in keyboard-scrollable panels.
 - Desktop comparisons use three cards per row, with the synchronized wide video
-  above the title and input/prompt. A muted green card background and a strong
+  above the title and input/prompt. A pale neutral card background and a fine
   section divider distinguish comparisons from white material cards.
 - At viewport widths up to 1100 pixels, material cards use three columns and
   comparisons use two. Materials drop to two columns at 850 pixels. Both use a
@@ -243,6 +267,11 @@ and enforce the one-billion-byte budget across the complete site.
   access control. Remove it when the project should become discoverable.
 
 ## Verification
+
+For presentation changes, compare desktop and narrow screenshots with the prior
+layout. Check title wrapping, material-selector row count, small-text contrast,
+visible focus and selected states, unchanged media geometry, and matching
+typography across the homepage and standalone galleries.
 
 Check every material's asset paths, pointer selection, keyboard access, mobile
 selection, narrow layouts, and rapid selection changes. Inspect desktop and mobile

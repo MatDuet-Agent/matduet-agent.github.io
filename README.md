@@ -38,7 +38,7 @@ the video gallery require JavaScript.
 - `docs/video-gallery-release.json`: private selection and asset checksum receipt.
 - `scripts/import_comparison_gallery.py` and `scripts/validate_comparison_gallery.py`: import and validate the independently reviewed paired videos.
 - `docs/comparison-gallery-release.json`: private paired-video selection and checksum receipt.
-- `docs/website.md`: content and anonymity requirements.
+- `docs/website.md`: presentation, layout, content, and anonymity requirements.
 - `.github/workflows/pages.yml`: deployment of **only** the `site/` directory.
 
 ## Deployment
@@ -68,6 +68,14 @@ Strip identifying metadata from new images before committing them. The repositor
 history used for deployment contains sanitized assets only.
 
 ## Current scope
+
+The presentation uses a near-white background, charcoal text, a muted slate-blue
+accent, system sans-serif typography, fine rules, and small corners. The project
+name is a single color; section headings read "Materials in context", "Procedural
+materials", and "Video-to-material comparisons". Style updates preserve the
+existing section order, widths, spacing, font sizes, responsive grids, media
+geometry, and interactions. They introduce no external fonts or new assets.
+The exact palette and preservation requirements are recorded in `docs/website.md`.
 
 The website focuses on results: an anonymous title block, an interactive scene
 with eighteen procedural materials, paired flat-render and shader-graph previews,
