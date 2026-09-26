@@ -164,7 +164,7 @@
         (!query || [row.title, row.input.prompt || '', row.edit || ''].join(' ').toLowerCase().includes(query)));
       if (!rows.length) continue;
       const section = node('section', 'vg-dataset');
-      const title = node('h' + headingLevel, 'vg-dataset-title', group.label);
+      const title = node('h' + headingLevel, 'vg-dataset-title', group.label + ' Dataset');
       title.id = 'dataset-' + group.id;
       section.setAttribute('aria-labelledby', title.id);
       section.append(title);

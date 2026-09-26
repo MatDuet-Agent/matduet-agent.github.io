@@ -100,6 +100,10 @@ sans-serif typography, and fine neutral borders.
   Blender, Substance, and Real. Do not display example totals, dataset sizes,
   numbered suffixes on dataset labels, or remaining-result counts. The scene's
   numeric selection counter is also omitted.
+- Dataset section headings on the homepage and standalone gallery append
+  "Dataset" to each display name: VideoNeuMat Dataset, MatSynth I2V Dataset,
+  MatSynth Oracle Dataset, Blender Dataset, Substance Dataset, and Real Dataset.
+  Filter controls retain the shorter names listed above.
 - The homepage mounts every approved material and comparison immediately, without
   pagination, Show more, or a link required to reveal the remainder. Materials
   appear under all six dataset headings without dataset tabs. Each section has
@@ -200,7 +204,8 @@ names based on their actual input photographs.
 
 Each card presents the input image or prompt and one synchronized, two-column
 video: generated VideoNeuMat footage on the left and the approved MatDuet render
-on the right. Attribute the generated clips to the official VideoNeuMat gallery.
+on the right. The comparison toolbar contains only the search field, without a
+separate source-attribution line or external gallery link.
 The author requested 512 by 512 pixels per half and H.264 CRF 24. Deliver 1024 by
 512 videos with all 81 frames at 30 fps, without temporal shifts or frame
 selection. Lanczos scaling is applied to the already synchronized reviewed pair;
