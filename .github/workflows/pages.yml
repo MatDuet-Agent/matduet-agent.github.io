@@ -34,6 +34,7 @@ jobs:
           python3 scripts/validate_video_gallery.py
           python3 scripts/validate_comparison_gallery.py
           python3 scripts/validate_gallery_pages.py
+          python3 scripts/validate_collaborator_preview.py
       - name: Configure Pages
         uses: actions/configure-pages@v6.0.0
       - name: Upload public website files

@@ -43,6 +43,11 @@ the video gallery require JavaScript.
 
 ## Deployment
 
+The revised baseline comparison page is published only at an unlisted random
+URL for collaborator review. The existing homepage is preserved. See
+`docs/collaborator-preview.md` and the private receipt for the URL and update
+instructions. The long URL is not password authentication.
+
 The website repository is **private** and publishes a public website at
 <https://matduet-agent.github.io/> using the organization's GitHub Team plan.
 GitHub Pages uses the GitHub Actions workflow in `.github/workflows/pages.yml`.
