@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
 from validate_gallery_pages import Page
+from import_baseline_comparisons import VIDEO_ENCODING
 
 REPO = Path(__file__).resolve().parents[1]
 SITE = REPO / "site"
@@ -31,6 +32,7 @@ def main():
     assert any(tag == "meta" and attrs.get("name") == "robots" and "noindex" in attrs["content"] for tag, attrs in page.elements)
     assert any(tag == "meta" and attrs.get("name") == "referrer" and attrs.get("content") == "no-referrer" for tag, attrs in page.elements)
     data = json.loads((SITE / slug / "baseline-comparisons.json").read_text())
+    assert data["video_encoding"] == receipt["video_encoding"] == VIDEO_ENCODING
     assert len(data["items"]) == 27
     assert {row["id"] for row in data["items"]} == {row["id"] for row in receipt["items"]}
     assert not {"e1", "e2"} & {row["id"] for row in data["items"]}
@@ -38,6 +40,11 @@ def main():
     bindings = {row["id"]: row for row in receipt["items"]}
     for row in data["items"]:
         assert row["section"] in {"main", "appendix"}
+        binding = bindings[row["id"]]
+        assert binding["delivery_validation"] == {"decoded_frames": 81, "fps": 30, "duration_seconds": 2.7, "frame_timestamps_checked": 81}
+        assert len(binding["source_video_sha256"]) == 64
+        if binding["reference"]["kind"] == "generated_video":
+            assert binding["reference"]["source_fps"] == binding["reference"]["display_fps"] == 30
         for key in ("video", "poster"):
             relative = row[key].split("?")[0]
             assert relative.startswith(slug + "/assets/baseline-comparisons/")
@@ -46,7 +53,7 @@ def main():
             expected_media.add(SITE / relative)
     assert expected_media == set((SITE / slug / "assets/baseline-comparisons").iterdir())
     assert len(expected_media) == 54
-    print("Validated the unlisted page, 27 cases, 54 unchanged media assets, and preserved homepage.")
+    print("Validated the unlisted page, 27 cases at 30 fps / CRF 24, 54 bound media assets, and preserved homepage.")
 
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="comparison-gallery.css?v=20260922-style">
     <script src="preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/comparison-gallery.js?v=20260921-grid" defer></script>
     <link rel="stylesheet" href="preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.css?v=20261112-paper-only">
-    <script src="preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.js?v=20261112-paper-only" defer></script>
+    <script src="preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.js?v=20261112-30fps-crf24" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -80,7 +80,7 @@
           <summary>About the references and render settings</summary>
           <p>From left to right: Reference / GT, Material Apprentice, VLMaterial (MCMC), BlenderAlchemy, VIGA, and MatDuet. All rendered panels in a row follow the same motion.</p>
           <p>MatSynth and Blender include rendered GT. Substance GT is rendered from normal maps without calibrated height displacement. Real examples use a static input photo. VideoNeuMat examples use their original generated videos, which are observations rather than physical ground truth.</p>
-          <p>For VideoNeuMat, all 81 generated frames are matched by frame index to the method renders. The full sequence plays at 15 fps, half the original generated video's speed, without interpolation or a time shift.</p>
+          <p>For VideoNeuMat, all 81 generated frames are matched by frame index to the method renders. The full sequence plays at the original 30 fps, without interpolation or a time shift.</p>
           <p>Displacement and subdivision are enabled, while preserving each source shader's own displacement connection. Per-method display gains match the paper figures and stay fixed throughout each video; GT uses gain 1. These selected examples complement the quantitative results.</p>
         </details>
         <div class="bc-toolbar">

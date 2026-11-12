@@ -6,6 +6,23 @@
   "access": "Unlisted public link; no password authentication",
   "homepage_sha256": "554c1d98b40e3266d651068bc317f42ca269d9abb98f58126f1be3c503199b07",
   "source_manifest_sha256": "8dfb2f66e0b525c2eff484f8fdab6dfdc9a3664711410b395a7a52e2fde1e8e7",
+  "video_encoding": {
+    "codec": "h264",
+    "encoder": "libx264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "preset": "medium",
+    "crf": 24,
+    "fps": 30,
+    "frames": 81,
+    "dimensions": [
+      3128,
+      672
+    ],
+    "duration_seconds": 2.7,
+    "faststart": true,
+    "frame_policy": "All 81 source frames retained in order; no interpolation, duplication, or dropping."
+  },
   "excluded_tags": [
     "E1",
     "E2"
@@ -19,7 +36,14 @@
         "case_id": "blenderkit-colorfull_dot_ar_f41421ed-b29a-4e20-822f-2b42e8bf5ef7-blender",
         "section": "main"
       },
-      "video_sha256": "b2e36f26540d359e6446a8d8c78a9868aa5c8392cc1f91dc2804861a9fb9e0bc",
+      "source_video_sha256": "b2e36f26540d359e6446a8d8c78a9868aa5c8392cc1f91dc2804861a9fb9e0bc",
+      "video_sha256": "2ca1463bfa20e166b5e220d1b742a43e17787895c2bb5a2a65dbdf28769c84d4",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -56,7 +80,7 @@
         "plan_sha256": "2aa147d1c0bdbd33c00262db665a0ec1f80f5b66964414ecb59668572ed743ec"
       },
       "assets": {
-        "assets/baseline-comparisons/b1.mp4": "b2e36f26540d359e6446a8d8c78a9868aa5c8392cc1f91dc2804861a9fb9e0bc",
+        "assets/baseline-comparisons/b1.mp4": "2ca1463bfa20e166b5e220d1b742a43e17787895c2bb5a2a65dbdf28769c84d4",
         "assets/baseline-comparisons/b1.jpg": "ba36b51ee6a741d505eb35f0bdc44145a612cc7fc548762b3843f88df291458c"
       }
     },
@@ -68,7 +92,14 @@
         "case_id": "rusty_metal",
         "section": "main"
       },
-      "video_sha256": "a439f8969511eb9b8a0606904ed73c76aa4dd903abeb33797a0bdb1eaa7543e8",
+      "source_video_sha256": "a439f8969511eb9b8a0606904ed73c76aa4dd903abeb33797a0bdb1eaa7543e8",
+      "video_sha256": "6b39cb4ef07bcd7fe8cf16963f71c6ea0af0094198b47534924ac0a85513756f",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -105,7 +136,7 @@
         "plan_sha256": "2aa147d1c0bdbd33c00262db665a0ec1f80f5b66964414ecb59668572ed743ec"
       },
       "assets": {
-        "assets/baseline-comparisons/s3.mp4": "a439f8969511eb9b8a0606904ed73c76aa4dd903abeb33797a0bdb1eaa7543e8",
+        "assets/baseline-comparisons/s3.mp4": "6b39cb4ef07bcd7fe8cf16963f71c6ea0af0094198b47534924ac0a85513756f",
         "assets/baseline-comparisons/s3.jpg": "0b1d70f41ddb24483c3a8361224e9cd6b32e65bcba1f8f1ee6e8899a0c4e3182"
       }
     },
@@ -117,7 +148,14 @@
         "case_id": "match2020_fig01_c03",
         "section": "main"
       },
-      "video_sha256": "4ed417a70349be4b0c2b7eeb04fcdb1df7e33ed0bb64bb0d1cd299a88a3fec9e",
+      "source_video_sha256": "4ed417a70349be4b0c2b7eeb04fcdb1df7e33ed0bb64bb0d1cd299a88a3fec9e",
+      "video_sha256": "259250089e23e8346380c04410199a6203a3b94bf3116b5640d27fea3a227dc2",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -151,7 +189,7 @@
         "sha256": "8ce92eb42598f6b4cf60bea1e4ce787d4080c5b719db89941b47d9353be07ed3"
       },
       "assets": {
-        "assets/baseline-comparisons/r1.mp4": "4ed417a70349be4b0c2b7eeb04fcdb1df7e33ed0bb64bb0d1cd299a88a3fec9e",
+        "assets/baseline-comparisons/r1.mp4": "259250089e23e8346380c04410199a6203a3b94bf3116b5640d27fea3a227dc2",
         "assets/baseline-comparisons/r1.jpg": "d18dc7263423a022f847243ba77ac37117037f97e51b03458f18da740cb01ce5"
       }
     },
@@ -163,7 +201,14 @@
         "case_id": "acg_painted_metal_015",
         "section": "main"
       },
-      "video_sha256": "c74a500e714352c326561519d857587d69e338f76c743e9c233f8909ba8594f1",
+      "source_video_sha256": "c74a500e714352c326561519d857587d69e338f76c743e9c233f8909ba8594f1",
+      "video_sha256": "50f49be62a990d1cecbce2d40d2276affbee4b410fded4c82c351b8f9c6b0980",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -200,7 +245,7 @@
         "plan_sha256": "2aa147d1c0bdbd33c00262db665a0ec1f80f5b66964414ecb59668572ed743ec"
       },
       "assets": {
-        "assets/baseline-comparisons/m1.mp4": "c74a500e714352c326561519d857587d69e338f76c743e9c233f8909ba8594f1",
+        "assets/baseline-comparisons/m1.mp4": "50f49be62a990d1cecbce2d40d2276affbee4b410fded4c82c351b8f9c6b0980",
         "assets/baseline-comparisons/m1.jpg": "97b6c733457e64a020398155c96783261aef646fe0d08d9a17c64ed5398eb7fc"
       }
     },
@@ -212,7 +257,14 @@
         "case_id": "t2v_0002_seed0_v3",
         "section": "main"
       },
-      "video_sha256": "0095579c18c2102472ab5bdd1265dc2795d754ad2781db4ced4fb75e824e2f2a",
+      "source_video_sha256": "0095579c18c2102472ab5bdd1265dc2795d754ad2781db4ced4fb75e824e2f2a",
+      "video_sha256": "240c0f252da1e50418abc77afdf6e29d51e407f69b22690d74d79d022a46af07",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -246,15 +298,15 @@
         "sha256": "1e7f89e33190d78c6baadc4d849ad7d911f04578f383a61b0f47a7496f79482c",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0002_seed0_v3_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v1.mp4": "0095579c18c2102472ab5bdd1265dc2795d754ad2781db4ced4fb75e824e2f2a",
+        "assets/baseline-comparisons/v1.mp4": "240c0f252da1e50418abc77afdf6e29d51e407f69b22690d74d79d022a46af07",
         "assets/baseline-comparisons/v1.jpg": "7e63d21db3b891cff09bac59abf8b410bb511796608bff008850a897dfc708c3"
       }
     },
@@ -266,7 +318,14 @@
         "case_id": "acg_tiles_017",
         "section": "appendix"
       },
-      "video_sha256": "9083a401d93d25ec42e950d6866c249feb14836862e5212817855ad65a231717",
+      "source_video_sha256": "9083a401d93d25ec42e950d6866c249feb14836862e5212817855ad65a231717",
+      "video_sha256": "dc999d98dc954992d16fdfd67f407bb8aee0a5dcfac35104596fcd2842115b7e",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -303,7 +362,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/m2.mp4": "9083a401d93d25ec42e950d6866c249feb14836862e5212817855ad65a231717",
+        "assets/baseline-comparisons/m2.mp4": "dc999d98dc954992d16fdfd67f407bb8aee0a5dcfac35104596fcd2842115b7e",
         "assets/baseline-comparisons/m2.jpg": "3e6c2a6046b7fb8397a975ba6c2f525608aefef4682c0315b250fdc9ec7e41c0"
       }
     },
@@ -315,7 +374,14 @@
         "case_id": "acg_wood_026",
         "section": "appendix"
       },
-      "video_sha256": "4010a77cef5c77d077e6603bb86e2ee88ccde9706a584121f336835ed2a6f54f",
+      "source_video_sha256": "4010a77cef5c77d077e6603bb86e2ee88ccde9706a584121f336835ed2a6f54f",
+      "video_sha256": "338ad4644f5a74ee82886913b010de4f76a71b0ec81d01bac96dd6449dd62353",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -352,7 +418,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/m3.mp4": "4010a77cef5c77d077e6603bb86e2ee88ccde9706a584121f336835ed2a6f54f",
+        "assets/baseline-comparisons/m3.mp4": "338ad4644f5a74ee82886913b010de4f76a71b0ec81d01bac96dd6449dd62353",
         "assets/baseline-comparisons/m3.jpg": "bb9f756cf4acc7b6689a80684c86656e887adb8caca6259120a30c53fb218398"
       }
     },
@@ -364,7 +430,14 @@
         "case_id": "acg_wood_floor_060",
         "section": "appendix"
       },
-      "video_sha256": "9a0fe8d9b7c1cc607a1ada151b22cbb9e16f25214eb13cb9b4c66a30112067e3",
+      "source_video_sha256": "9a0fe8d9b7c1cc607a1ada151b22cbb9e16f25214eb13cb9b4c66a30112067e3",
+      "video_sha256": "d364b13bb0b1b1d691e428998e8ee73dc3fcc1ba49e2485f49c7d1db28cb947a",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -401,7 +474,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/m4.mp4": "9a0fe8d9b7c1cc607a1ada151b22cbb9e16f25214eb13cb9b4c66a30112067e3",
+        "assets/baseline-comparisons/m4.mp4": "d364b13bb0b1b1d691e428998e8ee73dc3fcc1ba49e2485f49c7d1db28cb947a",
         "assets/baseline-comparisons/m4.jpg": "5814a9ad1b4d38a76f1ca6dbe3f10f0b25e54a524b7c11a426f2f80de0b8aa35"
       }
     },
@@ -413,7 +486,14 @@
         "case_id": "js_tiles_001",
         "section": "appendix"
       },
-      "video_sha256": "e54aea1f80443e20cd9b19b6d3fea8d805bee28c4d8439885701cbd2d0441409",
+      "source_video_sha256": "e54aea1f80443e20cd9b19b6d3fea8d805bee28c4d8439885701cbd2d0441409",
+      "video_sha256": "2869ce16727cac3a873a59c3407cb7170ef852ae82276dd1dc9cfa16a80892cc",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -450,7 +530,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/m5.mp4": "e54aea1f80443e20cd9b19b6d3fea8d805bee28c4d8439885701cbd2d0441409",
+        "assets/baseline-comparisons/m5.mp4": "2869ce16727cac3a873a59c3407cb7170ef852ae82276dd1dc9cfa16a80892cc",
         "assets/baseline-comparisons/m5.jpg": "3a9371a18b610f15561a348c4cf6ffe69974de6a654d10a0beeb35d4f4d5ff6e"
       }
     },
@@ -462,7 +542,14 @@
         "case_id": "blue_tiles",
         "section": "appendix"
       },
-      "video_sha256": "79ddd6275224d47b0c24c81b4dbd546ec87416fb90e44e3910fc64cf4f9ca592",
+      "source_video_sha256": "79ddd6275224d47b0c24c81b4dbd546ec87416fb90e44e3910fc64cf4f9ca592",
+      "video_sha256": "de019310cee80936b4088394a4880dee2666ed7239a53630ea3906389e6cdfdf",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -499,7 +586,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/s1.mp4": "79ddd6275224d47b0c24c81b4dbd546ec87416fb90e44e3910fc64cf4f9ca592",
+        "assets/baseline-comparisons/s1.mp4": "de019310cee80936b4088394a4880dee2666ed7239a53630ea3906389e6cdfdf",
         "assets/baseline-comparisons/s1.jpg": "2844b481e7e923e868ab57158cd1bc320f7f277d56ea783b23c1eed4c27b30d9"
       }
     },
@@ -511,7 +598,14 @@
         "case_id": "stylized_bricks",
         "section": "appendix"
       },
-      "video_sha256": "69823d2f7113186c48b82437417e0884da0c47ca34eaf280eba60ae2556bee0f",
+      "source_video_sha256": "69823d2f7113186c48b82437417e0884da0c47ca34eaf280eba60ae2556bee0f",
+      "video_sha256": "daa79ea02f53d4859a63cbf057a2aa4d01688b31606e9ed9138060208021bde0",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -548,7 +642,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/s2.mp4": "69823d2f7113186c48b82437417e0884da0c47ca34eaf280eba60ae2556bee0f",
+        "assets/baseline-comparisons/s2.mp4": "daa79ea02f53d4859a63cbf057a2aa4d01688b31606e9ed9138060208021bde0",
         "assets/baseline-comparisons/s2.jpg": "bdd8bb08c24453dd25c9c6ea29ee089ce04c7ef79d0befbda1a3f67b3cf6df78"
       }
     },
@@ -560,7 +654,14 @@
         "case_id": "office_carpet_tiles",
         "section": "appendix"
       },
-      "video_sha256": "9a0eb6c5d11cfedf9ba5a46943cf281b308c6f942a97ba9fb4fe8ea93f31f41a",
+      "source_video_sha256": "9a0eb6c5d11cfedf9ba5a46943cf281b308c6f942a97ba9fb4fe8ea93f31f41a",
+      "video_sha256": "369cf84ab94b22cb27b3058e070937e9bd003c9697e33992163a4557f0209b8a",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -597,7 +698,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/s4.mp4": "9a0eb6c5d11cfedf9ba5a46943cf281b308c6f942a97ba9fb4fe8ea93f31f41a",
+        "assets/baseline-comparisons/s4.mp4": "369cf84ab94b22cb27b3058e070937e9bd003c9697e33992163a4557f0209b8a",
         "assets/baseline-comparisons/s4.jpg": "6a7e3f6adb4cb63c41d57844e19a558394bd29b7531ec3bfea88ecc6d27c0521"
       }
     },
@@ -609,7 +710,14 @@
         "case_id": "concrete_layers_stacked",
         "section": "appendix"
       },
-      "video_sha256": "b8cd69e3df26d7a0895d200e5f667cc2082ef4cbd2d5dc7e4fb950382891e0d9",
+      "source_video_sha256": "b8cd69e3df26d7a0895d200e5f667cc2082ef4cbd2d5dc7e4fb950382891e0d9",
+      "video_sha256": "45b0e7ecaf9912a731ace069ff7e4c172a9f23e93f0d6238fd45e5e9db7e7751",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -646,7 +754,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/s5.mp4": "b8cd69e3df26d7a0895d200e5f667cc2082ef4cbd2d5dc7e4fb950382891e0d9",
+        "assets/baseline-comparisons/s5.mp4": "45b0e7ecaf9912a731ace069ff7e4c172a9f23e93f0d6238fd45e5e9db7e7751",
         "assets/baseline-comparisons/s5.jpg": "fca5528a746f81ba1c6edddd33cc2fae708320b7a489a49b67ef9920a82b9dd3"
       }
     },
@@ -658,7 +766,14 @@
         "case_id": "B3DMatPack1.2-ME_basic_zinc1-blender",
         "section": "appendix"
       },
-      "video_sha256": "735116fb5ff563a065ae08fe47fe375135398f28ab6c862dc97155a8c86562c9",
+      "source_video_sha256": "735116fb5ff563a065ae08fe47fe375135398f28ab6c862dc97155a8c86562c9",
+      "video_sha256": "d75abfd524ce90580d4ea483d0d880f126586b75671dd19bb63de1a0c3f16121",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -695,7 +810,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/b2.mp4": "735116fb5ff563a065ae08fe47fe375135398f28ab6c862dc97155a8c86562c9",
+        "assets/baseline-comparisons/b2.mp4": "d75abfd524ce90580d4ea483d0d880f126586b75671dd19bb63de1a0c3f16121",
         "assets/baseline-comparisons/b2.jpg": "5be963dfcc4e3fb3710c12cfba01ecd9c32d00c04973458e127b099876aba4ca"
       }
     },
@@ -707,7 +822,14 @@
         "case_id": "blenderkit-avocado_6ed335ce-5faa-4adb-80ab-00b1afb02bbb-blender",
         "section": "appendix"
       },
-      "video_sha256": "977e42475c8370ecaea53bca438f8cfe9d26192f01a4fbc7e19bcd9bec5e215b",
+      "source_video_sha256": "977e42475c8370ecaea53bca438f8cfe9d26192f01a4fbc7e19bcd9bec5e215b",
+      "video_sha256": "f2ec582a5ffc12ffb52409b3785e94f1bf0abd0126138b942aa7ee616f279230",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -744,7 +866,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/b3.mp4": "977e42475c8370ecaea53bca438f8cfe9d26192f01a4fbc7e19bcd9bec5e215b",
+        "assets/baseline-comparisons/b3.mp4": "f2ec582a5ffc12ffb52409b3785e94f1bf0abd0126138b942aa7ee616f279230",
         "assets/baseline-comparisons/b3.jpg": "0d527d6339422e8401fe6864b6295ccc69dae8742b2f852cf7a3f2bb679e60bd"
       }
     },
@@ -756,7 +878,14 @@
         "case_id": "blenderkit-procedural_chees_a256b8f2-6d4a-49ad-8a6a-32520eeab5f6-blender",
         "section": "appendix"
       },
-      "video_sha256": "8e5ff1f7a807c7e88d8ea367a2c41fd1d3f4f0d910107fa22b534f1f5809e5bd",
+      "source_video_sha256": "8e5ff1f7a807c7e88d8ea367a2c41fd1d3f4f0d910107fa22b534f1f5809e5bd",
+      "video_sha256": "1446be806fe94b3830bc4c40a9047f379f1fe92e7e9b2b6b16805049765e1f26",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -793,7 +922,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/b4.mp4": "8e5ff1f7a807c7e88d8ea367a2c41fd1d3f4f0d910107fa22b534f1f5809e5bd",
+        "assets/baseline-comparisons/b4.mp4": "1446be806fe94b3830bc4c40a9047f379f1fe92e7e9b2b6b16805049765e1f26",
         "assets/baseline-comparisons/b4.jpg": "df480e47448788b588af3265bb1ff87d2dac4298231b5076c4cf59519fa99888"
       }
     },
@@ -805,7 +934,14 @@
         "case_id": "blenderkit-wood_procedural_18efd2de-5b7e-4fd5-b1ac-0e4d909d3187-blender",
         "section": "appendix"
       },
-      "video_sha256": "886cff277211605ffb5e3bf0305a45a04b33c15e3f6540fa88c70ad7186d110e",
+      "source_video_sha256": "886cff277211605ffb5e3bf0305a45a04b33c15e3f6540fa88c70ad7186d110e",
+      "video_sha256": "8fd1a879879545127020000d8ef289bc7a6b898252bc8794b0c14169b3ce4706",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -842,7 +978,7 @@
         "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
       },
       "assets": {
-        "assets/baseline-comparisons/b5.mp4": "886cff277211605ffb5e3bf0305a45a04b33c15e3f6540fa88c70ad7186d110e",
+        "assets/baseline-comparisons/b5.mp4": "8fd1a879879545127020000d8ef289bc7a6b898252bc8794b0c14169b3ce4706",
         "assets/baseline-comparisons/b5.jpg": "15215b644761e3fe14b91a9cd72646ddd44485eaf9f03f4363637807a525ab02"
       }
     },
@@ -854,7 +990,14 @@
         "case_id": "match2020_fig01_c11",
         "section": "appendix"
       },
-      "video_sha256": "01f4c4e8256b9be4abbebaa5f1f862ceb57631c3f581ecf827cb9e072b770ad7",
+      "source_video_sha256": "01f4c4e8256b9be4abbebaa5f1f862ceb57631c3f581ecf827cb9e072b770ad7",
+      "video_sha256": "18e1304103e6d35542d85ab78a139d02698e264e76d07cd7b2fc6d69294b10ec",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -888,7 +1031,7 @@
         "sha256": "140951a05880b9b40182f484de33d39f05f72c58dcd064116157e00c1751f0f9"
       },
       "assets": {
-        "assets/baseline-comparisons/r3.mp4": "01f4c4e8256b9be4abbebaa5f1f862ceb57631c3f581ecf827cb9e072b770ad7",
+        "assets/baseline-comparisons/r3.mp4": "18e1304103e6d35542d85ab78a139d02698e264e76d07cd7b2fc6d69294b10ec",
         "assets/baseline-comparisons/r3.jpg": "c6a1ab423dadb6785cb9ab0abcb0dfcdb2509506d44d427a9d6eaa27ca4e9ee2"
       }
     },
@@ -900,7 +1043,14 @@
         "case_id": "photomat-8428108a3f102802",
         "section": "appendix"
       },
-      "video_sha256": "829216556f0e02f0d34f9740ac7ca3a208668878f9a92363722e07e7403d4a58",
+      "source_video_sha256": "829216556f0e02f0d34f9740ac7ca3a208668878f9a92363722e07e7403d4a58",
+      "video_sha256": "31096655e9bb86b01e1791108e1bbba31e8ba66d1183dcbc2b625d92f267c6b5",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -934,7 +1084,7 @@
         "sha256": "f1e9490f34af246cc179059c45e7b524ba344622b058e6ae671b7871a3e300bf"
       },
       "assets": {
-        "assets/baseline-comparisons/r4.mp4": "829216556f0e02f0d34f9740ac7ca3a208668878f9a92363722e07e7403d4a58",
+        "assets/baseline-comparisons/r4.mp4": "31096655e9bb86b01e1791108e1bbba31e8ba66d1183dcbc2b625d92f267c6b5",
         "assets/baseline-comparisons/r4.jpg": "2952352e5ae82cfcd2a93bfb09a7c3b7ab69b11cf239f8ca0bd2a66c24e5c339"
       }
     },
@@ -946,7 +1096,14 @@
         "case_id": "photomat-1bbea419a4e6a997",
         "section": "appendix"
       },
-      "video_sha256": "7f85a13ee3e2cb23410a17eba4456cdcd7b93e4b7a16d45a2eee25373e5dd01f",
+      "source_video_sha256": "7f85a13ee3e2cb23410a17eba4456cdcd7b93e4b7a16d45a2eee25373e5dd01f",
+      "video_sha256": "1e5ab6dad8fbbce520a217219f9450739e22759fadb73bd37439042d335cdfef",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -980,7 +1137,7 @@
         "sha256": "a087badcf6354ac19259e6821fb7dfacee1c52a924e2d5419aad5870f9b3e9f8"
       },
       "assets": {
-        "assets/baseline-comparisons/r5.mp4": "7f85a13ee3e2cb23410a17eba4456cdcd7b93e4b7a16d45a2eee25373e5dd01f",
+        "assets/baseline-comparisons/r5.mp4": "1e5ab6dad8fbbce520a217219f9450739e22759fadb73bd37439042d335cdfef",
         "assets/baseline-comparisons/r5.jpg": "36e59027283da8c772ebce22e40b683459e12505bc2fea1b5f81eea39b5f860a"
       }
     },
@@ -992,7 +1149,14 @@
         "case_id": "photomat-8ec946c27a99d00d",
         "section": "appendix"
       },
-      "video_sha256": "0e67fe87a4bd13041e30473f66d37387218549bd01312eb5012895a2d24b7857",
+      "source_video_sha256": "0e67fe87a4bd13041e30473f66d37387218549bd01312eb5012895a2d24b7857",
+      "video_sha256": "3ba21f4b15f432ff78e0f4f2739dd86c924e4bdac6b501ae9890a2a223f1d6fe",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1026,7 +1190,7 @@
         "sha256": "672a23de8592c7a56792b9ec3959751dbc73ca28057b369b489309ce1da6ac91"
       },
       "assets": {
-        "assets/baseline-comparisons/r6.mp4": "0e67fe87a4bd13041e30473f66d37387218549bd01312eb5012895a2d24b7857",
+        "assets/baseline-comparisons/r6.mp4": "3ba21f4b15f432ff78e0f4f2739dd86c924e4bdac6b501ae9890a2a223f1d6fe",
         "assets/baseline-comparisons/r6.jpg": "afddeb2eaaf85f66c8895a2319893f5d02afa869c9405b8d6226b4356a50c11a"
       }
     },
@@ -1038,7 +1202,14 @@
         "case_id": "t2v_0002_seed0_v4_1",
         "section": "appendix"
       },
-      "video_sha256": "22cc5f00e4028253553ce4ec6117b108a8afe9c84d9e3fce708a424a706b07ff",
+      "source_video_sha256": "22cc5f00e4028253553ce4ec6117b108a8afe9c84d9e3fce708a424a706b07ff",
+      "video_sha256": "58de8f87b57b809594fb84f077391468af6b581f34d283e9a5dbfa0024060ed3",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1072,15 +1243,15 @@
         "sha256": "65b3e883fc5335d0291d027e209e8317b111551e66fa0bf62841c057a1df087a",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0002_seed0_v4_1_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v2.mp4": "22cc5f00e4028253553ce4ec6117b108a8afe9c84d9e3fce708a424a706b07ff",
+        "assets/baseline-comparisons/v2.mp4": "58de8f87b57b809594fb84f077391468af6b581f34d283e9a5dbfa0024060ed3",
         "assets/baseline-comparisons/v2.jpg": "10c3f82d959a8d83e49447d87529f98a165bd5bd818b16fd4e0dae8e75c0958a"
       }
     },
@@ -1092,7 +1263,14 @@
         "case_id": "t2v_0002_seed324_lora_9000iter_res1024_cfg5_1",
         "section": "appendix"
       },
-      "video_sha256": "748c594c30843983f97677f4be782519a6f1e2cddc585033ded360b33b9e93a2",
+      "source_video_sha256": "748c594c30843983f97677f4be782519a6f1e2cddc585033ded360b33b9e93a2",
+      "video_sha256": "01df14f8f20dce5fb57ee82f21ac53ece1016e62e3d84e41044020ed5c4d82d0",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1126,15 +1304,15 @@
         "sha256": "40810b373290817e96acd0deadd09bcddca7ffb0b2465da6ce51940b2478157d",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0002_seed324_lora_9000iter_res1024_cfg5_1_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v3.mp4": "748c594c30843983f97677f4be782519a6f1e2cddc585033ded360b33b9e93a2",
+        "assets/baseline-comparisons/v3.mp4": "01df14f8f20dce5fb57ee82f21ac53ece1016e62e3d84e41044020ed5c4d82d0",
         "assets/baseline-comparisons/v3.jpg": "a0346550e1b8e8a7e7637adefe990f9bc31acdc560f1ad9219e2604a44a1e520"
       }
     },
@@ -1146,7 +1324,14 @@
         "case_id": "t2v_0004_seed0_v3",
         "section": "appendix"
       },
-      "video_sha256": "fa1fd0c6a9b7e12d22e36c28341a23d3d20e38d148830c43be3e5d3eb17f241d",
+      "source_video_sha256": "fa1fd0c6a9b7e12d22e36c28341a23d3d20e38d148830c43be3e5d3eb17f241d",
+      "video_sha256": "828a098423170b6a58ec4e059392882628d49de73e16d1143850e898f39833be",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1180,15 +1365,15 @@
         "sha256": "33daeeb47a2ec1db3f3e42a7ccfcce6f49fcc284d16a0a0d2388888028db7811",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0004_seed0_v3_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v4.mp4": "fa1fd0c6a9b7e12d22e36c28341a23d3d20e38d148830c43be3e5d3eb17f241d",
+        "assets/baseline-comparisons/v4.mp4": "828a098423170b6a58ec4e059392882628d49de73e16d1143850e898f39833be",
         "assets/baseline-comparisons/v4.jpg": "f0e2ba7a2b3e60ffd1e737ea55d7d2d8afd643c1d1fd99a8d258934f19ca4820"
       }
     },
@@ -1200,7 +1385,14 @@
         "case_id": "t2v_0004_seed99_comparisionlora",
         "section": "appendix"
       },
-      "video_sha256": "949089a89826c77e1e9be67c3b45f2d9b13d842d73f97f6e589770ccdd687514",
+      "source_video_sha256": "949089a89826c77e1e9be67c3b45f2d9b13d842d73f97f6e589770ccdd687514",
+      "video_sha256": "ba31cce1212bd12cc23402db9006a476632de5b590530d4d8e6d3ec956807c1a",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1234,15 +1426,15 @@
         "sha256": "8b48d23c5ee87553c924e43b060989d84ed34978edfc7e488ae4e8a6c74e7822",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0004_seed99_comparisionlora_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v5.mp4": "949089a89826c77e1e9be67c3b45f2d9b13d842d73f97f6e589770ccdd687514",
+        "assets/baseline-comparisons/v5.mp4": "ba31cce1212bd12cc23402db9006a476632de5b590530d4d8e6d3ec956807c1a",
         "assets/baseline-comparisons/v5.jpg": "3825c1d685c1d26e5c5cb560ae3a50c20de681091e3408d4c2f6425e34986ecd"
       }
     },
@@ -1254,7 +1446,14 @@
         "case_id": "t2v_0005_seed42_lora_9000iter_res1024_cfg5_vcomplex",
         "section": "appendix"
       },
-      "video_sha256": "805db84789eb38c732b0117552e1b9a76bb30fa075bf6e1436e7532fe5a84b36",
+      "source_video_sha256": "805db84789eb38c732b0117552e1b9a76bb30fa075bf6e1436e7532fe5a84b36",
+      "video_sha256": "e1359670ab9ec9eea7cf1572fe4432c66e3c66ebcebd17a2f4257eb6e2d8fe34",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1288,15 +1487,15 @@
         "sha256": "4358bece13abd4f2a73404c57b4bb096646aa1adf3a097a947dcde138e0adf33",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0005_seed42_lora_9000iter_res1024_cfg5_vcomplex_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v6.mp4": "805db84789eb38c732b0117552e1b9a76bb30fa075bf6e1436e7532fe5a84b36",
+        "assets/baseline-comparisons/v6.mp4": "e1359670ab9ec9eea7cf1572fe4432c66e3c66ebcebd17a2f4257eb6e2d8fe34",
         "assets/baseline-comparisons/v6.jpg": "902af33a4c1b81a17e39cc59cdc4d60e3214fa26c281d39ce978d9ea46f68bc7"
       }
     },
@@ -1308,7 +1507,14 @@
         "case_id": "t2v_0014_seed996_comparisionunettileexpanded_prompts_v5",
         "section": "appendix"
       },
-      "video_sha256": "c39430f560f759f6885cb1096a9b670a261256c41a5710c284daa10e01d63b6d",
+      "source_video_sha256": "c39430f560f759f6885cb1096a9b670a261256c41a5710c284daa10e01d63b6d",
+      "video_sha256": "bae3ed53177986ae0ab2e04871104dce9dc09cd642b0b8394621b67022412aa2",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
       "methods": [
         {
           "method": "material-apprentice",
@@ -1342,79 +1548,79 @@
         "sha256": "c3bd96e649597c920bc60ee2d57ce1da664ef48ff65499283ccf9cc25def36d8",
         "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0014_seed996_comparisionunettileexpanded_prompts_v5_gt.mp4",
         "source_fps": 30,
-        "display_fps": 15,
+        "display_fps": 30,
         "frame_count": 81,
         "display_gain": 1.0,
-        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained; half-speed playback; no interpolation or temporal shift.",
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
         "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
         "physical_gt": false
       },
       "assets": {
-        "assets/baseline-comparisons/v7.mp4": "c39430f560f759f6885cb1096a9b670a261256c41a5710c284daa10e01d63b6d",
+        "assets/baseline-comparisons/v7.mp4": "bae3ed53177986ae0ab2e04871104dce9dc09cd642b0b8394621b67022412aa2",
         "assets/baseline-comparisons/v7.jpg": "c60bf019a798c6e6041db25380b0148d05ff70efb3f03df23c8db2a8b4066871"
       }
     }
   ],
   "assets": {
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b1.jpg": "ba36b51ee6a741d505eb35f0bdc44145a612cc7fc548762b3843f88df291458c",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b1.mp4": "b2e36f26540d359e6446a8d8c78a9868aa5c8392cc1f91dc2804861a9fb9e0bc",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b1.mp4": "2ca1463bfa20e166b5e220d1b742a43e17787895c2bb5a2a65dbdf28769c84d4",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b2.jpg": "5be963dfcc4e3fb3710c12cfba01ecd9c32d00c04973458e127b099876aba4ca",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b2.mp4": "735116fb5ff563a065ae08fe47fe375135398f28ab6c862dc97155a8c86562c9",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b2.mp4": "d75abfd524ce90580d4ea483d0d880f126586b75671dd19bb63de1a0c3f16121",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b3.jpg": "0d527d6339422e8401fe6864b6295ccc69dae8742b2f852cf7a3f2bb679e60bd",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b3.mp4": "977e42475c8370ecaea53bca438f8cfe9d26192f01a4fbc7e19bcd9bec5e215b",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b3.mp4": "f2ec582a5ffc12ffb52409b3785e94f1bf0abd0126138b942aa7ee616f279230",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b4.jpg": "df480e47448788b588af3265bb1ff87d2dac4298231b5076c4cf59519fa99888",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b4.mp4": "8e5ff1f7a807c7e88d8ea367a2c41fd1d3f4f0d910107fa22b534f1f5809e5bd",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b4.mp4": "1446be806fe94b3830bc4c40a9047f379f1fe92e7e9b2b6b16805049765e1f26",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b5.jpg": "15215b644761e3fe14b91a9cd72646ddd44485eaf9f03f4363637807a525ab02",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b5.mp4": "886cff277211605ffb5e3bf0305a45a04b33c15e3f6540fa88c70ad7186d110e",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b5.mp4": "8fd1a879879545127020000d8ef289bc7a6b898252bc8794b0c14169b3ce4706",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m1.jpg": "97b6c733457e64a020398155c96783261aef646fe0d08d9a17c64ed5398eb7fc",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m1.mp4": "c74a500e714352c326561519d857587d69e338f76c743e9c233f8909ba8594f1",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m1.mp4": "50f49be62a990d1cecbce2d40d2276affbee4b410fded4c82c351b8f9c6b0980",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m2.jpg": "3e6c2a6046b7fb8397a975ba6c2f525608aefef4682c0315b250fdc9ec7e41c0",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m2.mp4": "9083a401d93d25ec42e950d6866c249feb14836862e5212817855ad65a231717",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m2.mp4": "dc999d98dc954992d16fdfd67f407bb8aee0a5dcfac35104596fcd2842115b7e",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m3.jpg": "bb9f756cf4acc7b6689a80684c86656e887adb8caca6259120a30c53fb218398",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m3.mp4": "4010a77cef5c77d077e6603bb86e2ee88ccde9706a584121f336835ed2a6f54f",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m3.mp4": "338ad4644f5a74ee82886913b010de4f76a71b0ec81d01bac96dd6449dd62353",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m4.jpg": "5814a9ad1b4d38a76f1ca6dbe3f10f0b25e54a524b7c11a426f2f80de0b8aa35",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m4.mp4": "9a0fe8d9b7c1cc607a1ada151b22cbb9e16f25214eb13cb9b4c66a30112067e3",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m4.mp4": "d364b13bb0b1b1d691e428998e8ee73dc3fcc1ba49e2485f49c7d1db28cb947a",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m5.jpg": "3a9371a18b610f15561a348c4cf6ffe69974de6a654d10a0beeb35d4f4d5ff6e",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m5.mp4": "e54aea1f80443e20cd9b19b6d3fea8d805bee28c4d8439885701cbd2d0441409",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m5.mp4": "2869ce16727cac3a873a59c3407cb7170ef852ae82276dd1dc9cfa16a80892cc",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r1.jpg": "d18dc7263423a022f847243ba77ac37117037f97e51b03458f18da740cb01ce5",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r1.mp4": "4ed417a70349be4b0c2b7eeb04fcdb1df7e33ed0bb64bb0d1cd299a88a3fec9e",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r1.mp4": "259250089e23e8346380c04410199a6203a3b94bf3116b5640d27fea3a227dc2",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r3.jpg": "c6a1ab423dadb6785cb9ab0abcb0dfcdb2509506d44d427a9d6eaa27ca4e9ee2",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r3.mp4": "01f4c4e8256b9be4abbebaa5f1f862ceb57631c3f581ecf827cb9e072b770ad7",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r3.mp4": "18e1304103e6d35542d85ab78a139d02698e264e76d07cd7b2fc6d69294b10ec",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r4.jpg": "2952352e5ae82cfcd2a93bfb09a7c3b7ab69b11cf239f8ca0bd2a66c24e5c339",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r4.mp4": "829216556f0e02f0d34f9740ac7ca3a208668878f9a92363722e07e7403d4a58",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r4.mp4": "31096655e9bb86b01e1791108e1bbba31e8ba66d1183dcbc2b625d92f267c6b5",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r5.jpg": "36e59027283da8c772ebce22e40b683459e12505bc2fea1b5f81eea39b5f860a",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r5.mp4": "7f85a13ee3e2cb23410a17eba4456cdcd7b93e4b7a16d45a2eee25373e5dd01f",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r5.mp4": "1e5ab6dad8fbbce520a217219f9450739e22759fadb73bd37439042d335cdfef",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r6.jpg": "afddeb2eaaf85f66c8895a2319893f5d02afa869c9405b8d6226b4356a50c11a",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r6.mp4": "0e67fe87a4bd13041e30473f66d37387218549bd01312eb5012895a2d24b7857",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r6.mp4": "3ba21f4b15f432ff78e0f4f2739dd86c924e4bdac6b501ae9890a2a223f1d6fe",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s1.jpg": "2844b481e7e923e868ab57158cd1bc320f7f277d56ea783b23c1eed4c27b30d9",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s1.mp4": "79ddd6275224d47b0c24c81b4dbd546ec87416fb90e44e3910fc64cf4f9ca592",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s1.mp4": "de019310cee80936b4088394a4880dee2666ed7239a53630ea3906389e6cdfdf",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s2.jpg": "bdd8bb08c24453dd25c9c6ea29ee089ce04c7ef79d0befbda1a3f67b3cf6df78",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s2.mp4": "69823d2f7113186c48b82437417e0884da0c47ca34eaf280eba60ae2556bee0f",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s2.mp4": "daa79ea02f53d4859a63cbf057a2aa4d01688b31606e9ed9138060208021bde0",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s3.jpg": "0b1d70f41ddb24483c3a8361224e9cd6b32e65bcba1f8f1ee6e8899a0c4e3182",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s3.mp4": "a439f8969511eb9b8a0606904ed73c76aa4dd903abeb33797a0bdb1eaa7543e8",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s3.mp4": "6b39cb4ef07bcd7fe8cf16963f71c6ea0af0094198b47534924ac0a85513756f",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s4.jpg": "6a7e3f6adb4cb63c41d57844e19a558394bd29b7531ec3bfea88ecc6d27c0521",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s4.mp4": "9a0eb6c5d11cfedf9ba5a46943cf281b308c6f942a97ba9fb4fe8ea93f31f41a",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s4.mp4": "369cf84ab94b22cb27b3058e070937e9bd003c9697e33992163a4557f0209b8a",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s5.jpg": "fca5528a746f81ba1c6edddd33cc2fae708320b7a489a49b67ef9920a82b9dd3",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s5.mp4": "b8cd69e3df26d7a0895d200e5f667cc2082ef4cbd2d5dc7e4fb950382891e0d9",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s5.mp4": "45b0e7ecaf9912a731ace069ff7e4c172a9f23e93f0d6238fd45e5e9db7e7751",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v1.jpg": "7e63d21db3b891cff09bac59abf8b410bb511796608bff008850a897dfc708c3",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v1.mp4": "0095579c18c2102472ab5bdd1265dc2795d754ad2781db4ced4fb75e824e2f2a",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v1.mp4": "240c0f252da1e50418abc77afdf6e29d51e407f69b22690d74d79d022a46af07",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v2.jpg": "10c3f82d959a8d83e49447d87529f98a165bd5bd818b16fd4e0dae8e75c0958a",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v2.mp4": "22cc5f00e4028253553ce4ec6117b108a8afe9c84d9e3fce708a424a706b07ff",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v2.mp4": "58de8f87b57b809594fb84f077391468af6b581f34d283e9a5dbfa0024060ed3",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v3.jpg": "a0346550e1b8e8a7e7637adefe990f9bc31acdc560f1ad9219e2604a44a1e520",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v3.mp4": "748c594c30843983f97677f4be782519a6f1e2cddc585033ded360b33b9e93a2",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v3.mp4": "01df14f8f20dce5fb57ee82f21ac53ece1016e62e3d84e41044020ed5c4d82d0",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v4.jpg": "f0e2ba7a2b3e60ffd1e737ea55d7d2d8afd643c1d1fd99a8d258934f19ca4820",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v4.mp4": "fa1fd0c6a9b7e12d22e36c28341a23d3d20e38d148830c43be3e5d3eb17f241d",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v4.mp4": "828a098423170b6a58ec4e059392882628d49de73e16d1143850e898f39833be",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v5.jpg": "3825c1d685c1d26e5c5cb560ae3a50c20de681091e3408d4c2f6425e34986ecd",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v5.mp4": "949089a89826c77e1e9be67c3b45f2d9b13d842d73f97f6e589770ccdd687514",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v5.mp4": "ba31cce1212bd12cc23402db9006a476632de5b590530d4d8e6d3ec956807c1a",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v6.jpg": "902af33a4c1b81a17e39cc59cdc4d60e3214fa26c281d39ce978d9ea46f68bc7",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v6.mp4": "805db84789eb38c732b0117552e1b9a76bb30fa075bf6e1436e7532fe5a84b36",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v6.mp4": "e1359670ab9ec9eea7cf1572fe4432c66e3c66ebcebd17a2f4257eb6e2d8fe34",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v7.jpg": "c60bf019a798c6e6041db25380b0148d05ff70efb3f03df23c8db2a8b4066871",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v7.mp4": "c39430f560f759f6885cb1096a9b670a261256c41a5710c284daa10e01d63b6d",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v7.mp4": "bae3ed53177986ae0ab2e04871104dce9dc09cd642b0b8394621b67022412aa2",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.css": "f01477aad9a01de4d91604cd04f6fb65235f582e52542b6281cdf6f55c14962f",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.js": "1ae8c945090e1c3cebd8cd5ab5c97c18b8dea2798031998ad3f35b2f284ad5cb",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.json": "a898a0cf2fcfebfec338db224f47a61ca4c64c83408484fe6692f22450c584f5",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.js": "dab27bfee014dcc7e95b0ae7ac6143f24f1be2e2cf28ea35c02f1b19d9e6233a",
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.json": "cd6a800da785668c9122e4c0a6ef9e457f1efe7dcd9d812869848a524bcd81e0",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/comparison-gallery.js": "71cf99ec27696b78fb3f04ed02c383749235154d95e25a95d1b1734f0c78ac6c",
     "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/video-gallery.js": "8c45deca276428334f4c2707a7fd698db34d337cb56a6c8dcb0fe745c914e976",
-    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf.html": "68074401533874aadd95dc839cdb0351ba122aaf3fd2a09497e0f4fa0ae1311f"
+    "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf.html": "f8b877c3b11b65ff9713929526953ba07eb2b002bcb1eea7616e9e4ef98e0a67"
   }
 }

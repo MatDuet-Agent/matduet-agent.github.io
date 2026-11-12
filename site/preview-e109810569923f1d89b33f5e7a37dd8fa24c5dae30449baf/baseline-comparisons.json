@@ -1,5 +1,22 @@
 {
   "schema": "matduet_baseline_comparisons.v1",
+  "video_encoding": {
+    "codec": "h264",
+    "encoder": "libx264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "preset": "medium",
+    "crf": 24,
+    "fps": 30,
+    "frames": 81,
+    "dimensions": [
+      3128,
+      672
+    ],
+    "duration_seconds": 2.7,
+    "faststart": true,
+    "frame_policy": "All 81 source frames retained in order; no interpolation, duplication, or dropping."
+  },
   "items": [
     {
       "id": "b1",
@@ -9,7 +26,7 @@
       "section": "main",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (source shader)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b1.mp4?v=b2e36f26540d",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b1.mp4?v=2ca1463bfa20",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b1.jpg?v=ba36b51ee6a7"
     },
     {
@@ -20,7 +37,7 @@
       "section": "main",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (normal maps)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s3.mp4?v=a439f8969511",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s3.mp4?v=6b39cb4ef07b",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s3.jpg?v=0b1d70f41ddb"
     },
     {
@@ -31,7 +48,7 @@
       "section": "main",
       "reference_kind": "static",
       "reference_label": "Input photo (static)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r1.mp4?v=4ed417a70349",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r1.mp4?v=259250089e23",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r1.jpg?v=d18dc7263423"
     },
     {
@@ -42,7 +59,7 @@
       "section": "main",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (PBR + displacement)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m1.mp4?v=c74a500e7143",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m1.mp4?v=50f49be62a99",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m1.jpg?v=97b6c733457e"
     },
     {
@@ -53,7 +70,7 @@
       "section": "main",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v1.mp4?v=0095579c18c2",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v1.mp4?v=240c0f252da1",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v1.jpg?v=7e63d21db3b8"
     },
     {
@@ -64,7 +81,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (PBR + displacement)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m2.mp4?v=9083a401d93d",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m2.mp4?v=dc999d98dc95",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m2.jpg?v=3e6c2a6046b7"
     },
     {
@@ -75,7 +92,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (PBR + displacement)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m3.mp4?v=4010a77cef5c",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m3.mp4?v=338ad4644f5a",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m3.jpg?v=bb9f756cf4ac"
     },
     {
@@ -86,7 +103,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (PBR + displacement)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m4.mp4?v=9a0fe8d9b7c1",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m4.mp4?v=d364b13bb0b1",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m4.jpg?v=5814a9ad1b4d"
     },
     {
@@ -97,7 +114,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (PBR + displacement)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m5.mp4?v=e54aea1f8044",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m5.mp4?v=2869ce16727c",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/m5.jpg?v=3a9371a18b61"
     },
     {
@@ -108,7 +125,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (normal maps)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s1.mp4?v=79ddd6275224",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s1.mp4?v=de019310cee8",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s1.jpg?v=2844b481e7e9"
     },
     {
@@ -119,7 +136,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (normal maps)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s2.mp4?v=69823d2f7113",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s2.mp4?v=daa79ea02f53",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s2.jpg?v=bdd8bb08c244"
     },
     {
@@ -130,7 +147,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (normal maps)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s4.mp4?v=9a0eb6c5d11c",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s4.mp4?v=369cf84ab94b",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s4.jpg?v=6a7e3f6adb4c"
     },
     {
@@ -141,7 +158,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (normal maps)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s5.mp4?v=b8cd69e3df26",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s5.mp4?v=45b0e7ecaf99",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/s5.jpg?v=fca5528a746f"
     },
     {
@@ -152,7 +169,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (source shader)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b2.mp4?v=735116fb5ff5",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b2.mp4?v=d75abfd524ce",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b2.jpg?v=5be963dfcc4e"
     },
     {
@@ -163,7 +180,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (source shader)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b3.mp4?v=977e42475c83",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b3.mp4?v=f2ec582a5ffc",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b3.jpg?v=0d527d633942"
     },
     {
@@ -174,7 +191,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (source shader)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b4.mp4?v=8e5ff1f7a807",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b4.mp4?v=1446be806fe9",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b4.jpg?v=df480e474487"
     },
     {
@@ -185,7 +202,7 @@
       "section": "appendix",
       "reference_kind": "rendered_gt",
       "reference_label": "GT (source shader)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b5.mp4?v=886cff277211",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b5.mp4?v=8fd1a8798795",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/b5.jpg?v=15215b644761"
     },
     {
@@ -196,7 +213,7 @@
       "section": "appendix",
       "reference_kind": "static",
       "reference_label": "Input photo (static)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r3.mp4?v=01f4c4e8256b",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r3.mp4?v=18e1304103e6",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r3.jpg?v=c6a1ab423dad"
     },
     {
@@ -207,7 +224,7 @@
       "section": "appendix",
       "reference_kind": "static",
       "reference_label": "Input photo (static)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r4.mp4?v=829216556f0e",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r4.mp4?v=31096655e9bb",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r4.jpg?v=2952352e5ae8"
     },
     {
@@ -218,7 +235,7 @@
       "section": "appendix",
       "reference_kind": "static",
       "reference_label": "Input photo (static)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r5.mp4?v=7f85a13ee3e2",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r5.mp4?v=1e5ab6dad8fb",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r5.jpg?v=36e59027283d"
     },
     {
@@ -229,7 +246,7 @@
       "section": "appendix",
       "reference_kind": "static",
       "reference_label": "Input photo (static)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r6.mp4?v=0e67fe87a4bd",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r6.mp4?v=3ba21f4b15f4",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/r6.jpg?v=afddeb2eaaf8"
     },
     {
@@ -240,7 +257,7 @@
       "section": "appendix",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v2.mp4?v=22cc5f00e402",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v2.mp4?v=58de8f87b57b",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v2.jpg?v=10c3f82d959a"
     },
     {
@@ -251,7 +268,7 @@
       "section": "appendix",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v3.mp4?v=748c594c3084",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v3.mp4?v=01df14f8f20d",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v3.jpg?v=a0346550e1b8"
     },
     {
@@ -262,7 +279,7 @@
       "section": "appendix",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v4.mp4?v=fa1fd0c6a9b7",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v4.mp4?v=828a09842317",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v4.jpg?v=f0e2ba7a2b3e"
     },
     {
@@ -273,7 +290,7 @@
       "section": "appendix",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v5.mp4?v=949089a89826",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v5.mp4?v=ba31cce1212b",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v5.jpg?v=3825c1d685c1"
     },
     {
@@ -284,7 +301,7 @@
       "section": "appendix",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v6.mp4?v=805db84789eb",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v6.mp4?v=e1359670ab9e",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v6.jpg?v=902af33a4c1b"
     },
     {
@@ -295,7 +312,7 @@
       "section": "appendix",
       "reference_kind": "generated_video",
       "reference_label": "Generated video (VideoNeuMat)",
-      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v7.mp4?v=c39430f560f7",
+      "video": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v7.mp4?v=bae3ed531779",
       "poster": "preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/assets/baseline-comparisons/v7.jpg?v=c60bf019a798"
     }
   ]

@@ -240,7 +240,7 @@
   });
   async function load() {
     try {
-      const response = await fetch('preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.json?v=20261112-paper-only');
+      const response = await fetch('preview-e109810569923f1d89b33f5e7a37dd8fa24c5dae30449baf/baseline-comparisons.json?v=20261112-30fps-crf24');
       if (!response.ok) throw new Error('Baseline comparison manifest unavailable');
       data = await response.json();
       filters.replaceChildren();

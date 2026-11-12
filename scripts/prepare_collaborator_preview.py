@@ -31,6 +31,8 @@ def main():
     assert source != REPO, "Use the local preview checkout as the source"
     baseline = json.loads((source / "site/baseline-comparisons.json").read_text())
     bindings = json.loads((source / "docs/baseline-comparisons-receipt.json").read_text())
+    assert baseline["video_encoding"] == bindings["video_encoding"]
+    assert bindings["video_encoding"]["fps"] == 30 and bindings["video_encoding"]["crf"] == 24
     assert len(baseline["items"]) == len(bindings["items"]) == 27
     assert all(row["section"] in {"main", "appendix"} for row in baseline["items"])
     assert {row["id"] for row in baseline["items"]} == {row["id"] for row in bindings["items"]}
@@ -72,6 +74,7 @@ def main():
         "access": "Unlisted public link; no password authentication",
         "homepage_sha256": sha(SITE / "index.html"),
         "source_manifest_sha256": bindings["source_manifest_sha256"],
+        "video_encoding": bindings["video_encoding"],
         "excluded_tags": bindings["excluded_tags"],
         "items": bindings["items"],
         "assets": assets,
