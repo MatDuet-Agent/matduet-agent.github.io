@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the unlisted preview, its bound assets, and its isolated entry point."""
+"""Validate the approved preview and its optional public homepage release."""
 import hashlib
 import json
 from pathlib import Path
@@ -12,13 +12,53 @@ REPO = Path(__file__).resolve().parents[1]
 SITE = REPO / "site"
 
 
+def validate_public_release(preview):
+    release = json.loads((REPO / "docs/baseline-comparisons-release.json").read_text())
+    assert release["source_preview_receipt_sha256"] == hashlib.sha256(
+        (REPO / "docs/collaborator-preview.json").read_bytes()
+    ).hexdigest()
+    for key in ("source_manifest_sha256", "video_encoding", "excluded_tags", "items"):
+        assert release[key] == preview[key], key
+    for relative, checksum in release["assets"].items():
+        assert hashlib.sha256((SITE / relative).read_bytes()).hexdigest() == checksum, relative
+
+    slug = preview["slug"]
+    expected = json.loads((SITE / slug / "baseline-comparisons.json").read_text())
+    for row in expected["items"]:
+        for key in ("video", "poster"):
+            row[key] = row[key].removeprefix(slug + "/")
+            relative = row[key].split("?")[0]
+            assert release["assets"][relative] == preview["assets"][slug + "/" + relative]
+    assert json.loads((SITE / "baseline-comparisons.json").read_text()) == expected
+    assert set((SITE / "assets/baseline-comparisons").iterdir()) == {
+        SITE / row[key].split("?")[0] for row in expected["items"] for key in ("video", "poster")
+    }
+    for name in ("baseline-comparisons.css", "video-gallery.js", "comparison-gallery.js"):
+        assert (SITE / name).read_bytes() == (SITE / slug / name).read_bytes(), name
+    assert (SITE / "baseline-comparisons.js").read_text() == (
+        SITE / slug / "baseline-comparisons.js"
+    ).read_text().replace(slug + "/", "")
+
+    html = (SITE / preview["page"]).read_text()
+    for name in ("baseline-comparisons.css", "baseline-comparisons.js", "video-gallery.js", "comparison-gallery.js"):
+        html = html.replace(slug + "/" + name, name)
+    html = html.replace("https://matduet-agent.github.io/" + preview["page"], "https://matduet-agent.github.io/")
+    html = html.replace("video-gallery.js?v=20260926-dataset-headings", "video-gallery.js?v=20261112-baseline-dialog")
+    html = html.replace("comparison-gallery.js?v=20260921-grid", "comparison-gallery.js?v=20261112-baseline-dialog")
+    assert (SITE / "index.html").read_text() == html
+    print("Validated the public homepage against the approved preview, including all 27 videos and posters.")
+
+
 def main():
     receipt = json.loads((REPO / "docs/collaborator-preview.json").read_text())
     slug = receipt["slug"]
     page = Page(receipt["page"])
-    assert hashlib.sha256((SITE / "index.html").read_bytes()).hexdigest() == receipt["homepage_sha256"]
-    assert slug not in (SITE / "index.html").read_text()
-    assert 'id="baseline-comparisons"' not in (SITE / "index.html").read_text()
+    if (REPO / "docs/baseline-comparisons-release.json").exists():
+        validate_public_release(receipt)
+    else:
+        assert hashlib.sha256((SITE / "index.html").read_bytes()).hexdigest() == receipt["homepage_sha256"]
+        assert slug not in (SITE / "index.html").read_text()
+        assert 'id="baseline-comparisons"' not in (SITE / "index.html").read_text()
     for relative, checksum in receipt["assets"].items():
         assert relative == receipt["page"] or relative.startswith(slug + "/"), relative
         assert hashlib.sha256((SITE / relative).read_bytes()).hexdigest() == checksum, relative
@@ -53,7 +93,7 @@ def main():
             expected_media.add(SITE / relative)
     assert expected_media == set((SITE / slug / "assets/baseline-comparisons").iterdir())
     assert len(expected_media) == 54
-    print("Validated the unlisted page, 27 cases at 30 fps / CRF 24, 54 bound media assets, and preserved homepage.")
+    print("Validated the unlisted page, 27 cases at 30 fps / CRF 24, and 54 bound media assets.")
 
 
 if __name__ == "__main__":

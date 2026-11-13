@@ -252,6 +252,19 @@ and enforce the one-billion-byte budget across the complete site.
 
 ## Privacy and deployment
 
+The November 12, 2026 homepage release promotes the collaborator-approved baseline
+section to `#baseline-comparisons`, after the existing galleries. It contains
+27 paper and supplementary cases (E1 and E2 excluded), with six panels per row
+and the original generated video as the leftmost reference for V1–V7. The
+3128 × 672 delivery videos retain all 81 frames at 30 fps, H.264 High / yuv420p,
+CRF 24, medium preset, and faststart. Publication copies the approved videos and
+posters without re-encoding or changing source shaders, displacement, or display
+gains. `docs/baseline-comparisons-release.json` binds the public files to the
+approved preview; `validate_collaborator_preview.py` checks both releases.
+The previous unlisted preview remains valid. Only the homepage and its gallery
+scripts change; existing material and paired-video assets remain bound to their
+original receipts. Versioned script URLs refresh the shared dialog pause behavior.
+
 - Keep the website repository private under the organization's GitHub Team plan.
   The GitHub Pages website itself is publicly accessible.
 - Use `MatDuet Agent <matduet-agent@users.noreply.github.com>` as the repository-local

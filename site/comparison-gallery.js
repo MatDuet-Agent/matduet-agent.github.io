@@ -32,7 +32,7 @@
   }
   function shouldPlay(video) {
     return video.isConnected && visible.has(video) && !manuallyPaused.has(video) &&
-      !document.hidden && !dialog.open;
+      !document.hidden && !document.querySelector('dialog[open]');
   }
   function sync(video) {
     video.autoplay = shouldPlay(video);
@@ -53,7 +53,9 @@
   }, { threshold: .1 });
   function syncVisible() { visible.forEach(sync); }
   document.addEventListener('visibilitychange', syncVisible);
-  new MutationObserver(syncVisible).observe(dialog, { attributes: true, attributeFilter: ['open'] });
+  document.querySelectorAll('dialog').forEach(modal => {
+    new MutationObserver(syncVisible).observe(modal, { attributes: true, attributeFilter: ['open'] });
+  });
 
   function rowCard(row) {
     const article = node('article', 'vg-row');

@@ -1,0 +1,319 @@
+{
+  "schema": "matduet_baseline_comparisons.v1",
+  "video_encoding": {
+    "codec": "h264",
+    "encoder": "libx264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "preset": "medium",
+    "crf": 24,
+    "fps": 30,
+    "frames": 81,
+    "dimensions": [
+      3128,
+      672
+    ],
+    "duration_seconds": 2.7,
+    "faststart": true,
+    "frame_policy": "All 81 source frames retained in order; no interpolation, duplication, or dropping."
+  },
+  "items": [
+    {
+      "id": "b1",
+      "tag": "B1",
+      "title": "Colorful dot pattern",
+      "dataset": "Blender",
+      "section": "main",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (source shader)",
+      "video": "assets/baseline-comparisons/b1.mp4?v=2ca1463bfa20",
+      "poster": "assets/baseline-comparisons/b1.jpg?v=ba36b51ee6a7"
+    },
+    {
+      "id": "s3",
+      "tag": "S3",
+      "title": "Rusty tread plate",
+      "dataset": "Substance",
+      "section": "main",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (normal maps)",
+      "video": "assets/baseline-comparisons/s3.mp4?v=6b39cb4ef07b",
+      "poster": "assets/baseline-comparisons/s3.jpg?v=0b1d70f41ddb"
+    },
+    {
+      "id": "r1",
+      "tag": "R1",
+      "title": "Polished wood",
+      "dataset": "Real",
+      "section": "main",
+      "reference_kind": "static",
+      "reference_label": "Input photo (static)",
+      "video": "assets/baseline-comparisons/r1.mp4?v=259250089e23",
+      "poster": "assets/baseline-comparisons/r1.jpg?v=d18dc7263423"
+    },
+    {
+      "id": "m1",
+      "tag": "M1",
+      "title": "Painted metal with rust",
+      "dataset": "MatSynth",
+      "section": "main",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (PBR + displacement)",
+      "video": "assets/baseline-comparisons/m1.mp4?v=50f49be62a99",
+      "poster": "assets/baseline-comparisons/m1.jpg?v=97b6c733457e"
+    },
+    {
+      "id": "v1",
+      "tag": "V1",
+      "title": "Carved ornamental relief",
+      "dataset": "VideoNeuMat",
+      "section": "main",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v1.mp4?v=240c0f252da1",
+      "poster": "assets/baseline-comparisons/v1.jpg?v=7e63d21db3b8"
+    },
+    {
+      "id": "m2",
+      "tag": "M2",
+      "title": "Dark stone tiles",
+      "dataset": "MatSynth",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (PBR + displacement)",
+      "video": "assets/baseline-comparisons/m2.mp4?v=dc999d98dc95",
+      "poster": "assets/baseline-comparisons/m2.jpg?v=3e6c2a6046b7"
+    },
+    {
+      "id": "m3",
+      "tag": "M3",
+      "title": "Wood grain",
+      "dataset": "MatSynth",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (PBR + displacement)",
+      "video": "assets/baseline-comparisons/m3.mp4?v=338ad4644f5a",
+      "poster": "assets/baseline-comparisons/m3.jpg?v=bb9f756cf4ac"
+    },
+    {
+      "id": "m4",
+      "tag": "M4",
+      "title": "Parquet flooring",
+      "dataset": "MatSynth",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (PBR + displacement)",
+      "video": "assets/baseline-comparisons/m4.mp4?v=d364b13bb0b1",
+      "poster": "assets/baseline-comparisons/m4.jpg?v=5814a9ad1b4d"
+    },
+    {
+      "id": "m5",
+      "tag": "M5",
+      "title": "Glossy red tiles",
+      "dataset": "MatSynth",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (PBR + displacement)",
+      "video": "assets/baseline-comparisons/m5.mp4?v=2869ce16727c",
+      "poster": "assets/baseline-comparisons/m5.jpg?v=3a9371a18b61"
+    },
+    {
+      "id": "s1",
+      "tag": "S1",
+      "title": "Blue tiles",
+      "dataset": "Substance",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (normal maps)",
+      "video": "assets/baseline-comparisons/s1.mp4?v=de019310cee8",
+      "poster": "assets/baseline-comparisons/s1.jpg?v=2844b481e7e9"
+    },
+    {
+      "id": "s2",
+      "tag": "S2",
+      "title": "Staggered bricks",
+      "dataset": "Substance",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (normal maps)",
+      "video": "assets/baseline-comparisons/s2.mp4?v=daa79ea02f53",
+      "poster": "assets/baseline-comparisons/s2.jpg?v=bdd8bb08c244"
+    },
+    {
+      "id": "s4",
+      "tag": "S4",
+      "title": "Checkerboard carpet",
+      "dataset": "Substance",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (normal maps)",
+      "video": "assets/baseline-comparisons/s4.mp4?v=369cf84ab94b",
+      "poster": "assets/baseline-comparisons/s4.jpg?v=6a7e3f6adb4c"
+    },
+    {
+      "id": "s5",
+      "tag": "S5",
+      "title": "Concrete layers",
+      "dataset": "Substance",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (normal maps)",
+      "video": "assets/baseline-comparisons/s5.mp4?v=45b0e7ecaf99",
+      "poster": "assets/baseline-comparisons/s5.jpg?v=fca5528a746f"
+    },
+    {
+      "id": "b2",
+      "tag": "B2",
+      "title": "Galvanized zinc",
+      "dataset": "Blender",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (source shader)",
+      "video": "assets/baseline-comparisons/b2.mp4?v=d75abfd524ce",
+      "poster": "assets/baseline-comparisons/b2.jpg?v=5be963dfcc4e"
+    },
+    {
+      "id": "b3",
+      "tag": "B3",
+      "title": "Avocado skin",
+      "dataset": "Blender",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (source shader)",
+      "video": "assets/baseline-comparisons/b3.mp4?v=f2ec582a5ffc",
+      "poster": "assets/baseline-comparisons/b3.jpg?v=0d527d633942"
+    },
+    {
+      "id": "b4",
+      "tag": "B4",
+      "title": "Cheese",
+      "dataset": "Blender",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (source shader)",
+      "video": "assets/baseline-comparisons/b4.mp4?v=1446be806fe9",
+      "poster": "assets/baseline-comparisons/b4.jpg?v=df480e474487"
+    },
+    {
+      "id": "b5",
+      "tag": "B5",
+      "title": "Fine wood grain",
+      "dataset": "Blender",
+      "section": "appendix",
+      "reference_kind": "rendered_gt",
+      "reference_label": "GT (source shader)",
+      "video": "assets/baseline-comparisons/b5.mp4?v=8fd1a8798795",
+      "poster": "assets/baseline-comparisons/b5.jpg?v=15215b644761"
+    },
+    {
+      "id": "r3",
+      "tag": "R3",
+      "title": "Green ceramic tiles",
+      "dataset": "Real",
+      "section": "appendix",
+      "reference_kind": "static",
+      "reference_label": "Input photo (static)",
+      "video": "assets/baseline-comparisons/r3.mp4?v=18e1304103e6",
+      "poster": "assets/baseline-comparisons/r3.jpg?v=c6a1ab423dad"
+    },
+    {
+      "id": "r4",
+      "tag": "R4",
+      "title": "Weathered wood knot",
+      "dataset": "Real",
+      "section": "appendix",
+      "reference_kind": "static",
+      "reference_label": "Input photo (static)",
+      "video": "assets/baseline-comparisons/r4.mp4?v=31096655e9bb",
+      "poster": "assets/baseline-comparisons/r4.jpg?v=2952352e5ae8"
+    },
+    {
+      "id": "r5",
+      "tag": "R5",
+      "title": "Vertical wood grain",
+      "dataset": "Real",
+      "section": "appendix",
+      "reference_kind": "static",
+      "reference_label": "Input photo (static)",
+      "video": "assets/baseline-comparisons/r5.mp4?v=1e5ab6dad8fb",
+      "poster": "assets/baseline-comparisons/r5.jpg?v=36e59027283d"
+    },
+    {
+      "id": "r6",
+      "tag": "R6",
+      "title": "Scratched wood",
+      "dataset": "Real",
+      "section": "appendix",
+      "reference_kind": "static",
+      "reference_label": "Input photo (static)",
+      "video": "assets/baseline-comparisons/r6.mp4?v=3ba21f4b15f4",
+      "poster": "assets/baseline-comparisons/r6.jpg?v=afddeb2eaaf8"
+    },
+    {
+      "id": "v2",
+      "tag": "V2",
+      "title": "Orange peel",
+      "dataset": "VideoNeuMat",
+      "section": "appendix",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v2.mp4?v=58de8f87b57b",
+      "poster": "assets/baseline-comparisons/v2.jpg?v=10c3f82d959a"
+    },
+    {
+      "id": "v3",
+      "tag": "V3",
+      "title": "Faceted crystal",
+      "dataset": "VideoNeuMat",
+      "section": "appendix",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v3.mp4?v=01df14f8f20d",
+      "poster": "assets/baseline-comparisons/v3.jpg?v=a0346550e1b8"
+    },
+    {
+      "id": "v4",
+      "tag": "V4",
+      "title": "Moss",
+      "dataset": "VideoNeuMat",
+      "section": "appendix",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v4.mp4?v=828a09842317",
+      "poster": "assets/baseline-comparisons/v4.jpg?v=f0e2ba7a2b3e"
+    },
+    {
+      "id": "v5",
+      "tag": "V5",
+      "title": "Blue mosaic tiles",
+      "dataset": "VideoNeuMat",
+      "section": "appendix",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v5.mp4?v=ba31cce1212b",
+      "poster": "assets/baseline-comparisons/v5.jpg?v=3825c1d685c1"
+    },
+    {
+      "id": "v6",
+      "tag": "V6",
+      "title": "Iridescent wing",
+      "dataset": "VideoNeuMat",
+      "section": "appendix",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v6.mp4?v=e1359670ab9e",
+      "poster": "assets/baseline-comparisons/v6.jpg?v=902af33a4c1b"
+    },
+    {
+      "id": "v7",
+      "tag": "V7",
+      "title": "Brown leather",
+      "dataset": "VideoNeuMat",
+      "section": "appendix",
+      "reference_kind": "generated_video",
+      "reference_label": "Generated video (VideoNeuMat)",
+      "video": "assets/baseline-comparisons/v7.mp4?v=bae3ed531779",
+      "poster": "assets/baseline-comparisons/v7.jpg?v=c60bf019a798"
+    }
+  ]
+}

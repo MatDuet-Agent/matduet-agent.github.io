@@ -29,6 +29,7 @@ the video gallery require JavaScript.
 - `site/video-gallery.js` and `site/video-gallery.css`: material cards, search, video playback, graph zoom, and responsive styling.
 - `site/video-gallery.json`: selected public material data without review metadata.
 - `site/comparison-gallery.js`, `.css`, and `.json`: selected VideoNeuMat generated-video / MatDuet comparisons at the bottom of the page, with a searchable complete page.
+- `site/baseline-comparisons.js`, `.css`, and `.json`: the 27 approved paper and supplementary comparisons on the homepage.
 - `site/assets/`: anonymous images, videos, shader graphs, Blender downloads, and favicon.
 - `scripts/import_video_gallery.py`: import a version-matched author selection.
 - `scripts/validate_video_gallery.py`: verify the public release before deployment.
@@ -43,10 +44,12 @@ the video gallery require JavaScript.
 
 ## Deployment
 
-The revised baseline comparison page is published only at an unlisted random
-URL for collaborator review. The existing homepage is preserved. See
-`docs/collaborator-preview.md` and the private receipt for the URL and update
-instructions. The long URL is not password authentication.
+Following collaborator review and the author's publication approval, the revised
+homepage includes all 27 paper and supplementary baseline comparisons. The
+previous unlisted review URL remains available. See `docs/collaborator-preview.md`
+for the review history; `docs/baseline-comparisons-release.json` binds the public
+homepage and its assets to the approved preview. The long review URL is not
+password authentication.
 
 The website repository is **private** and publishes a public website at
 <https://matduet-agent.github.io/> using the organization's GitHub Team plan.

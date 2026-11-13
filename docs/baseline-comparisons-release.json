@@ -1,0 +1,1624 @@
+{
+  "schema": "matduet_baseline_comparisons_release.v1",
+  "url": "https://matduet-agent.github.io/#baseline-comparisons",
+  "source_preview_commit": "94dbb02601eebbae644867e544721b1035fe647a",
+  "source_preview_receipt_sha256": "491797e34ce7a66913bea28be2cb7fe39183a671377f895b86c5a5a3f5305681",
+  "source_manifest_sha256": "8dfb2f66e0b525c2eff484f8fdab6dfdc9a3664711410b395a7a52e2fde1e8e7",
+  "video_encoding": {
+    "codec": "h264",
+    "encoder": "libx264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "preset": "medium",
+    "crf": 24,
+    "fps": 30,
+    "frames": 81,
+    "dimensions": [
+      3128,
+      672
+    ],
+    "duration_seconds": 2.7,
+    "faststart": true,
+    "frame_policy": "All 81 source frames retained in order; no interpolation, duplication, or dropping."
+  },
+  "excluded_tags": [
+    "E1",
+    "E2"
+  ],
+  "items": [
+    {
+      "id": "b1",
+      "case": {
+        "tag": "B1",
+        "dataset": "Blender44",
+        "case_id": "blenderkit-colorfull_dot_ar_f41421ed-b29a-4e20-822f-2b42e8bf5ef7-blender",
+        "section": "main"
+      },
+      "source_video_sha256": "b2e36f26540d359e6446a8d8c78a9868aa5c8392cc1f91dc2804861a9fb9e0bc",
+      "video_sha256": "2ca1463bfa20e166b5e220d1b742a43e17787895c2bb5a2a65dbdf28769c84d4",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "ae30915c4ad991271774d553f5fb32301091911663e8ca10ef999599df5aa06c",
+          "display_gain": 1.316461
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "8351a9252282e7e426dd6cba97699068dc23364d4f2abd287c754ac201afefb6",
+          "display_gain": 1.166178
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "88f90b2611c76bcc589b53b075e5dfca391c83cd1596746f803fdc17148cb375",
+          "display_gain": 0.955682
+        },
+        {
+          "method": "viga",
+          "program_sha256": "48448d8654b17c2a788b95860a14cbc362552625607fedb79fb5c6497fdd1fba",
+          "display_gain": 1.033227
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "3e3619eb5a80b8bd6e6ac246a9fcf2f58584897606a0373a1cce0732e166e6bb",
+          "display_gain": 1.039394
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (source shader)",
+        "sha256": "f887cca12a41310ed9e561a7102a90e63e91253ca4dacd8a9b3035caedc28839",
+        "display_gain": 1.0,
+        "geometry_policy": "Original source shader; no displacement output.",
+        "plan_sha256": "2aa147d1c0bdbd33c00262db665a0ec1f80f5b66964414ecb59668572ed743ec"
+      },
+      "assets": {
+        "assets/baseline-comparisons/b1.mp4": "2ca1463bfa20e166b5e220d1b742a43e17787895c2bb5a2a65dbdf28769c84d4",
+        "assets/baseline-comparisons/b1.jpg": "ba36b51ee6a741d505eb35f0bdc44145a612cc7fc548762b3843f88df291458c"
+      }
+    },
+    {
+      "id": "s3",
+      "case": {
+        "tag": "S3",
+        "dataset": "Substance64",
+        "case_id": "rusty_metal",
+        "section": "main"
+      },
+      "source_video_sha256": "a439f8969511eb9b8a0606904ed73c76aa4dd903abeb33797a0bdb1eaa7543e8",
+      "video_sha256": "6b39cb4ef07bcd7fe8cf16963f71c6ea0af0094198b47534924ac0a85513756f",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "737255e58e0982ddb4e14a1617d37e40b4763ae83417ebe856108db2fc4a8744",
+          "display_gain": 1.675098
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "de09350bd88f6f376615df11dc5d7fd60f03cd97e083a59c65b2a1316fe1b0c2",
+          "display_gain": 1.25085
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "7342ff66c3c965903442dfb348d3e6945beb81e20c74e2f83ad1b54fc5e45d28",
+          "display_gain": 1.214121
+        },
+        {
+          "method": "viga",
+          "program_sha256": "895741cf0d3ff2e15c2673c07bf4931fe4205deba95bd8433df3a2b3c6d941df",
+          "display_gain": 0.725665
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "43e7e5b8561dca6e12944cacbe94b2e4ac4fb1dc592abf0d70e5257b72749c1f",
+          "display_gain": 1.165009
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (normal maps)",
+        "sha256": "329345356edcb6cfdb81e3f5f1ec4e92781b9bdb45a217f2ef0131bbd4560b6d",
+        "display_gain": 1.0,
+        "geometry_policy": "Original bundle normal-map policy; no calibrated height scale; height and AO disconnected.",
+        "plan_sha256": "2aa147d1c0bdbd33c00262db665a0ec1f80f5b66964414ecb59668572ed743ec"
+      },
+      "assets": {
+        "assets/baseline-comparisons/s3.mp4": "6b39cb4ef07bcd7fe8cf16963f71c6ea0af0094198b47534924ac0a85513756f",
+        "assets/baseline-comparisons/s3.jpg": "0b1d70f41ddb24483c3a8361224e9cd6b32e65bcba1f8f1ee6e8899a0c4e3182"
+      }
+    },
+    {
+      "id": "r1",
+      "case": {
+        "tag": "R1",
+        "dataset": "Real64",
+        "case_id": "match2020_fig01_c03",
+        "section": "main"
+      },
+      "source_video_sha256": "4ed417a70349be4b0c2b7eeb04fcdb1df7e33ed0bb64bb0d1cd299a88a3fec9e",
+      "video_sha256": "259250089e23e8346380c04410199a6203a3b94bf3116b5640d27fea3a227dc2",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "5ce95a58c9787b6a7ba61bc593822fddd6d4b25540ab09217438344da8e7fa6f",
+          "display_gain": 0.578549
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "debc4837354bf8ed03b1d3cc2ed62469f6ee43129103076651522d3bbf2e8c39",
+          "display_gain": 0.94573
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "b33441909277239a9ce2c9c42bc6b43f942a2a6c2a9f7ff4d470e7b03701c027",
+          "display_gain": 0.60414
+        },
+        {
+          "method": "viga",
+          "program_sha256": "7872617155a57c670a11f7e41784a0556b02ebd6ccdef52b96043140db6b1ef7",
+          "display_gain": 0.513095
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "d777bda7b3c7fe6da05e9fa6acec78d72faff7a517d5fea43fd0da498ca5d322",
+          "display_gain": 0.80478
+        }
+      ],
+      "reference": {
+        "kind": "static",
+        "label": "Input photo (static)",
+        "sha256": "8ce92eb42598f6b4cf60bea1e4ce787d4080c5b719db89941b47d9353be07ed3"
+      },
+      "assets": {
+        "assets/baseline-comparisons/r1.mp4": "259250089e23e8346380c04410199a6203a3b94bf3116b5640d27fea3a227dc2",
+        "assets/baseline-comparisons/r1.jpg": "d18dc7263423a022f847243ba77ac37117037f97e51b03458f18da740cb01ce5"
+      }
+    },
+    {
+      "id": "m1",
+      "case": {
+        "tag": "M1",
+        "dataset": "MatSynth",
+        "case_id": "acg_painted_metal_015",
+        "section": "main"
+      },
+      "source_video_sha256": "c74a500e714352c326561519d857587d69e338f76c743e9c233f8909ba8594f1",
+      "video_sha256": "50f49be62a990d1cecbce2d40d2276affbee4b410fded4c82c351b8f9c6b0980",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "b16606fc470a235ae5e42d42bc3a4e8a9186589d04c0a44dd98e743e089530a9",
+          "display_gain": 1.702751
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "f8b119ca807af6e7823abf6b11b05616ea33d2e90394873b00cb7fb971cd4ca5",
+          "display_gain": 1.633795
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "7f2a054142cff21be531040936db58d8a66b8db802e0fed06ab5eb93d0e9ae1a",
+          "display_gain": 1.177585
+        },
+        {
+          "method": "viga",
+          "program_sha256": "d05461205f96213f169214dfb04dc18067b0dbf505899c3acb70dcef6ce029ea",
+          "display_gain": 1.126134
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "9baeafcb66a2d2c250bdd88a03c7bb5fc8d1a90ff1910d64c01a5040b2e588af",
+          "display_gain": 1.251176
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (PBR + displacement)",
+        "sha256": "054792fd87e4d3eabafa068fb4384bf21488bc892d47ef4cd366707730720423",
+        "display_gain": 1.0,
+        "geometry_policy": "Original official PBR maps; metadata displacement scale 0.0071000000461936 and midlevel 0.2712000012397766; minimum roughness 0.15.",
+        "plan_sha256": "2aa147d1c0bdbd33c00262db665a0ec1f80f5b66964414ecb59668572ed743ec"
+      },
+      "assets": {
+        "assets/baseline-comparisons/m1.mp4": "50f49be62a990d1cecbce2d40d2276affbee4b410fded4c82c351b8f9c6b0980",
+        "assets/baseline-comparisons/m1.jpg": "97b6c733457e64a020398155c96783261aef646fe0d08d9a17c64ed5398eb7fc"
+      }
+    },
+    {
+      "id": "v1",
+      "case": {
+        "tag": "V1",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0002_seed0_v3",
+        "section": "main"
+      },
+      "source_video_sha256": "0095579c18c2102472ab5bdd1265dc2795d754ad2781db4ced4fb75e824e2f2a",
+      "video_sha256": "240c0f252da1e50418abc77afdf6e29d51e407f69b22690d74d79d022a46af07",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "4b102782413f785654f4ea1c007b73c6278254ebcb284ed87a9610afff253de5",
+          "display_gain": 0.962061
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "289b690c1e3ad5e44b8950f8bb3e144e142cbced263bec18a701c699a63e561f",
+          "display_gain": 1.260052
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "9d5ea3e180baec8b2656ed58d69aa7114f60f53cbcddbac9141d2bb94d606afb",
+          "display_gain": 0.806444
+        },
+        {
+          "method": "viga",
+          "program_sha256": "9aac36d71c888f49263dc4765d5b8f32368a0d04ce6ebdd46aa3b7f3fb8d613a",
+          "display_gain": 0.821231
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "533d4fb99347b20c3dc44eb01047d6c8362973a1089f44a00d553f28479d72eb",
+          "display_gain": 0.987981
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "1e7f89e33190d78c6baadc4d849ad7d911f04578f383a61b0f47a7496f79482c",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0002_seed0_v3_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v1.mp4": "240c0f252da1e50418abc77afdf6e29d51e407f69b22690d74d79d022a46af07",
+        "assets/baseline-comparisons/v1.jpg": "7e63d21db3b891cff09bac59abf8b410bb511796608bff008850a897dfc708c3"
+      }
+    },
+    {
+      "id": "m2",
+      "case": {
+        "tag": "M2",
+        "dataset": "MatSynth",
+        "case_id": "acg_tiles_017",
+        "section": "appendix"
+      },
+      "source_video_sha256": "9083a401d93d25ec42e950d6866c249feb14836862e5212817855ad65a231717",
+      "video_sha256": "dc999d98dc954992d16fdfd67f407bb8aee0a5dcfac35104596fcd2842115b7e",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "f86f6d49e2a46428c2a30193d881532ba44a70495e3893d3f731842dfc24e29b",
+          "display_gain": 2.677731
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "d242ee2bac5029037bd7af19035cd88edc164dbee1c616b7dbf84770258f38b9",
+          "display_gain": 1.17228
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "1b87c1ba07d683635d0bd26c4cf52b7a7bdda8383e7430a0da9166ce804a656f",
+          "display_gain": 1.087727
+        },
+        {
+          "method": "viga",
+          "program_sha256": "79324e2d648d03ca2985d4a431f9e454843816bd3c040acd7f18b3f4a1978e02",
+          "display_gain": 0.800708
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "dbf54b4f625fa79a840e89d2a027c0041796fb67aef846869b64edd78e10049b",
+          "display_gain": 1.142299
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (PBR + displacement)",
+        "sha256": "8bf3167575ddfbf8419218eb505ab93c7b35a2440d38cb08ef46826e058e8e57",
+        "display_gain": 1.0,
+        "geometry_policy": "Original official PBR maps; metadata displacement scale 0.02810000069439411 and midlevel 0.5958999991416931; minimum roughness 0.15.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/m2.mp4": "dc999d98dc954992d16fdfd67f407bb8aee0a5dcfac35104596fcd2842115b7e",
+        "assets/baseline-comparisons/m2.jpg": "3e6c2a6046b7fb8397a975ba6c2f525608aefef4682c0315b250fdc9ec7e41c0"
+      }
+    },
+    {
+      "id": "m3",
+      "case": {
+        "tag": "M3",
+        "dataset": "MatSynth",
+        "case_id": "acg_wood_026",
+        "section": "appendix"
+      },
+      "source_video_sha256": "4010a77cef5c77d077e6603bb86e2ee88ccde9706a584121f336835ed2a6f54f",
+      "video_sha256": "338ad4644f5a74ee82886913b010de4f76a71b0ec81d01bac96dd6449dd62353",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "33092eadb6da335b99b200a7855e3711cf1bb892c5b7bfb2deb767738a5fec7a",
+          "display_gain": 2.809375
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "5cd8543356827841d349dc98824ae499afd07c6bc2b0db3781a6a94cd2d8bda9",
+          "display_gain": 1.353523
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "06d3abdb0f292b7ff129016dd7a67d7e0f467ba17690f5255273585bce6e38e2",
+          "display_gain": 1.372541
+        },
+        {
+          "method": "viga",
+          "program_sha256": "4e1fc3fffa579923ebe481dfc4bcf0351092362319483404c4c034545876b3b3",
+          "display_gain": 1.35032
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "85e7e470bcbed2fad3e609c4636f06415d20803251014906d4955fb82569a68e",
+          "display_gain": 1.675168
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (PBR + displacement)",
+        "sha256": "757dbc8ed7faeb426650e8e3a8b007daa68aebea515d1ddf71988ac567871b4f",
+        "display_gain": 1.0,
+        "geometry_policy": "Original official PBR maps; metadata displacement scale 9.999999747378752e-05 and midlevel 0.4426000118255615; minimum roughness 0.15.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/m3.mp4": "338ad4644f5a74ee82886913b010de4f76a71b0ec81d01bac96dd6449dd62353",
+        "assets/baseline-comparisons/m3.jpg": "bb9f756cf4acc7b6689a80684c86656e887adb8caca6259120a30c53fb218398"
+      }
+    },
+    {
+      "id": "m4",
+      "case": {
+        "tag": "M4",
+        "dataset": "MatSynth",
+        "case_id": "acg_wood_floor_060",
+        "section": "appendix"
+      },
+      "source_video_sha256": "9a0fe8d9b7c1cc607a1ada151b22cbb9e16f25214eb13cb9b4c66a30112067e3",
+      "video_sha256": "d364b13bb0b1b1d691e428998e8ee73dc3fcc1ba49e2485f49c7d1db28cb947a",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "36ab3a17645c3c54ea057705e1eea6fd9ddfa020ff3c81316b1a19d3074888bb",
+          "display_gain": 1.116369
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "a25913f8e34b640bef460c2dd2b5280ebfeba775a3b450df476b4492a5c3f93a",
+          "display_gain": 1.358495
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "74e6f5567f1890c6c724606f43930847a643514d6648aaf50bd2104fccdcbb50",
+          "display_gain": 1.038421
+        },
+        {
+          "method": "viga",
+          "program_sha256": "39e1cbb9b202c9fb75932dcc143f409bc20bacdeef293bc0ba62629d9e6dcb03",
+          "display_gain": 1.045443
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "6917c11c12f93e94659b6d875c65e31704ec143924e5878cb226a9525e227750",
+          "display_gain": 1.311541
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (PBR + displacement)",
+        "sha256": "9e0fd72c7c128a6b7dba5a9608fd8f48222a4a1bc3a2461547f543033b129dfe",
+        "display_gain": 1.0,
+        "geometry_policy": "Original official PBR maps; metadata displacement scale 9.999999747378752e-05 and midlevel 0.7430999875068665; minimum roughness 0.15.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/m4.mp4": "d364b13bb0b1b1d691e428998e8ee73dc3fcc1ba49e2485f49c7d1db28cb947a",
+        "assets/baseline-comparisons/m4.jpg": "5814a9ad1b4d38a76f1ca6dbe3f10f0b25e54a524b7c11a426f2f80de0b8aa35"
+      }
+    },
+    {
+      "id": "m5",
+      "case": {
+        "tag": "M5",
+        "dataset": "MatSynth",
+        "case_id": "js_tiles_001",
+        "section": "appendix"
+      },
+      "source_video_sha256": "e54aea1f80443e20cd9b19b6d3fea8d805bee28c4d8439885701cbd2d0441409",
+      "video_sha256": "2869ce16727cac3a873a59c3407cb7170ef852ae82276dd1dc9cfa16a80892cc",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "130dcf532e737bc6237eb25088be0b37b999c436dfd0b1b75ab669b94d9579d9",
+          "display_gain": 0.44979
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "f6a6c444bce0746bf0e9694f243f4f387945014995bce5d025b72e9b80acd2e5",
+          "display_gain": 0.414475
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "2383d72dc9ff6b761eeecd7dbffd488e92cafa242f946eeadce892d404a13b2f",
+          "display_gain": 0.627779
+        },
+        {
+          "method": "viga",
+          "program_sha256": "2bd0b44afa39a7d90e507bd3a0a5762345d2c56ef749478e36b0323780d625f0",
+          "display_gain": 0.679542
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "b9e27b1593025d1be1094522f04d7171e39e8f57ba57c0939f028c26022a36a2",
+          "display_gain": 0.973017
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (PBR + displacement)",
+        "sha256": "cea23b11c6b44a68a568142aa3c6e76062ef1250e535ba829f16a7708bf2c0ef",
+        "display_gain": 1.0,
+        "geometry_policy": "Original official PBR maps; metadata displacement scale 0.009999999776482582 and midlevel 0.9160000085830688; minimum roughness 0.15.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/m5.mp4": "2869ce16727cac3a873a59c3407cb7170ef852ae82276dd1dc9cfa16a80892cc",
+        "assets/baseline-comparisons/m5.jpg": "3a9371a18b610f15561a348c4cf6ffe69974de6a654d10a0beeb35d4f4d5ff6e"
+      }
+    },
+    {
+      "id": "s1",
+      "case": {
+        "tag": "S1",
+        "dataset": "Substance64",
+        "case_id": "blue_tiles",
+        "section": "appendix"
+      },
+      "source_video_sha256": "79ddd6275224d47b0c24c81b4dbd546ec87416fb90e44e3910fc64cf4f9ca592",
+      "video_sha256": "de019310cee80936b4088394a4880dee2666ed7239a53630ea3906389e6cdfdf",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "5c8fb943173ff956ef9641038af376c8c9d021c8915c477c174af7ff11971fd7",
+          "display_gain": 1.6263
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "eb1a8f5c9675aa77ffd3cdd10c430336798931a2069e513ee0bc7e476e4aded4",
+          "display_gain": 1.474204
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "5b38d952cc7b3d497c4e50fe63961315826ab36d88313026bc51a02f467b5faa",
+          "display_gain": 1.22283
+        },
+        {
+          "method": "viga",
+          "program_sha256": "8490870f3023605acbd1314848a058f97595e620196c3582087f6d260abf5e3d",
+          "display_gain": 1.515042
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "73ca20149ca0a72fa156d27877cb5422995de13630f54950505ffc353a21b31c",
+          "display_gain": 1.116091
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (normal maps)",
+        "sha256": "ae8171dc2a2b085ab6aa444e85b1510f4034e07eed096ab7c734020ab41cc32a",
+        "display_gain": 1.0,
+        "geometry_policy": "Original bundle normal-map policy; no calibrated height scale; height and AO disconnected.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/s1.mp4": "de019310cee80936b4088394a4880dee2666ed7239a53630ea3906389e6cdfdf",
+        "assets/baseline-comparisons/s1.jpg": "2844b481e7e923e868ab57158cd1bc320f7f277d56ea783b23c1eed4c27b30d9"
+      }
+    },
+    {
+      "id": "s2",
+      "case": {
+        "tag": "S2",
+        "dataset": "Substance64",
+        "case_id": "stylized_bricks",
+        "section": "appendix"
+      },
+      "source_video_sha256": "69823d2f7113186c48b82437417e0884da0c47ca34eaf280eba60ae2556bee0f",
+      "video_sha256": "daa79ea02f53d4859a63cbf057a2aa4d01688b31606e9ed9138060208021bde0",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "ba2ebc3fa517d463c67a95d8f29ced55cd8c87d88634d9c2f0efd2f6f47bca12",
+          "display_gain": 1.090822
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "59d373ee68b8b544d2f397d772f70f559513dcd1cb89fb7e19f047baa8878aa9",
+          "display_gain": 1.243638
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "314ac010e29d5a1cc73868a9cdc90041f500f14786782dd5aebe1cc9869fddad",
+          "display_gain": 0.838057
+        },
+        {
+          "method": "viga",
+          "program_sha256": "7692fb27a9c0f7ce6f3ed77a057220178d1f8fced46d0e37a8df4bcd75a1b049",
+          "display_gain": 1.036949
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "a98e0d5969a11a0ecb2a11fc3951b0fcb8f21b8e0886055438e6e8079c3e26f2",
+          "display_gain": 1.100244
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (normal maps)",
+        "sha256": "3de6ac9919840b1fc1d96c03f7b5c94d12db5dd3d50347539c50301aa493b24a",
+        "display_gain": 1.0,
+        "geometry_policy": "Original bundle normal-map policy; no calibrated height scale; height and AO disconnected.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/s2.mp4": "daa79ea02f53d4859a63cbf057a2aa4d01688b31606e9ed9138060208021bde0",
+        "assets/baseline-comparisons/s2.jpg": "bdd8bb08c24453dd25c9c6ea29ee089ce04c7ef79d0befbda1a3f67b3cf6df78"
+      }
+    },
+    {
+      "id": "s4",
+      "case": {
+        "tag": "S4",
+        "dataset": "Substance64",
+        "case_id": "office_carpet_tiles",
+        "section": "appendix"
+      },
+      "source_video_sha256": "9a0eb6c5d11cfedf9ba5a46943cf281b308c6f942a97ba9fb4fe8ea93f31f41a",
+      "video_sha256": "369cf84ab94b22cb27b3058e070937e9bd003c9697e33992163a4557f0209b8a",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "3c8c3e9fcb8bf72f48cfae6ff4ccb3715bd4b3f8762fe3f67d168ce42e8c9b17",
+          "display_gain": 1.93219
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "5ca707b71508b36a045a22ae30a078360d94b4d3674d25c2015b164085df48c1",
+          "display_gain": 1.312965
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "60f0f6eb82d9bb6ed86de3bd16e81d8e860174c245b74e350a5f11541403d818",
+          "display_gain": 1.046908
+        },
+        {
+          "method": "viga",
+          "program_sha256": "cba0796590568f48dc4a925678cb95542275770c1c53ca03b5334ff40cd97713",
+          "display_gain": 0.889899
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "6788705961a4e7a00664a133969d63801007566889cb7c77251905ed288fdc1e",
+          "display_gain": 1.052401
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (normal maps)",
+        "sha256": "6b894e7b1ef7ce21524d1aa299c219a085aefe2204ec943d7afdec34552bab11",
+        "display_gain": 1.0,
+        "geometry_policy": "Original bundle normal-map policy; no calibrated height scale; height and AO disconnected.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/s4.mp4": "369cf84ab94b22cb27b3058e070937e9bd003c9697e33992163a4557f0209b8a",
+        "assets/baseline-comparisons/s4.jpg": "6a7e3f6adb4cb63c41d57844e19a558394bd29b7531ec3bfea88ecc6d27c0521"
+      }
+    },
+    {
+      "id": "s5",
+      "case": {
+        "tag": "S5",
+        "dataset": "Substance64",
+        "case_id": "concrete_layers_stacked",
+        "section": "appendix"
+      },
+      "source_video_sha256": "b8cd69e3df26d7a0895d200e5f667cc2082ef4cbd2d5dc7e4fb950382891e0d9",
+      "video_sha256": "45b0e7ecaf9912a731ace069ff7e4c172a9f23e93f0d6238fd45e5e9db7e7751",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "7595f1a4894f3e2cc28e25eb4765b1d3ae15d5db2f3ce29dce6b2f88bfde2036",
+          "display_gain": 1.545027
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "7bb6fc032a1383e07b5e8cd70345b6d02c95d7144aba787f4273b50ea728dde5",
+          "display_gain": 1.315812
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "d59dffdf1693457f1e4d6f57241597e6c09b8e58849dd6d3c258674ad6321ae5",
+          "display_gain": 1.118458
+        },
+        {
+          "method": "viga",
+          "program_sha256": "3a755b3ebfe8f3f9d5acabc541c6434a841b2a1b3b81621b46ca3921d12bfdf4",
+          "display_gain": 1.077464
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "7d291e0c2a346f05e7880731b8466933f3efaeaec6459b8314eea65c9f63a240",
+          "display_gain": 1.070285
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (normal maps)",
+        "sha256": "7e866f506a8204c20087a4a4e682de5253a625f3821eb69e88546f794ba1e7d6",
+        "display_gain": 1.0,
+        "geometry_policy": "Original bundle normal-map policy; no calibrated height scale; height and AO disconnected.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/s5.mp4": "45b0e7ecaf9912a731ace069ff7e4c172a9f23e93f0d6238fd45e5e9db7e7751",
+        "assets/baseline-comparisons/s5.jpg": "fca5528a746f81ba1c6edddd33cc2fae708320b7a489a49b67ef9920a82b9dd3"
+      }
+    },
+    {
+      "id": "b2",
+      "case": {
+        "tag": "B2",
+        "dataset": "Blender44",
+        "case_id": "B3DMatPack1.2-ME_basic_zinc1-blender",
+        "section": "appendix"
+      },
+      "source_video_sha256": "735116fb5ff563a065ae08fe47fe375135398f28ab6c862dc97155a8c86562c9",
+      "video_sha256": "d75abfd524ce90580d4ea483d0d880f126586b75671dd19bb63de1a0c3f16121",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "1b27e5d5a49c9fdcd1cec6e18c9e5c398a544765d5f59e8dfa63c91eea535394",
+          "display_gain": 1.267528
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "bd29b2a185e4785080cd4109ea2319da05172b51e5852ab62c26d415372f8681",
+          "display_gain": 1.078658
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "edaeb6bfde8ca0073a54f43d11cb496f5d3eb04bc58c76cb4cb572562133a875",
+          "display_gain": 0.727745
+        },
+        {
+          "method": "viga",
+          "program_sha256": "c61500f87853030725af15166ce070bd086048c37c89d9f3ca5009e5cb75d994",
+          "display_gain": 0.620728
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "2e0af7ac1254025cfad5b6390b2689ffefd62afb3befdbee5ae0f118360ac226",
+          "display_gain": 1.094379
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (source shader)",
+        "sha256": "dc7dcb0d4185de8d255e8639a8618fbc6e16f7b8a53ee62851e7fd1922414a91",
+        "display_gain": 1.0,
+        "geometry_policy": "Exact original shader and native displacement connections retained.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/b2.mp4": "d75abfd524ce90580d4ea483d0d880f126586b75671dd19bb63de1a0c3f16121",
+        "assets/baseline-comparisons/b2.jpg": "5be963dfcc4e3fb3710c12cfba01ecd9c32d00c04973458e127b099876aba4ca"
+      }
+    },
+    {
+      "id": "b3",
+      "case": {
+        "tag": "B3",
+        "dataset": "Blender44",
+        "case_id": "blenderkit-avocado_6ed335ce-5faa-4adb-80ab-00b1afb02bbb-blender",
+        "section": "appendix"
+      },
+      "source_video_sha256": "977e42475c8370ecaea53bca438f8cfe9d26192f01a4fbc7e19bcd9bec5e215b",
+      "video_sha256": "f2ec582a5ffc12ffb52409b3785e94f1bf0abd0126138b942aa7ee616f279230",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "8c0fdc466c257fd15b6f08fec2d4087b43052e47d462b2a300e23ee477586680",
+          "display_gain": 2.584749
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "ec478e6a0b5dd1b5303dfd5847ee463ef3df913674237a0e57be96b8d4d7a1e2",
+          "display_gain": 1.046229
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "c99ff2a377385c16039022c91e8d0024192dacbc91dc29f5405870a76a4896fe",
+          "display_gain": 1.164296
+        },
+        {
+          "method": "viga",
+          "program_sha256": "0b75207078f4cbafab31bf06d1614fd3439e6b30998de5b976ff047e1b1dcb6c",
+          "display_gain": 1.346037
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "09aca62e4a1638b551eaade90802ff50807826e766fbf881b669402d7230c804",
+          "display_gain": 1.130879
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (source shader)",
+        "sha256": "a594036e2327782f4267803f91562f8f18dbabb463666f42efbbdf9e19415d7e",
+        "display_gain": 1.0,
+        "geometry_policy": "Exact original shader and native displacement connections retained.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/b3.mp4": "f2ec582a5ffc12ffb52409b3785e94f1bf0abd0126138b942aa7ee616f279230",
+        "assets/baseline-comparisons/b3.jpg": "0d527d6339422e8401fe6864b6295ccc69dae8742b2f852cf7a3f2bb679e60bd"
+      }
+    },
+    {
+      "id": "b4",
+      "case": {
+        "tag": "B4",
+        "dataset": "Blender44",
+        "case_id": "blenderkit-procedural_chees_a256b8f2-6d4a-49ad-8a6a-32520eeab5f6-blender",
+        "section": "appendix"
+      },
+      "source_video_sha256": "8e5ff1f7a807c7e88d8ea367a2c41fd1d3f4f0d910107fa22b534f1f5809e5bd",
+      "video_sha256": "1446be806fe94b3830bc4c40a9047f379f1fe92e7e9b2b6b16805049765e1f26",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "d370eb29b5e24265a569f35cf063935075fba3c5fb166630484ec0be3c2546e9",
+          "display_gain": 1.087349
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "10ea2fa8331fd3dfb77cf4e921fade0ca68e2b786744b4a9f12566c0023cadc5",
+          "display_gain": 1.088125
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "4729d6bd44432a197b276dbb7b5ba190982bd0e10e6b3ab166b90c7f76865929",
+          "display_gain": 1.028619
+        },
+        {
+          "method": "viga",
+          "program_sha256": "5182a7da444afbddbfd2bf24a46ab2c492006776b4ad226abfe534251731cb14",
+          "display_gain": 0.967567
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "db6919b55d4c4a3715bc19c4ea0a079648359f8c494a8c6241c7a574db0b7e82",
+          "display_gain": 1.128735
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (source shader)",
+        "sha256": "141389df7ab43db38662e3a115c8c0a05f120491b760a842efebce9c5de377d7",
+        "display_gain": 1.0,
+        "geometry_policy": "Exact original shader and native displacement connections retained.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/b4.mp4": "1446be806fe94b3830bc4c40a9047f379f1fe92e7e9b2b6b16805049765e1f26",
+        "assets/baseline-comparisons/b4.jpg": "df480e47448788b588af3265bb1ff87d2dac4298231b5076c4cf59519fa99888"
+      }
+    },
+    {
+      "id": "b5",
+      "case": {
+        "tag": "B5",
+        "dataset": "Blender44",
+        "case_id": "blenderkit-wood_procedural_18efd2de-5b7e-4fd5-b1ac-0e4d909d3187-blender",
+        "section": "appendix"
+      },
+      "source_video_sha256": "886cff277211605ffb5e3bf0305a45a04b33c15e3f6540fa88c70ad7186d110e",
+      "video_sha256": "8fd1a879879545127020000d8ef289bc7a6b898252bc8794b0c14169b3ce4706",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "c118a90cfb0dd99b4adadbfd7e2ce685d44e2d2be1c0ae4a3bc78f0f6997c549",
+          "display_gain": 3.667296
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "6fe7e0f1bf1bcba227ed8a2b4a5456824f0d3e034b53b9400dea38d4cfb95f58",
+          "display_gain": 1.349381
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "63eeced4626665b7d704eb3435af4d9030ae70d9b96f19addb4f998ff136ce56",
+          "display_gain": 0.965914
+        },
+        {
+          "method": "viga",
+          "program_sha256": "10c098649095c10d7ca3508a8977f2b2ab515153f17a7e91a9e1fdd3743f3d10",
+          "display_gain": 0.927572
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "c7127573cf8c93f5815a7e5c35b0518788a0cf94cd8562e142ac23fa22febfa6",
+          "display_gain": 1.097802
+        }
+      ],
+      "reference": {
+        "kind": "rendered_gt",
+        "label": "GT (source shader)",
+        "sha256": "3fc5e1691c62070846f24bafa8404bb3a78f100229e2cae3921844fad718837e",
+        "display_gain": 1.0,
+        "geometry_policy": "Exact original shader and native displacement connections retained.",
+        "plan_sha256": "1ae54c38796bd0b7648bb6609989aa901f409e6549e2fd19e1c331a050d23519"
+      },
+      "assets": {
+        "assets/baseline-comparisons/b5.mp4": "8fd1a879879545127020000d8ef289bc7a6b898252bc8794b0c14169b3ce4706",
+        "assets/baseline-comparisons/b5.jpg": "15215b644761e3fe14b91a9cd72646ddd44485eaf9f03f4363637807a525ab02"
+      }
+    },
+    {
+      "id": "r3",
+      "case": {
+        "tag": "R3",
+        "dataset": "Real64",
+        "case_id": "match2020_fig01_c11",
+        "section": "appendix"
+      },
+      "source_video_sha256": "01f4c4e8256b9be4abbebaa5f1f862ceb57631c3f581ecf827cb9e072b770ad7",
+      "video_sha256": "18e1304103e6d35542d85ab78a139d02698e264e76d07cd7b2fc6d69294b10ec",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "54bc7e0f875963cfdcd69c291901a3b84739619aedcf5d7a11c141c96544b4fe",
+          "display_gain": 1.39304
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "b5e0c791c567d4f46a583b2f5ae28886bfaef181463466aae25de20f57188286",
+          "display_gain": 0.971947
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "f5dac08478e0d1e8e1814bdcb088b39aa95c9023d0ebd668606be480767139a7",
+          "display_gain": 1.010944
+        },
+        {
+          "method": "viga",
+          "program_sha256": "8fc14c83180d1c8e6607e90ada701099f53d944e0c6bacb140189afba00a638e",
+          "display_gain": 1.005829
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "6082cade73cd8df28271c8788be842ab88c64fad7d635efabba669cd6b192180",
+          "display_gain": 0.992192
+        }
+      ],
+      "reference": {
+        "kind": "static",
+        "label": "Input photo (static)",
+        "sha256": "140951a05880b9b40182f484de33d39f05f72c58dcd064116157e00c1751f0f9"
+      },
+      "assets": {
+        "assets/baseline-comparisons/r3.mp4": "18e1304103e6d35542d85ab78a139d02698e264e76d07cd7b2fc6d69294b10ec",
+        "assets/baseline-comparisons/r3.jpg": "c6a1ab423dadb6785cb9ab0abcb0dfcdb2509506d44d427a9d6eaa27ca4e9ee2"
+      }
+    },
+    {
+      "id": "r4",
+      "case": {
+        "tag": "R4",
+        "dataset": "Real64",
+        "case_id": "photomat-8428108a3f102802",
+        "section": "appendix"
+      },
+      "source_video_sha256": "829216556f0e02f0d34f9740ac7ca3a208668878f9a92363722e07e7403d4a58",
+      "video_sha256": "31096655e9bb86b01e1791108e1bbba31e8ba66d1183dcbc2b625d92f267c6b5",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "69db82b65af1883e3a1bc501e0e8334baa1d789e8d32cdbbb550bdaccfb3729b",
+          "display_gain": 1.343841
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "f0cfb60e4a0a41bdbcbd97e61ae03166fd6d0121d6b419d8ccf33aed7bbc1494",
+          "display_gain": 1.007026
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "4b7e5b3e437b034775391987b7a4a48aa67919bf4ca5328d1d98a43734d6884b",
+          "display_gain": 0.881349
+        },
+        {
+          "method": "viga",
+          "program_sha256": "1d0bc08df0410b08b0da3178501ebed7a03cc1fa61cf9e32e03156a81b1ceba1",
+          "display_gain": 0.729704
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "b7fd7a48514a3b87756fdb7a53dfa740877513ef8701b3e82eff96f67bb80717",
+          "display_gain": 1.175965
+        }
+      ],
+      "reference": {
+        "kind": "static",
+        "label": "Input photo (static)",
+        "sha256": "f1e9490f34af246cc179059c45e7b524ba344622b058e6ae671b7871a3e300bf"
+      },
+      "assets": {
+        "assets/baseline-comparisons/r4.mp4": "31096655e9bb86b01e1791108e1bbba31e8ba66d1183dcbc2b625d92f267c6b5",
+        "assets/baseline-comparisons/r4.jpg": "2952352e5ae82cfcd2a93bfb09a7c3b7ab69b11cf239f8ca0bd2a66c24e5c339"
+      }
+    },
+    {
+      "id": "r5",
+      "case": {
+        "tag": "R5",
+        "dataset": "Real64",
+        "case_id": "photomat-1bbea419a4e6a997",
+        "section": "appendix"
+      },
+      "source_video_sha256": "7f85a13ee3e2cb23410a17eba4456cdcd7b93e4b7a16d45a2eee25373e5dd01f",
+      "video_sha256": "1e5ab6dad8fbbce520a217219f9450739e22759fadb73bd37439042d335cdfef",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "cac5f6636ab00e7b49964fc5c3ec0f34cca23175d4969d9899f9a221e81ca02b",
+          "display_gain": 1.742447
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "d216e534d9985e8d448cdec80b483d7b2f42bb198503e149ae516a7fee45812c",
+          "display_gain": 0.970732
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "b27112dcc19d24978e66ec39f9554f42844df83e45479ee4a8e9d146b30d2877",
+          "display_gain": 1.021135
+        },
+        {
+          "method": "viga",
+          "program_sha256": "2860a6580314330426b6c32d11a4423968e652d6f5f66794a701cdf0b753da0c",
+          "display_gain": 1.013141
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "4d9243d163372a2998a0f80a6d0c9a713228a39ad6e59c75b32e01a8834f91c9",
+          "display_gain": 0.96185
+        }
+      ],
+      "reference": {
+        "kind": "static",
+        "label": "Input photo (static)",
+        "sha256": "a087badcf6354ac19259e6821fb7dfacee1c52a924e2d5419aad5870f9b3e9f8"
+      },
+      "assets": {
+        "assets/baseline-comparisons/r5.mp4": "1e5ab6dad8fbbce520a217219f9450739e22759fadb73bd37439042d335cdfef",
+        "assets/baseline-comparisons/r5.jpg": "36e59027283da8c772ebce22e40b683459e12505bc2fea1b5f81eea39b5f860a"
+      }
+    },
+    {
+      "id": "r6",
+      "case": {
+        "tag": "R6",
+        "dataset": "Real64",
+        "case_id": "photomat-8ec946c27a99d00d",
+        "section": "appendix"
+      },
+      "source_video_sha256": "0e67fe87a4bd13041e30473f66d37387218549bd01312eb5012895a2d24b7857",
+      "video_sha256": "3ba21f4b15f432ff78e0f4f2739dd86c924e4bdac6b501ae9890a2a223f1d6fe",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "794983e7690a091608fcffce648dec5cd735349dcaec2d1be679206a04022698",
+          "display_gain": 1.314774
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "079f476ec17b8b17ef386d52381a3fcf7dcdd58de8be2a92bfb79d95296202d0",
+          "display_gain": 1.084033
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "36c567a53c3212ad2c96f41b7c86aed2c5eed747bf9ddc05d91c909649692e71",
+          "display_gain": 0.932794
+        },
+        {
+          "method": "viga",
+          "program_sha256": "d97d5d608c934b9f5cebde90f76fd53a9efe6bdc79835fc456b74a6230be6146",
+          "display_gain": 0.888896
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "5a0b23c3fb2850716d6b668368d92a9c0ef51e7dd87d29b5c1f75d8878cfa953",
+          "display_gain": 1.230672
+        }
+      ],
+      "reference": {
+        "kind": "static",
+        "label": "Input photo (static)",
+        "sha256": "672a23de8592c7a56792b9ec3959751dbc73ca28057b369b489309ce1da6ac91"
+      },
+      "assets": {
+        "assets/baseline-comparisons/r6.mp4": "3ba21f4b15f432ff78e0f4f2739dd86c924e4bdac6b501ae9890a2a223f1d6fe",
+        "assets/baseline-comparisons/r6.jpg": "afddeb2eaaf85f66c8895a2319893f5d02afa869c9405b8d6226b4356a50c11a"
+      }
+    },
+    {
+      "id": "v2",
+      "case": {
+        "tag": "V2",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0002_seed0_v4_1",
+        "section": "appendix"
+      },
+      "source_video_sha256": "22cc5f00e4028253553ce4ec6117b108a8afe9c84d9e3fce708a424a706b07ff",
+      "video_sha256": "58de8f87b57b809594fb84f077391468af6b581f34d283e9a5dbfa0024060ed3",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "44ac22c104dce02d816e1955fbb6b72454729a602dc6bf7d9b368953e301a66d",
+          "display_gain": 2.623763
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "2b6dfb33ab1f6a7f6bac858d7c6f796ccdc55674c5448d3e4d1852307df616f9",
+          "display_gain": 2.094997
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "575cadf36133e8dbfca986ef08ce97c6ea273e2fca6a72580e108a68160eea69",
+          "display_gain": 0.813568
+        },
+        {
+          "method": "viga",
+          "program_sha256": "b3d965b2a2f59ded9c943e68de49776877680d7f10b45599b5771a7548ba9f77",
+          "display_gain": 1.080447
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "c77c6732877457b154df71212e6e9760e34c4f761b7fc6c130bb3f2bf0b1730c",
+          "display_gain": 1.061197
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "65b3e883fc5335d0291d027e209e8317b111551e66fa0bf62841c057a1df087a",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0002_seed0_v4_1_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v2.mp4": "58de8f87b57b809594fb84f077391468af6b581f34d283e9a5dbfa0024060ed3",
+        "assets/baseline-comparisons/v2.jpg": "10c3f82d959a8d83e49447d87529f98a165bd5bd818b16fd4e0dae8e75c0958a"
+      }
+    },
+    {
+      "id": "v3",
+      "case": {
+        "tag": "V3",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0002_seed324_lora_9000iter_res1024_cfg5_1",
+        "section": "appendix"
+      },
+      "source_video_sha256": "748c594c30843983f97677f4be782519a6f1e2cddc585033ded360b33b9e93a2",
+      "video_sha256": "01df14f8f20dce5fb57ee82f21ac53ece1016e62e3d84e41044020ed5c4d82d0",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "e5723b9a452ff482524b640c00566eff5581143ae8c85e629980dee0645b9846",
+          "display_gain": 1.201528
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "f557fbb5842d30a1e57308122f835ead9bc9e2f83feebe964976df52c862c828",
+          "display_gain": 1.276358
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "5945e928edcad465cdc2c24463bc066e537921286d2c2a6b95dd3001278d4c96",
+          "display_gain": 0.747267
+        },
+        {
+          "method": "viga",
+          "program_sha256": "a42c7ca8bb24e98e379848ac8657f82ce1224d9e5ccf8272ac6d1c8c0d05e024",
+          "display_gain": 0.731374
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "c9193aca616306c1cb1576c1e840d2f70b1d57c6b76427d207b691d783ab2aaa",
+          "display_gain": 0.974854
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "40810b373290817e96acd0deadd09bcddca7ffb0b2465da6ce51940b2478157d",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0002_seed324_lora_9000iter_res1024_cfg5_1_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v3.mp4": "01df14f8f20dce5fb57ee82f21ac53ece1016e62e3d84e41044020ed5c4d82d0",
+        "assets/baseline-comparisons/v3.jpg": "a0346550e1b8e8a7e7637adefe990f9bc31acdc560f1ad9219e2604a44a1e520"
+      }
+    },
+    {
+      "id": "v4",
+      "case": {
+        "tag": "V4",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0004_seed0_v3",
+        "section": "appendix"
+      },
+      "source_video_sha256": "fa1fd0c6a9b7e12d22e36c28341a23d3d20e38d148830c43be3e5d3eb17f241d",
+      "video_sha256": "828a098423170b6a58ec4e059392882628d49de73e16d1143850e898f39833be",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "c69a085c6157d2cac532803dbe300a689b00e2d14f9ac684fa1880b73b300d59",
+          "display_gain": 3.425367
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "91b475327a09c28fe5d7df7899a322b2caa424cd65e035b6aa430d41648b3826",
+          "display_gain": 1.042117
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "0a02b7e50dac50d2d451a9a0bba383458117c84f107cb17264b07bd706acd4d3",
+          "display_gain": 0.938913
+        },
+        {
+          "method": "viga",
+          "program_sha256": "bfb06de9b2c2db7db5ffdd6b4aad7abdafa1ea0487c8cde9468f16961f33eab1",
+          "display_gain": 1.546124
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "a0030cdf639b1bc7225815824a1eb6c56d9e6a1bb215f7041df29df2da272f90",
+          "display_gain": 1.043913
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "33daeeb47a2ec1db3f3e42a7ccfcce6f49fcc284d16a0a0d2388888028db7811",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0004_seed0_v3_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v4.mp4": "828a098423170b6a58ec4e059392882628d49de73e16d1143850e898f39833be",
+        "assets/baseline-comparisons/v4.jpg": "f0e2ba7a2b3e60ffd1e737ea55d7d2d8afd643c1d1fd99a8d258934f19ca4820"
+      }
+    },
+    {
+      "id": "v5",
+      "case": {
+        "tag": "V5",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0004_seed99_comparisionlora",
+        "section": "appendix"
+      },
+      "source_video_sha256": "949089a89826c77e1e9be67c3b45f2d9b13d842d73f97f6e589770ccdd687514",
+      "video_sha256": "ba31cce1212bd12cc23402db9006a476632de5b590530d4d8e6d3ec956807c1a",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "1cf3819b805d45197f3ef9723c28cc12acbf7f8a35c076a5206f4c9f9682eae2",
+          "display_gain": 1.428257
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "5d03e29a7c62397e95797d6a288a641e376faf36218c296d4e3342b63293b984",
+          "display_gain": 1.068102
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "6c9f1ac9ee10a9be17fe57899ede4b50f2609c8dd7b0e137c83e2a555a47c9dd",
+          "display_gain": 0.928564
+        },
+        {
+          "method": "viga",
+          "program_sha256": "2372d561736c57a35bfa05410dafd07d86bc30b046b8c222ad4327c880faeb47",
+          "display_gain": 0.938559
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "92431cb8f685477e3480e942955e7aa3c831cc2c40b3f1a97a568b4be50e711c",
+          "display_gain": 0.966809
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "8b48d23c5ee87553c924e43b060989d84ed34978edfc7e488ae4e8a6c74e7822",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0004_seed99_comparisionlora_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v5.mp4": "ba31cce1212bd12cc23402db9006a476632de5b590530d4d8e6d3ec956807c1a",
+        "assets/baseline-comparisons/v5.jpg": "3825c1d685c1d26e5c5cb560ae3a50c20de681091e3408d4c2f6425e34986ecd"
+      }
+    },
+    {
+      "id": "v6",
+      "case": {
+        "tag": "V6",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0005_seed42_lora_9000iter_res1024_cfg5_vcomplex",
+        "section": "appendix"
+      },
+      "source_video_sha256": "805db84789eb38c732b0117552e1b9a76bb30fa075bf6e1436e7532fe5a84b36",
+      "video_sha256": "e1359670ab9ec9eea7cf1572fe4432c66e3c66ebcebd17a2f4257eb6e2d8fe34",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "3f1fdd789fd403ee57bc305fbbf6b8058b857c5e4972858bf7d3b7372623260e",
+          "display_gain": 28.612376
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "56e4f3a838cd7b3574b5122af89fef1b231a45749cd4bdb5f7e1f94e3961f5cb",
+          "display_gain": 2.242003
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "f03c545adc69cb7933db89c0d2d56ae4527fe345a89e7e7f821d48da22cbf5c7",
+          "display_gain": 1.054106
+        },
+        {
+          "method": "viga",
+          "program_sha256": "9ae1d0753f746c33d1546aba9e5584a165e7a7ffff8899279a69aacbff7fb4e8",
+          "display_gain": 0.70486
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "d44c086ea034189236234b7569c42245bbaab3e5ae8d9eff1cecefe0ca117a25",
+          "display_gain": 0.83657
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "4358bece13abd4f2a73404c57b4bb096646aa1adf3a097a947dcde138e0adf33",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0005_seed42_lora_9000iter_res1024_cfg5_vcomplex_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v6.mp4": "e1359670ab9ec9eea7cf1572fe4432c66e3c66ebcebd17a2f4257eb6e2d8fe34",
+        "assets/baseline-comparisons/v6.jpg": "902af33a4c1b81a17e39cc59cdc4d60e3214fa26c281d39ce978d9ea46f68bc7"
+      }
+    },
+    {
+      "id": "v7",
+      "case": {
+        "tag": "V7",
+        "dataset": "VideoNeuMat",
+        "case_id": "t2v_0014_seed996_comparisionunettileexpanded_prompts_v5",
+        "section": "appendix"
+      },
+      "source_video_sha256": "c39430f560f759f6885cb1096a9b670a261256c41a5710c284daa10e01d63b6d",
+      "video_sha256": "bae3ed53177986ae0ab2e04871104dce9dc09cd642b0b8394621b67022412aa2",
+      "delivery_validation": {
+        "decoded_frames": 81,
+        "fps": 30,
+        "duration_seconds": 2.7,
+        "frame_timestamps_checked": 81
+      },
+      "methods": [
+        {
+          "method": "material-apprentice",
+          "program_sha256": "762b5dfa1bb09bcb565b37d8f261292d719af3ce4013a0ab497dd94ad0b375c9",
+          "display_gain": 2.618784
+        },
+        {
+          "method": "vlmaterial",
+          "program_sha256": "8af970249ce98734feb295537aeea6d755716dfb8f37bc67ea3e7ab77d3fd506",
+          "display_gain": 2.423064
+        },
+        {
+          "method": "blenderalchemy",
+          "program_sha256": "ba2c3a4c0323f619d0eab2b15e9910da62dd6433f83e93eb4b8690ba313e5a4c",
+          "display_gain": 0.879525
+        },
+        {
+          "method": "viga",
+          "program_sha256": "9dca05871337852285fe22860b50833fc102f62db14e00c727e82dac6af24221",
+          "display_gain": 0.837382
+        },
+        {
+          "method": "matduet",
+          "program_sha256": "cefed613be204c9a24a92f0e38d7cab3def4135efee622c668fc0f3a858cc780",
+          "display_gain": 1.254816
+        }
+      ],
+      "reference": {
+        "kind": "generated_video",
+        "label": "Generated video (VideoNeuMat)",
+        "sha256": "c3bd96e649597c920bc60ee2d57ce1da664ef48ff65499283ccf9cc25def36d8",
+        "source_url": "https://bowenxueai.github.io/VideoNeuMat/assets/gallery/t2v/0014_seed996_comparisionunettileexpanded_prompts_v5_gt.mp4",
+        "source_fps": 30,
+        "display_fps": 30,
+        "frame_count": 81,
+        "display_gain": 1.0,
+        "frame_policy": "Source frame i maps to comparison frame i, for i=0..80. All original frames retained at the original 30 fps; no interpolation or temporal shift.",
+        "resize_policy": "1024x1024 to 512x512, Lanczos; no crop or exposure adjustment.",
+        "physical_gt": false
+      },
+      "assets": {
+        "assets/baseline-comparisons/v7.mp4": "bae3ed53177986ae0ab2e04871104dce9dc09cd642b0b8394621b67022412aa2",
+        "assets/baseline-comparisons/v7.jpg": "c60bf019a798c6e6041db25380b0148d05ff70efb3f03df23c8db2a8b4066871"
+      }
+    }
+  ],
+  "assets": {
+    "assets/baseline-comparisons/b1.jpg": "ba36b51ee6a741d505eb35f0bdc44145a612cc7fc548762b3843f88df291458c",
+    "assets/baseline-comparisons/b1.mp4": "2ca1463bfa20e166b5e220d1b742a43e17787895c2bb5a2a65dbdf28769c84d4",
+    "assets/baseline-comparisons/b2.jpg": "5be963dfcc4e3fb3710c12cfba01ecd9c32d00c04973458e127b099876aba4ca",
+    "assets/baseline-comparisons/b2.mp4": "d75abfd524ce90580d4ea483d0d880f126586b75671dd19bb63de1a0c3f16121",
+    "assets/baseline-comparisons/b3.jpg": "0d527d6339422e8401fe6864b6295ccc69dae8742b2f852cf7a3f2bb679e60bd",
+    "assets/baseline-comparisons/b3.mp4": "f2ec582a5ffc12ffb52409b3785e94f1bf0abd0126138b942aa7ee616f279230",
+    "assets/baseline-comparisons/b4.jpg": "df480e47448788b588af3265bb1ff87d2dac4298231b5076c4cf59519fa99888",
+    "assets/baseline-comparisons/b4.mp4": "1446be806fe94b3830bc4c40a9047f379f1fe92e7e9b2b6b16805049765e1f26",
+    "assets/baseline-comparisons/b5.jpg": "15215b644761e3fe14b91a9cd72646ddd44485eaf9f03f4363637807a525ab02",
+    "assets/baseline-comparisons/b5.mp4": "8fd1a879879545127020000d8ef289bc7a6b898252bc8794b0c14169b3ce4706",
+    "assets/baseline-comparisons/m1.jpg": "97b6c733457e64a020398155c96783261aef646fe0d08d9a17c64ed5398eb7fc",
+    "assets/baseline-comparisons/m1.mp4": "50f49be62a990d1cecbce2d40d2276affbee4b410fded4c82c351b8f9c6b0980",
+    "assets/baseline-comparisons/m2.jpg": "3e6c2a6046b7fb8397a975ba6c2f525608aefef4682c0315b250fdc9ec7e41c0",
+    "assets/baseline-comparisons/m2.mp4": "dc999d98dc954992d16fdfd67f407bb8aee0a5dcfac35104596fcd2842115b7e",
+    "assets/baseline-comparisons/m3.jpg": "bb9f756cf4acc7b6689a80684c86656e887adb8caca6259120a30c53fb218398",
+    "assets/baseline-comparisons/m3.mp4": "338ad4644f5a74ee82886913b010de4f76a71b0ec81d01bac96dd6449dd62353",
+    "assets/baseline-comparisons/m4.jpg": "5814a9ad1b4d38a76f1ca6dbe3f10f0b25e54a524b7c11a426f2f80de0b8aa35",
+    "assets/baseline-comparisons/m4.mp4": "d364b13bb0b1b1d691e428998e8ee73dc3fcc1ba49e2485f49c7d1db28cb947a",
+    "assets/baseline-comparisons/m5.jpg": "3a9371a18b610f15561a348c4cf6ffe69974de6a654d10a0beeb35d4f4d5ff6e",
+    "assets/baseline-comparisons/m5.mp4": "2869ce16727cac3a873a59c3407cb7170ef852ae82276dd1dc9cfa16a80892cc",
+    "assets/baseline-comparisons/r1.jpg": "d18dc7263423a022f847243ba77ac37117037f97e51b03458f18da740cb01ce5",
+    "assets/baseline-comparisons/r1.mp4": "259250089e23e8346380c04410199a6203a3b94bf3116b5640d27fea3a227dc2",
+    "assets/baseline-comparisons/r3.jpg": "c6a1ab423dadb6785cb9ab0abcb0dfcdb2509506d44d427a9d6eaa27ca4e9ee2",
+    "assets/baseline-comparisons/r3.mp4": "18e1304103e6d35542d85ab78a139d02698e264e76d07cd7b2fc6d69294b10ec",
+    "assets/baseline-comparisons/r4.jpg": "2952352e5ae82cfcd2a93bfb09a7c3b7ab69b11cf239f8ca0bd2a66c24e5c339",
+    "assets/baseline-comparisons/r4.mp4": "31096655e9bb86b01e1791108e1bbba31e8ba66d1183dcbc2b625d92f267c6b5",
+    "assets/baseline-comparisons/r5.jpg": "36e59027283da8c772ebce22e40b683459e12505bc2fea1b5f81eea39b5f860a",
+    "assets/baseline-comparisons/r5.mp4": "1e5ab6dad8fbbce520a217219f9450739e22759fadb73bd37439042d335cdfef",
+    "assets/baseline-comparisons/r6.jpg": "afddeb2eaaf85f66c8895a2319893f5d02afa869c9405b8d6226b4356a50c11a",
+    "assets/baseline-comparisons/r6.mp4": "3ba21f4b15f432ff78e0f4f2739dd86c924e4bdac6b501ae9890a2a223f1d6fe",
+    "assets/baseline-comparisons/s1.jpg": "2844b481e7e923e868ab57158cd1bc320f7f277d56ea783b23c1eed4c27b30d9",
+    "assets/baseline-comparisons/s1.mp4": "de019310cee80936b4088394a4880dee2666ed7239a53630ea3906389e6cdfdf",
+    "assets/baseline-comparisons/s2.jpg": "bdd8bb08c24453dd25c9c6ea29ee089ce04c7ef79d0befbda1a3f67b3cf6df78",
+    "assets/baseline-comparisons/s2.mp4": "daa79ea02f53d4859a63cbf057a2aa4d01688b31606e9ed9138060208021bde0",
+    "assets/baseline-comparisons/s3.jpg": "0b1d70f41ddb24483c3a8361224e9cd6b32e65bcba1f8f1ee6e8899a0c4e3182",
+    "assets/baseline-comparisons/s3.mp4": "6b39cb4ef07bcd7fe8cf16963f71c6ea0af0094198b47534924ac0a85513756f",
+    "assets/baseline-comparisons/s4.jpg": "6a7e3f6adb4cb63c41d57844e19a558394bd29b7531ec3bfea88ecc6d27c0521",
+    "assets/baseline-comparisons/s4.mp4": "369cf84ab94b22cb27b3058e070937e9bd003c9697e33992163a4557f0209b8a",
+    "assets/baseline-comparisons/s5.jpg": "fca5528a746f81ba1c6edddd33cc2fae708320b7a489a49b67ef9920a82b9dd3",
+    "assets/baseline-comparisons/s5.mp4": "45b0e7ecaf9912a731ace069ff7e4c172a9f23e93f0d6238fd45e5e9db7e7751",
+    "assets/baseline-comparisons/v1.jpg": "7e63d21db3b891cff09bac59abf8b410bb511796608bff008850a897dfc708c3",
+    "assets/baseline-comparisons/v1.mp4": "240c0f252da1e50418abc77afdf6e29d51e407f69b22690d74d79d022a46af07",
+    "assets/baseline-comparisons/v2.jpg": "10c3f82d959a8d83e49447d87529f98a165bd5bd818b16fd4e0dae8e75c0958a",
+    "assets/baseline-comparisons/v2.mp4": "58de8f87b57b809594fb84f077391468af6b581f34d283e9a5dbfa0024060ed3",
+    "assets/baseline-comparisons/v3.jpg": "a0346550e1b8e8a7e7637adefe990f9bc31acdc560f1ad9219e2604a44a1e520",
+    "assets/baseline-comparisons/v3.mp4": "01df14f8f20dce5fb57ee82f21ac53ece1016e62e3d84e41044020ed5c4d82d0",
+    "assets/baseline-comparisons/v4.jpg": "f0e2ba7a2b3e60ffd1e737ea55d7d2d8afd643c1d1fd99a8d258934f19ca4820",
+    "assets/baseline-comparisons/v4.mp4": "828a098423170b6a58ec4e059392882628d49de73e16d1143850e898f39833be",
+    "assets/baseline-comparisons/v5.jpg": "3825c1d685c1d26e5c5cb560ae3a50c20de681091e3408d4c2f6425e34986ecd",
+    "assets/baseline-comparisons/v5.mp4": "ba31cce1212bd12cc23402db9006a476632de5b590530d4d8e6d3ec956807c1a",
+    "assets/baseline-comparisons/v6.jpg": "902af33a4c1b81a17e39cc59cdc4d60e3214fa26c281d39ce978d9ea46f68bc7",
+    "assets/baseline-comparisons/v6.mp4": "e1359670ab9ec9eea7cf1572fe4432c66e3c66ebcebd17a2f4257eb6e2d8fe34",
+    "assets/baseline-comparisons/v7.jpg": "c60bf019a798c6e6041db25380b0148d05ff70efb3f03df23c8db2a8b4066871",
+    "assets/baseline-comparisons/v7.mp4": "bae3ed53177986ae0ab2e04871104dce9dc09cd642b0b8394621b67022412aa2",
+    "baseline-comparisons.css": "f01477aad9a01de4d91604cd04f6fb65235f582e52542b6281cdf6f55c14962f",
+    "baseline-comparisons.js": "22b9c74a1a405393a75f9dc40c26ffb4d4f485623e9e10ed4497d73014b87974",
+    "baseline-comparisons.json": "1e1fdb0f38ab0a0f561ccd92b3d4c3c9877afa338f8f3a7c367c4ea1604c21ee",
+    "comparison-gallery.js": "71cf99ec27696b78fb3f04ed02c383749235154d95e25a95d1b1734f0c78ac6c",
+    "index.html": "45fa2acd9506be20303486883c8dafed1028a203fb06a950b5250482d3bd079c",
+    "video-gallery.js": "8c45deca276428334f4c2707a7fd698db34d337cb56a6c8dcb0fe745c914e976"
+  }
+}

@@ -22,7 +22,7 @@
 
   function shouldPlay(video) {
     return video.isConnected && visibleVideos.has(video) && !manuallyPaused.has(video) &&
-      !document.hidden && !dialog.open;
+      !document.hidden && !document.querySelector('dialog[open]');
   }
   function syncVideo(video) {
     video.autoplay = shouldPlay(video);
@@ -67,7 +67,9 @@
   function openGraph(row) {
     document.dispatchEvent(new CustomEvent('matduet:open-graph', { detail: row }));
   }
-  new MutationObserver(resumeVisibleVideos).observe(dialog, { attributes: true, attributeFilter: ['open'] });
+  document.querySelectorAll('dialog').forEach(modal => {
+    new MutationObserver(resumeVisibleVideos).observe(modal, { attributes: true, attributeFilter: ['open'] });
+  });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) pauseVideos();
     else resumeVisibleVideos();
