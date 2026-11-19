@@ -97,16 +97,21 @@ sans-serif typography, and fine neutral borders.
   asset checksums. Review notes, case IDs, decisions, source paths, and provenance
   are excluded from the public manifest.
 - Dataset controls are All datasets, VideoNeuMat, MatSynth I2V, MatSynth Oracle,
-  Blender, Substance, and Real. Do not display example totals, dataset sizes,
+  Blender, Substance, Real, and Skin & Glass. Do not display example totals, dataset sizes,
   numbered suffixes on dataset labels, or remaining-result counts. The scene's
   numeric selection counter is also omitted.
 - Dataset section headings on the homepage and standalone gallery append
   "Dataset" to each display name: VideoNeuMat Dataset, MatSynth I2V Dataset,
   MatSynth Oracle Dataset, Blender Dataset, Substance Dataset, and Real Dataset.
-  Filter controls retain the shorter names listed above.
+  The curated Skin & Glass category follows Real Dataset under its own heading.
+  Its three skin cards precede its three glass cards, in two rows when the viewport fits
+  three columns. The direct link is `#dataset-skin-glass`.
+  The six source rounds, original image and video hashes, and exported assets are recorded
+  in `docs/skin-glass-gallery-release.json`. Their videos and animated Blender scenes run at
+  the selected 15 fps. Filter controls retain the shorter names listed above.
 - The homepage mounts every approved material and comparison immediately, without
   pagination, Show more, or a link required to reveal the remainder. Materials
-  appear under all six dataset headings without dataset tabs. Each section has
+  appear under the six dataset headings and the additional category without dataset tabs. Each section has
   its own search field, covering its complete selected titles and prompts.
 - Desktop materials use four cards per row. Each card places the square render
   first, followed by the title and compact input/prompt and shader graph panels.
@@ -125,7 +130,7 @@ sans-serif typography, and fine neutral borders.
   immediately rather than smoothly traversing the long page, so skipped videos
   do not enter the viewport and start unnecessary downloads.
 - `/gallery/` and `/comparisons/` remain usable direct links with the same card
-  layouts and full collections. The material page retains all seven dataset
+  layouts and full collections. The material page includes all eight filter
   controls and defaults to All datasets. Both retain search and project links.
   Nested pages use a site-root base URL; fragment links name their own page.
 - The former homepage subset is archived privately in

@@ -75,7 +75,7 @@
     else resumeVisibleVideos();
   });
 
-  function rowCard(row) {
+  function rowCard(row, videoVersion = '512-crf24') {
     const article = node('article', 'vg-row');
     article.id = 'material-' + row.id;
     const heading = node('div', 'vg-row-head');
@@ -103,7 +103,7 @@
     }
     if (row.edit) input.append(node('p', 'vg-edit-note', row.edit));
     const rendered = node('figure', 'vg-panel vg-render-panel');
-    const videoUrl = row.video + '?v=512-crf24';
+    const videoUrl = row.video + '?v=' + videoVersion;
     const videoCaption = node('figcaption', 'vg-caption', 'MatDuet render');
     videoCaption.append(link('Open video ↗', videoUrl));
     rendered.append(videoCaption);
@@ -166,12 +166,12 @@
         (!query || [row.title, row.input.prompt || '', row.edit || ''].join(' ').toLowerCase().includes(query)));
       if (!rows.length) continue;
       const section = node('section', 'vg-dataset');
-      const title = node('h' + headingLevel, 'vg-dataset-title', group.label + ' Dataset');
+      const title = node('h' + headingLevel, 'vg-dataset-title', group.heading || group.label + ' Dataset');
       title.id = 'dataset-' + group.id;
       section.setAttribute('aria-labelledby', title.id);
       section.append(title);
       const cards = node('div', 'vg-cards');
-      for (const row of rows) cards.append(rowCard(row));
+      for (const row of rows) cards.append(rowCard(row, group.videoVersion));
       section.append(cards);
       root.append(section);
     }
@@ -180,9 +180,14 @@
   }
   async function load() {
     try {
-      const response = await fetch('video-gallery.json?v=20260920-webp');
+      const response = await fetch('video-gallery.json?v=20261118-skin-glass');
       if (!response.ok) throw new Error('Gallery unavailable');
-      data = await response.json();
+      const manifest = await response.json();
+      const collections = manifest.collections || [];
+      data = {
+        groups: [...manifest.groups, ...collections],
+        items: [...manifest.items, ...collections.flatMap(group => group.items)],
+      };
       const groups = filters ? [{ id: '', label: 'All datasets' }, ...data.groups] : [];
       for (const group of groups) {
         const button = node('button', 'vg-dataset-button', group.label);
@@ -198,6 +203,10 @@
       }
       render();
       document.dispatchEvent(new Event('matduet:gallery-ready'));
+      const target = document.getElementById(location.hash.slice(1));
+      if (target && root.contains(target)) {
+        requestAnimationFrame(() => target.scrollIntoView({ behavior: 'instant', block: 'start' }));
+      }
     } catch {
       status.replaceChildren(node('span', '', 'The gallery could not be loaded. '));
       const retry = node('button', 'vg-play', 'Try again');

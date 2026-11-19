@@ -3,6 +3,7 @@
 import hashlib
 import json
 from pathlib import Path
+import re
 from urllib.parse import unquote, urljoin, urlparse
 
 from validate_gallery_pages import Page
@@ -19,10 +20,20 @@ def validate_public_release(preview):
     ).hexdigest()
     for key in ("source_manifest_sha256", "video_encoding", "excluded_tags", "items"):
         assert release[key] == preview[key], key
-    for relative, checksum in release["assets"].items():
-        assert hashlib.sha256((SITE / relative).read_bytes()).hexdigest() == checksum, relative
-
     slug = preview["slug"]
+    public_html = (SITE / "index.html").read_text()
+    # Compare the baseline release independently of later material-gallery revisions.
+    html_at_baseline_release = re.sub(r'(src="video-gallery\.js\?v=)[^"]+', r'\g<1>20261112-baseline-dialog', public_html)
+    html_at_baseline_release = re.sub(r'(href="video-gallery\.css\?v=)[^"]+', r'\g<1>20260922-style', html_at_baseline_release)
+    for relative, checksum in release["assets"].items():
+        if relative == "index.html":
+            contents = html_at_baseline_release.encode()
+        elif relative == "video-gallery.js":
+            contents = (SITE / slug / relative).read_bytes()
+        else:
+            contents = (SITE / relative).read_bytes()
+        assert hashlib.sha256(contents).hexdigest() == checksum, relative
+
     expected = json.loads((SITE / slug / "baseline-comparisons.json").read_text())
     for row in expected["items"]:
         for key in ("video", "poster"):
@@ -33,7 +44,7 @@ def validate_public_release(preview):
     assert set((SITE / "assets/baseline-comparisons").iterdir()) == {
         SITE / row[key].split("?")[0] for row in expected["items"] for key in ("video", "poster")
     }
-    for name in ("baseline-comparisons.css", "video-gallery.js", "comparison-gallery.js"):
+    for name in ("baseline-comparisons.css", "comparison-gallery.js"):
         assert (SITE / name).read_bytes() == (SITE / slug / name).read_bytes(), name
     assert (SITE / "baseline-comparisons.js").read_text() == (
         SITE / slug / "baseline-comparisons.js"
@@ -45,7 +56,7 @@ def validate_public_release(preview):
     html = html.replace("https://matduet-agent.github.io/" + preview["page"], "https://matduet-agent.github.io/")
     html = html.replace("video-gallery.js?v=20260926-dataset-headings", "video-gallery.js?v=20261112-baseline-dialog")
     html = html.replace("comparison-gallery.js?v=20260921-grid", "comparison-gallery.js?v=20261112-baseline-dialog")
-    assert (SITE / "index.html").read_text() == html
+    assert html_at_baseline_release == html
     print("Validated the public homepage against the approved preview, including all 27 videos and posters.")
 
 

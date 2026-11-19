@@ -146,7 +146,13 @@ def main():
             shutil.rmtree(path)
     public = {'groups': [{'id': group, 'label': label} for group, label in GROUPS.values()],
               'items': [entry[0] for entry in results]}
-    (ROOT / 'site/video-gallery.json').write_text(json.dumps(public, ensure_ascii=False, separators=(',', ':')) + '\n')
+    manifest_path = ROOT / 'site/video-gallery.json'
+    # Curated collections have their own assets and receipts, outside the dataset import.
+    if manifest_path.exists():
+        collections = json.loads(manifest_path.read_text()).get('collections', [])
+        if collections:
+            public['collections'] = collections
+    manifest_path.write_text(json.dumps(public, ensure_ascii=False, separators=(',', ':')) + '\n')
     receipt = {'schema': 'matduet_public_gallery_release.v1',
                'source_manifest_sha256': review['manifest_sha256'],
                'selection_sha256': sha(args.choices), 'selection_created': choices['created'],

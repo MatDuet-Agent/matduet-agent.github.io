@@ -1,4 +1,8 @@
 html { scroll-behavior:auto; }
+#dataset-skin-glass { scroll-margin-top:74px; }
+@media (min-width:851px) {
+  #dataset-skin-glass + .vg-cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
 .video-gallery .section-heading { margin-bottom:26px; }
 .vg-toolbar { padding-bottom:22px; border-bottom:1px solid var(--line); }
 .vg-datasets { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:17px; }

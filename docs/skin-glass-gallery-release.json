@@ -1,0 +1,120 @@
+{
+  "schema": "matduet_skin_glass_release.v1",
+  "video_encoding": "Original selected Cycles MP4, H.264, 512 square, 81 frames at 15 fps (5.4 s).",
+  "items": [
+    {
+      "source_id": "skin-glass/S01",
+      "round": 1,
+      "public_id": "6e0d731ccf62c616",
+      "shader_sha256": "c848e05d7d9f5fcf4cf3794c9e87ec35852546ab2966f3569975d9b5b8d0137d",
+      "source_video_sha256": "386cabd50099345cd06f32290ca957991def9050112063bb611830f8efa46564",
+      "source_blend_sha256": "36a43c32ed975300db38e2eb64a1d4eff73cbcbe6929bed40de7c8726bbe6056",
+      "source_input_sha256": "180583397ee620ab8e74f9a13d407ca12c66fad920b3fd00c2a6a060edc15b60",
+      "source_poster_sha256": "61261ebd9b2ca296d2b5293c465ba1b4c97ca78411b2256aec863d30d05d1ff1",
+      "graph_nodes": 29,
+      "graph_links": 33,
+      "assets": {
+        "graph.svg": "e172992b3d05d216a84a1bef0e998386a068002cf4ca790e4ab489d2782eacd1",
+        "input.webp": "a999a116366cb4a0c7e4f32b0b3a1e198be1ef8e805a671fb11ce22b4c116e31",
+        "material.blend": "346b8787352fc6adfa017ff54c8c18b2488d5cc3e0ea8ba4b5e445efa0c50c52",
+        "poster.webp": "cdaf898abea99038c42af124000b490224a36d895d046f03202bb032e09eac3f",
+        "sequence.mp4": "386cabd50099345cd06f32290ca957991def9050112063bb611830f8efa46564"
+      }
+    },
+    {
+      "source_id": "skin-glass/S02",
+      "round": 4,
+      "public_id": "fd725719a91dc911",
+      "shader_sha256": "59896895156562459c5aaa121ad033954f064bea919627add5002343d2b770ac",
+      "source_video_sha256": "b16c6415d149b958385e9d01972428d222aa0d199462e29edd7a85d14e64d7dd",
+      "source_blend_sha256": "05b0ce08798680878477b359fa1d7e1b249e39d9a90a8ad5dd89042c136b7ad5",
+      "source_input_sha256": "90cb7c3aab621714a87c8a12b7ac9b31beb6e0af8a624dec244d5bde7f81f3df",
+      "source_poster_sha256": "77fa01e8d1ddbd592f05280b5a3e2b0afeced2f4498d8cf8ffa8d9662ff8bc71",
+      "graph_nodes": 53,
+      "graph_links": 64,
+      "assets": {
+        "graph.svg": "00359f8141a643b22a3f11873af45a11351a8a62f2719bf6368228430a9b3412",
+        "input.webp": "09802a05f6ff61c6f0054718369ccbe2cf020cb5bb29abf55b7bee3356fbb8a3",
+        "material.blend": "3153430d4b18253e74edb2771c8f366745c4397a79154498fc5f638e94d0f9b0",
+        "poster.webp": "74f9534da76b2ba278f746cf54c4f22e83a13b24ed832f4affdbe837bdd897b5",
+        "sequence.mp4": "b16c6415d149b958385e9d01972428d222aa0d199462e29edd7a85d14e64d7dd"
+      }
+    },
+    {
+      "source_id": "skin-glass/S03",
+      "round": 2,
+      "public_id": "5cd3ecf8744443ea",
+      "shader_sha256": "8887a872b716e4ce786aed197015c681e3bc9380e9f3c1e44576febc129414ed",
+      "source_video_sha256": "0c9d136b64a12e47ca105b3a271c0d147dafe743d091e279f60bae8f3b87a829",
+      "source_blend_sha256": "4d8d13213a43a530446ea554b43702c1a871ef314ebbeb31a572cd2d37c4df90",
+      "source_input_sha256": "fd9ab7692326572b973f7afe4eb93442dd7e897e984da89f1a802e221c7f060d",
+      "source_poster_sha256": "ce7adf731b99b9f60d9b58212f8e63b1650b6abd3389d6e4f07176d3dfade3ea",
+      "graph_nodes": 69,
+      "graph_links": 79,
+      "assets": {
+        "graph.svg": "ad85bbc364bf435d91a5b1101ef9ec7258d2fa6a0bf46631f2b0bad18b002a77",
+        "input.webp": "ae0054b8202fee29fefc006057a6755b98c92f4d511e91b68bf64427d6c2b1c0",
+        "material.blend": "0ff06149ffbc6761e425f5087d54752df05048656aa8f00bb49c6ef2d581a26f",
+        "poster.webp": "fe39111eb36e57d749bc57f93da9ed57b8faf35b0a7a9ce0e2af0e3fbc5eee22",
+        "sequence.mp4": "0c9d136b64a12e47ca105b3a271c0d147dafe743d091e279f60bae8f3b87a829"
+      }
+    },
+    {
+      "source_id": "skin-glass/G01",
+      "round": 6,
+      "public_id": "62c6d9c831ecf6d8",
+      "shader_sha256": "2e0c40183996c96b2ec869a38465ac5064e37ece3aa1767471178d64c80f00d4",
+      "source_video_sha256": "e2d15a879df72f998c78b30b0cae16483fad4c50b20c893b6e4c69c81ea17e50",
+      "source_blend_sha256": "182a8973d613a74f91223fae09929dcddbdacce4f9dde3faa76129aa2ec7d7ed",
+      "source_input_sha256": "f1da9a72d75cc365d6f2dc987d15956275a1adf16c6f35221d1f11d66c71dfda",
+      "source_poster_sha256": "6f28ab4fc86286765fc9a844fffa06701d1a0d8bfb73257365ff505419b45e60",
+      "graph_nodes": 47,
+      "graph_links": 60,
+      "assets": {
+        "graph.svg": "a5d442db8d6adc6c4feb55b46cad45e963e7f62509b9a513e71f7b1fc7a00236",
+        "input.webp": "d3725044fafb8d466bcc00fb978c8ea4caee1e306be097558746066f2b6295e4",
+        "material.blend": "704846564a9d930497bcd3dbf07ded497cdb860e09b0628176713a907d6ce848",
+        "poster.webp": "bc95c1f4dc82cc7bfe830ae87d3682096f45a4725d8b9092764d1bcb94f172f4",
+        "sequence.mp4": "e2d15a879df72f998c78b30b0cae16483fad4c50b20c893b6e4c69c81ea17e50"
+      }
+    },
+    {
+      "source_id": "skin-glass/G02",
+      "round": 6,
+      "public_id": "70c3acdd50b0c4ad",
+      "shader_sha256": "f5f54416c853095ba695e97a2452f433ce99502df3cfaba441202c2824663a33",
+      "source_video_sha256": "12b3ac35077a2099265a1402bd6b7ab84105440591414f58af5bbf878890357a",
+      "source_blend_sha256": "615bdb589fb451385a52ced4799657201e3731f7662c25c50b162c8927b112c0",
+      "source_input_sha256": "1df9f0acdb97f9744f515e592980ca6607ae969173bb0ee4a7db9b4817d2afe5",
+      "source_poster_sha256": "0592c1faadb27e788d5c1174e04e39fed6343e4507e29075445dfef81ee56c71",
+      "graph_nodes": 87,
+      "graph_links": 109,
+      "assets": {
+        "graph.svg": "bde0bbee59036f0d1072bf912481cbe3339be48f364c31d56586b4f18809eec4",
+        "input.webp": "b1e9f8af1ee51f9021cc9840ca2e7076c44c5a1515e87e6db5986db1f9877e0a",
+        "material.blend": "5b2ad5537794421b0186d4d44d3857e9fe633c378e9ef664968ec858395ba43d",
+        "poster.webp": "e8e959354d567a644ac45eb226035051e21e11c33255123c0b3e7c623a34b84b",
+        "sequence.mp4": "12b3ac35077a2099265a1402bd6b7ab84105440591414f58af5bbf878890357a"
+      }
+    },
+    {
+      "source_id": "skin-glass/G04",
+      "round": 2,
+      "public_id": "1f4b30085f232749",
+      "shader_sha256": "ee39744088dd3859f0435a6cc673156f4939e7b139294984e072bded657618ec",
+      "source_video_sha256": "fd43e20843722a0fb94c332e60411ab0af5f30399e2c2c403bdff98cd98a9423",
+      "source_blend_sha256": "aae432e2ddd76f33f1ddbb43b13e640815da9377b0a75364dcfec7f3bd7125a6",
+      "source_input_sha256": "bfa733a9848e78cf4f90dc35344e582a7c8b26d94649ddfff4bf897c65cd77bc",
+      "source_poster_sha256": "0511eb86cd164e2ed2073d623a0d183c465702bad052f866500aa97f175af8c2",
+      "graph_nodes": 47,
+      "graph_links": 56,
+      "assets": {
+        "graph.svg": "79246b71a77cd7d51bbb1beadabba05d5282eae13917132222ace36cf0b22f69",
+        "input.webp": "d670c965eac906b37c6d9f06925450d4e90177be4de2f4667083c126476e8b05",
+        "material.blend": "56b91fd76e210f0d742b3238a70339e1eb9cfa00ee9e3e348c4bd76b7694e546",
+        "poster.webp": "63bc5a86370fdd52d88e72f309d99041d28e374d9c1e6af103b331d78acb5ccf",
+        "sequence.mp4": "fd43e20843722a0fb94c332e60411ab0af5f30399e2c2c403bdff98cd98a9423"
+      }
+    }
+  ]
+}

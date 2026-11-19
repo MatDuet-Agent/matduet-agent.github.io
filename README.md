@@ -88,7 +88,9 @@ The exact palette and preservation requirements are recorded in `docs/website.md
 The website focuses on results: an anonymous title block, an interactive scene
 with eighteen procedural materials, paired flat-render and shader-graph previews,
 and a selected video gallery grouped by dataset, followed by synchronized
-VideoNeuMat comparisons. All gallery videos use H.264 CRF 24 and retain the original 81 frames at 30 fps.
+VideoNeuMat comparisons. The six dataset groups use H.264 CRF 24 and retain the original 81 frames at 30 fps.
+Skin & Glass follows Real Dataset on both material galleries. Its six cards use the selected
+81-frame, 15 fps Cycles clips, original image inputs, and shader graphs from the corresponding Blender scenes.
 Material renders are 512 × 512; comparisons are 1024 × 512, with 512 pixels per square half. Search covers the entire
 selection on both the homepage and standalone pages. The homepage shows every
 approved example under dataset headings without tabs, in four-column material
