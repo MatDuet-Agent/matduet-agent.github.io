@@ -13,6 +13,15 @@ REPO = Path(__file__).resolve().parents[1]
 SITE = REPO / "site"
 
 
+def gallery_markup(html):
+    """Compare the showcase independently of publication details and cache versions."""
+    html = re.sub(r'<meta (?:name="(?:robots|author)"|property="og:(?:title|description)") [^>]*>', '', html)
+    html = re.sub(r'<title>.*?</title>', '', html)
+    html = re.sub(r'((?:styles\.css|video-gallery\.(?:js|css))\?v=)[^"]+', r'\1', html)
+    html = re.sub(r'<section class="hero".*?</section>', '', html, flags=re.S)
+    return re.sub(r'(<footer .*?)<p>.*?</p>', r'\1', html)
+
+
 def validate_public_release(preview):
     release = json.loads((REPO / "docs/baseline-comparisons-release.json").read_text())
     assert release["source_preview_receipt_sha256"] == hashlib.sha256(
@@ -21,13 +30,20 @@ def validate_public_release(preview):
     for key in ("source_manifest_sha256", "video_encoding", "excluded_tags", "items"):
         assert release[key] == preview[key], key
     slug = preview["slug"]
+    # Reconstruct the original release from the archived preview for its checksum.
+    html = (SITE / preview["page"]).read_text()
+    for name in ("baseline-comparisons.css", "baseline-comparisons.js", "video-gallery.js", "comparison-gallery.js"):
+        html = html.replace(slug + "/" + name, name)
+    html = html.replace("https://matduet-agent.github.io/" + preview["page"], "https://matduet-agent.github.io/")
+    html = html.replace("video-gallery.js?v=20260926-dataset-headings", "video-gallery.js?v=20261112-baseline-dialog")
+    html = html.replace("comparison-gallery.js?v=20260921-grid", "comparison-gallery.js?v=20261112-baseline-dialog")
+
     public_html = (SITE / "index.html").read_text()
-    # Compare the baseline release independently of later material-gallery revisions.
-    html_at_baseline_release = re.sub(r'(src="video-gallery\.js\?v=)[^"]+', r'\g<1>20261112-baseline-dialog', public_html)
-    html_at_baseline_release = re.sub(r'(href="video-gallery\.css\?v=)[^"]+', r'\g<1>20260922-style', html_at_baseline_release)
+    assert slug not in public_html
+    assert gallery_markup(public_html) == gallery_markup(html)
     for relative, checksum in release["assets"].items():
         if relative == "index.html":
-            contents = html_at_baseline_release.encode()
+            contents = html.encode()
         elif relative == "video-gallery.js":
             contents = (SITE / slug / relative).read_bytes()
         else:
@@ -50,13 +66,6 @@ def validate_public_release(preview):
         SITE / slug / "baseline-comparisons.js"
     ).read_text().replace(slug + "/", "")
 
-    html = (SITE / preview["page"]).read_text()
-    for name in ("baseline-comparisons.css", "baseline-comparisons.js", "video-gallery.js", "comparison-gallery.js"):
-        html = html.replace(slug + "/" + name, name)
-    html = html.replace("https://matduet-agent.github.io/" + preview["page"], "https://matduet-agent.github.io/")
-    html = html.replace("video-gallery.js?v=20260926-dataset-headings", "video-gallery.js?v=20261112-baseline-dialog")
-    html = html.replace("comparison-gallery.js?v=20260921-grid", "comparison-gallery.js?v=20261112-baseline-dialog")
-    assert html_at_baseline_release == html
     print("Validated the public homepage against the approved preview, including all 27 videos and posters.")
 
 

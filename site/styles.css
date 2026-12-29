@@ -138,7 +138,15 @@ nav a:hover {
 
 .hero {
   text-align:center;
-  padding:48px 0 52px;
+  padding:40px 0 44px;
+}
+
+.venue {
+  margin-bottom:12px;
+  color:var(--accent);
+  font-size:15px;
+  font-weight:600;
+  letter-spacing:1.5px;
 }
 
 .eyebrow {
@@ -173,9 +181,42 @@ nav a:hover {
   text-wrap:balance;
 }
 
+.authors,.affiliations {
+  text-wrap:balance;
+  line-height:1.8;
+}
+
 .authors {
-  margin-top:21px;
-  font-size:13px;
+  margin-top:22px;
+  font-size:clamp(15px,1.5vw,18px);
+  color:var(--accent);
+}
+
+.authors span,.affiliations span {
+  display:inline-block;
+  margin-inline:.45em;
+}
+
+.authors a {
+  text-decoration:underline;
+  text-decoration-color:var(--line-strong);
+  text-decoration-thickness:1px;
+  text-underline-offset:4px;
+}
+
+.authors a:hover,.authors a:focus-visible {
+  text-decoration-color:currentColor;
+}
+
+.hero sup {
+  margin-inline:2px;
+  font-size:.7em;
+  line-height:0;
+}
+
+.affiliations {
+  margin-top:8px;
+  font-size:14px;
   color:var(--muted);
 }
 
@@ -514,9 +555,9 @@ h2 {
   .hero {
     padding-top:32px;
   }
-  .hero .eyebrow {
-    font-size:9px;
-    letter-spacing:.4px;
+  .affiliations {
+    display:grid;
+    font-size:13px;
   }
   .project-title {
     margin-top:18px;

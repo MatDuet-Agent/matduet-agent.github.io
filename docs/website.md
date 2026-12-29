@@ -2,10 +2,11 @@
 
 ## Purpose and content
 
-An English-language, anonymous **results showcase** for MatDuet. Do not add a
+An English-language **results showcase** for MatDuet at ICLR 2027. Do not add a
 method section, architecture, pipeline diagrams, optimization explanations, or
-benchmark claims to the public page. Retain the official paper title and the
-anonymous author line. Omit Paper and Code controls until reviewed public releases
+benchmark claims to the public page. Follow the camera-ready paper for the
+title, author order and affiliations. Link each name to the author's homepage.
+Omit Paper and Code controls until reviewed public releases
 exist; do not display placeholder buttons or "Coming soon" labels.
 
 ## Visual presentation
@@ -30,7 +31,7 @@ The section headings are "Materials in context", "Procedural materials", and
 "Video-to-material comparisons" without moving their sections or changing anchor
 IDs. Retain the complete approved collections and all scene selection, search,
 dataset filtering, playback, graph inspection, and download behavior. Keep the
-official paper title, anonymous author line, and privacy requirements unchanged.
+official paper title, author credits, and privacy requirements unchanged.
 
 ## Interactive scene
 
@@ -281,13 +282,13 @@ original receipts. Versioned script URLs refresh the shared dialog pause behavio
   repository variable `PAGES_ENABLED=true`. Do not publish the repository root.
 - The deployment job needs `contents: read` to check out this private repository,
   in addition to `pages: write` and `id-token: write` for Pages deployment.
-- No affiliations, personal links, analytics, third-party fonts or remote scripts.
+- No analytics, third-party fonts or remote scripts.
 - Inspect visible text and metadata in new assets for identifying information.
   Remaining PNG assets have text, EXIF, and timestamp chunks removed without
   changing compressed pixel data; gallery WebP inputs and posters omit metadata.
   Keep original embedded metadata out of history.
-- `noindex, nofollow` is a search-engine preference during anonymous review, not
-  access control. Remove it when the project should become discoverable.
+- The project and both gallery pages allow indexing. Keep the archived
+  collaborator preview anonymous and marked `noindex, nofollow`.
 
 ## Verification
 

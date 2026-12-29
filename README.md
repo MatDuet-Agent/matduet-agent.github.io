@@ -1,6 +1,6 @@
 # MatDuet project website
 
-A minimal anonymous research website for **MatDuet: Agentic Procedural Material
+The ICLR 2027 project website for **MatDuet: Agentic Procedural Material
 Extraction from Generative Video Models**.
 
 Website URL: <https://matduet-agent.github.io/>.
@@ -14,12 +14,12 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory site
 ```
 
 Open <http://127.0.0.1:4173/>. The site is plain HTML, CSS, and JavaScript with no build dependencies. All assets
-are hosted together in the same website deployment under the anonymous project origin. The initial scene preview works without JavaScript; interactive exploration and
+are hosted together under the project origin. The initial scene preview works without JavaScript; interactive exploration and
 the video gallery require JavaScript.
 
 ## Editing
 
-- `site/index.html`: project title, interactive scene, and complete result galleries.
+- `site/index.html`: project title, linked authors, affiliations, interactive scene, and complete result galleries.
 - `site/gallery/index.html` and `site/comparisons/index.html`: complete searchable galleries.
 - `docs/homepage-highlights-20260920.json`: archived former homepage subset; not used at runtime.
 - `site/gallery-dialog.js`: shared shader graph dialog on all three pages.
@@ -39,7 +39,7 @@ the video gallery require JavaScript.
 - `docs/video-gallery-release.json`: private selection and asset checksum receipt.
 - `scripts/import_comparison_gallery.py` and `scripts/validate_comparison_gallery.py`: import and validate the independently reviewed paired videos.
 - `docs/comparison-gallery-release.json`: private paired-video selection and checksum receipt.
-- `docs/website.md`: presentation, layout, content, and anonymity requirements.
+- `docs/website.md`: presentation, layout, content, and privacy requirements.
 - `.github/workflows/pages.yml`: deployment of **only** the `site/` directory.
 
 ## Deployment
@@ -85,7 +85,7 @@ existing section order, widths, spacing, font sizes, responsive grids, media
 geometry, and interactions. They introduce no external fonts or new assets.
 The exact palette and preservation requirements are recorded in `docs/website.md`.
 
-The website focuses on results: an anonymous title block, an interactive scene
+The website includes the ICLR 2027 paper title and authors, an interactive scene
 with eighteen procedural materials, paired flat-render and shader-graph previews,
 and a selected video gallery grouped by dataset, followed by synchronized
 VideoNeuMat comparisons. The six dataset groups use H.264 CRF 24 and retain the original 81 frames at 30 fps.
@@ -103,8 +103,6 @@ Each material card shows its render above an input/prompt, shader graph, and
 Blender download; dataset totals are not shown. Hover, tap, or focus a scene
 material to select it. There is no
 method or pipeline content. Paper and Code controls are omitted until reviewed
-public downloads are available. There are no author
-affiliations, personal links, analytics, external fonts, or third-party scripts.
-
-The page asks search engines not to index it during anonymous review. This is a
-crawler preference, not access control. See `docs/website.md` before adding assets.
+public downloads are available. Author names link to personal homepages.
+The site uses no analytics, external fonts, or third-party scripts.
+See `docs/website.md` before adding assets.
