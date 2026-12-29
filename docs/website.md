@@ -6,8 +6,8 @@ An English-language **results showcase** for MatDuet at ICLR 2027. Do not add a
 method section, architecture, pipeline diagrams, optimization explanations, or
 benchmark claims to the public page. Follow the camera-ready paper for the
 title, author order and affiliations. Link each name to the author's homepage.
-Omit Paper and Code controls until reviewed public releases
-exist; do not display placeholder buttons or "Coming soon" labels.
+Below the affiliations, link Paper to the OpenReview forum, Code to the
+MatDuet repository, and diff-bpy to its own GitHub repository.
 
 ## Visual presentation
 

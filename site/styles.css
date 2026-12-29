@@ -220,6 +220,41 @@ nav a:hover {
   color:var(--muted);
 }
 
+.project-links {
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:22px;
+  font-size:15px;
+  font-weight:500;
+}
+
+.project-links a {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:42px;
+  padding:0 18px;
+  border-radius:5px;
+  background:var(--ink);
+  color:white;
+}
+
+.project-links a:hover,.project-links a:focus-visible {
+  background:var(--accent);
+  text-decoration:none;
+}
+
+.project-links svg {
+  width:1.2em;
+  height:1.2em;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
 .section-heading {
   display:flex;
   justify-content:space-between;
@@ -558,6 +593,15 @@ h2 {
   .affiliations {
     display:grid;
     font-size:13px;
+  }
+  .project-links {
+    gap:8px;
+    font-size:14px;
+  }
+  .project-links a {
+    padding-inline:clamp(8px,3vw,14px);
+    gap:6px;
+    min-height:44px;
   }
   .project-title {
     margin-top:18px;

@@ -102,7 +102,7 @@ Video sources and posters load only when visible, and offscreen videos pause.
 Each material card shows its render above an input/prompt, shader graph, and
 Blender download; dataset totals are not shown. Hover, tap, or focus a scene
 material to select it. There is no
-method or pipeline content. Paper and Code controls are omitted until reviewed
-public downloads are available. Author names link to personal homepages.
+method or pipeline content. Author names link to personal homepages. Below the
+affiliations, Paper links to OpenReview and Code and diff-bpy link to GitHub.
 The site uses no analytics, external fonts, or third-party scripts.
 See `docs/website.md` before adding assets.
