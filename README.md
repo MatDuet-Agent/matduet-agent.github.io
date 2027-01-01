@@ -103,6 +103,6 @@ Each material card shows its render above an input/prompt, shader graph, and
 Blender download; dataset totals are not shown. Hover, tap, or focus a scene
 material to select it. There is no
 method or pipeline content. Author names link to personal homepages. Below the
-affiliations, Paper links to OpenReview and Code and diff-bpy link to GitHub.
+affiliations, the paper links lead to arXiv and OpenReview. Code and diff-bpy link to GitHub.
 The site uses no analytics, external fonts, or third-party scripts.
 See `docs/website.md` before adding assets.
